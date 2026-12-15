@@ -1,0 +1,2001 @@
+online_order_id,online_customer_id,order_datetime,order_status,sales_channel,fulfilment_type,store_id,delivery_fee,discount_amount,payment_type,product_id
+80001,10125,16/03/2024 00:44,Placed,Mobile App,Pickup,2,0,1.69,Card,115
+80002,10275,03/03/2024 08:17,Completed,Mobile App,Delivery,,3.02,1.21,Card,755
+80003,10097,22/03/2024 19:37,Preparing,Mobile App,Delivery,,1.91,1.82,Card,33
+80004,10480,06/03/2024 08:08,Cancelled,Web,Delivery,,3.09,1.41,PayPal,28
+80005,10469,26/03/2024 03:01,Completed,Mobile App,Delivery,,2.14,1.07,PayPal,604
+80006,10158,24/03/2024 08:07,Cancelled,Mobile App,Pickup,3,0,0.2,Mobile Wallet,433
+80007,10241,17/03/2024 20:54,Completed,Mobile App,Pickup,2,0,0.09,Card,95
+80008,10380,01/03/2024 17:42,Completed,Mobile App,Delivery,,1.89,0.39,Card,827
+80009,10195,23/03/2024 17:22,Completed,Mobile App,Delivery,,3.29,0.98,Mobile Wallet,566
+80010,10329,08/03/2024 15:45,Completed,Web,Pickup,,0,0.28,Mobile Wallet,722
+80011,10251,25/03/2024 16:09,Placed,Web,Delivery,,3.52,0.15,Mobile Wallet,876
+80012,10025,19/03/2024 18:26,Preparing,Web,Delivery,,1.2,0.3,Card,651
+80013,10259,03/03/2024 18:01,Cancelled,Mobile App,Pickup,3,0,0.03,Mobile Wallet,274
+80014,10283,01/03/2024 18:16,Completed,Mobile App,Pickup,1,0,0.03,Mobile Wallet,251
+80015,10346,05/03/2024 20:53,Placed,Web,Pickup,2,0,0.48,Mobile Wallet,702
+80016,10270,13/03/2024 03:59,Cancelled,Web,Pickup,3,0,0.75,PayPal,33
+80017,10236,11/03/2024 06:41,Completed,Web,Delivery,,2.96,1.72,Card,966
+80018,10048,18/03/2024 03:58,Cancelled,Web,Pickup,,0,1.27,Mobile Wallet,937
+80019,10088,23/03/2024 17:58,Cancelled,Mobile App,Delivery,,2.7,1.72,Card,575
+80020,10459,11/03/2024 10:57,Preparing,Mobile App,Delivery,,1.81,1.85,Mobile Wallet,371
+80021,10474,09/03/2024 03:54,Completed,Web,Pickup,1,0,1.92,Mobile Wallet,94
+80022,10074,14/03/2024 14:53,Preparing,Web,Pickup,1,0,1.13,PayPal,697
+80023,10347,07/03/2024 08:51,Placed,Mobile App,Pickup,,0,0.11,PayPal,480
+80024,10119,16/03/2024 12:01,Cancelled,Mobile App,Delivery,,1.09,0.55,PayPal,907
+80025,10252,17/03/2024 04:38,Cancelled,Mobile App,Delivery,,1.56,1.17,PayPal,446
+80026,10044,04/03/2024 08:17,Placed,Mobile App,Pickup,2,0,0.31,Mobile Wallet,183
+80027,10402,18/03/2024 17:34,Completed,Mobile App,Delivery,,1.32,0.01,PayPal,204
+80028,10228,05/03/2024 15:39,Preparing,Web,Pickup,3,0,0.37,PayPal,798
+80029,10286,02/03/2024 04:41,Placed,Mobile App,Pickup,1,0,1.11,Mobile Wallet,952
+80030,10307,01/03/2024 13:28,Completed,Mobile App,Pickup,,0,0.78,Card,247
+80031,10372,27/03/2024 00:43,Preparing,Mobile App,Delivery,,1.51,0.54,PayPal,546
+80032,10253,03/03/2024 21:06,Preparing,Mobile App,Delivery,,1.83,0.6,Card,272
+80033,10185,29/03/2024 10:42,Cancelled,Web,Pickup,2,0,0.92,Card,688
+80034,10156,19/03/2024 00:12,Completed,Mobile App,Delivery,,3.41,0.66,PayPal,231
+80035,10221,14/03/2024 16:09,Completed,Web,Delivery,,2.44,0.36,PayPal,8
+80036,10496,29/03/2024 19:17,Cancelled,Web,Pickup,3,0,0.65,PayPal,928
+80037,10419,06/03/2024 04:23,Preparing,Web,Pickup,3,0,1.36,Mobile Wallet,286
+80038,10014,20/03/2024 22:54,Completed,Web,Pickup,2,0,1.64,PayPal,485
+80039,10345,29/03/2024 19:46,Completed,Web,Pickup,2,0,0.51,Card,100
+80040,10367,04/03/2024 08:47,Cancelled,Mobile App,Pickup,,0,1.16,Mobile Wallet,747
+80041,10260,17/03/2024 08:42,Placed,Web,Pickup,1,0,1.54,Mobile Wallet,746
+80042,10341,30/03/2024 10:41,Placed,Mobile App,Pickup,2,0,1.93,PayPal,195
+80043,10495,01/03/2024 11:31,Placed,Mobile App,Pickup,1,0,0.44,Mobile Wallet,256
+80044,10266,21/03/2024 06:54,Completed,Mobile App,Delivery,,2.39,1.36,Mobile Wallet,554
+80045,10257,16/03/2024 16:47,Placed,Mobile App,Delivery,,1.31,0.83,Card,498
+80046,10060,16/03/2024 20:28,Completed,Mobile App,Delivery,,2.37,0.41,PayPal,389
+80047,10179,20/03/2024 22:35,Cancelled,Mobile App,Pickup,1,0,0.13,Card,434
+80048,10415,02/03/2024 00:40,Completed,Web,Delivery,,3.03,0.33,Mobile Wallet,60
+80049,10125,26/03/2024 02:49,Preparing,Mobile App,Delivery,,2.68,1.92,Card,489
+80050,10409,09/03/2024 11:35,Cancelled,Mobile App,Pickup,2,0,0.06,Mobile Wallet,610
+80051,10453,21/03/2024 11:03,Cancelled,Mobile App,Delivery,,1.01,0.43,PayPal,965
+80052,10386,27/03/2024 06:37,Placed,Web,Delivery,,2.1,0.39,Card,430
+80053,10135,28/03/2024 04:03,Cancelled,Mobile App,Pickup,3,0,1.17,PayPal,272
+80054,10181,14/03/2024 12:53,Placed,Web,Pickup,2,0,0.63,Card,952
+80055,10157,09/03/2024 07:56,Completed,Web,Delivery,,2.53,0.84,Card,219
+80056,10295,09/03/2024 10:53,Cancelled,Web,Pickup,,0,1.11,PayPal,251
+80057,10148,09/03/2024 12:21,Completed,Mobile App,Delivery,,2.86,1.73,Card,310
+80058,10249,09/03/2024 21:07,Cancelled,Mobile App,Delivery,,2.23,0.98,Mobile Wallet,900
+80059,10431,08/03/2024 14:41,Placed,Web,Pickup,,0,1.59,Card,279
+80060,10150,13/03/2024 12:12,Preparing,Mobile App,Delivery,,1.5,0.91,Mobile Wallet,650
+80061,10396,27/03/2024 01:33,Placed,Mobile App,Pickup,1,0,1.55,PayPal,650
+80062,10278,21/03/2024 02:05,Preparing,Mobile App,Delivery,,1.31,1.66,Card,790
+80063,10153,21/03/2024 11:13,Completed,Mobile App,Delivery,,3.59,0.17,Card,453
+80064,10398,10/03/2024 13:14,Completed,Mobile App,Delivery,,1.5,0.28,Card,905
+80065,10417,03/03/2024 16:50,Completed,Mobile App,Delivery,,2.79,0.34,Mobile Wallet,152
+80066,10150,24/03/2024 09:52,Placed,Web,Pickup,3,0,1.93,PayPal,956
+80067,10471,13/03/2024 14:54,Preparing,Web,Delivery,,1.75,1.42,Card,106
+80068,10390,07/03/2024 11:17,Completed,Mobile App,Pickup,,0,0.75,Card,159
+80069,10325,19/03/2024 08:01,Completed,Mobile App,Delivery,,2.36,0.98,Mobile Wallet,184
+80070,10002,21/03/2024 20:44,Completed,Web,Delivery,,3.39,0.8,PayPal,164
+80071,10423,23/03/2024 12:21,Completed,Mobile App,Delivery,,3.49,0.68,Mobile Wallet,205
+80072,10067,03/03/2024 04:52,Placed,Web,Pickup,3,0,1.25,PayPal,676
+80073,10009,08/03/2024 04:33,Cancelled,Mobile App,Delivery,,1,1.92,Card,792
+80074,10353,30/03/2024 13:58,Completed,Web,Delivery,,3.62,1.75,Card,962
+80075,10336,04/03/2024 18:01,Completed,Web,Pickup,3,0,0.1,Mobile Wallet,986
+80076,10157,20/03/2024 12:50,Placed,Web,Delivery,,1,0.95,Card,806
+80077,10304,24/03/2024 15:22,Cancelled,Web,Delivery,,1.02,0.69,Card,591
+80078,10441,22/03/2024 17:46,Placed,Web,Pickup,2,0,0.77,Mobile Wallet,948
+80079,10413,05/03/2024 16:43,Completed,Mobile App,Delivery,,3.64,0.27,Card,322
+80080,10329,04/03/2024 02:43,Placed,Web,Delivery,,2.32,1.44,Mobile Wallet,683
+80081,10384,19/03/2024 17:41,Cancelled,Web,Delivery,,1.26,0.2,Card,197
+80082,10302,20/03/2024 13:00,Completed,Web,Pickup,3,0,0.5,Mobile Wallet,583
+80083,10044,26/03/2024 04:27,Completed,Web,Delivery,,3.54,1.32,PayPal,216
+80084,10106,18/03/2024 19:53,Completed,Web,Delivery,,3.35,1.59,Card,453
+80085,10254,11/03/2024 23:19,Cancelled,Web,Pickup,1,0,1.06,Card,528
+80086,10185,18/03/2024 14:31,Cancelled,Mobile App,Pickup,2,0,1.09,Card,826
+80087,10391,01/03/2024 18:13,Placed,Web,Pickup,1,0,0.52,Card,626
+80088,10473,19/03/2024 02:41,Completed,Mobile App,Delivery,,2.27,0.8,Mobile Wallet,410
+80089,10275,13/03/2024 15:04,Placed,Mobile App,Delivery,,1.24,1.84,Card,436
+80090,10275,27/03/2024 16:32,Placed,Mobile App,Pickup,,0,1.4,Mobile Wallet,256
+80091,10489,03/03/2024 15:14,Preparing,Web,Delivery,,3.77,0.23,Mobile Wallet,610
+80092,10312,15/03/2024 01:49,Preparing,Web,Delivery,,1.04,0.27,Card,737
+80093,10084,24/03/2024 19:15,Completed,Web,Pickup,3,0,0.74,Mobile Wallet,883
+80094,10400,02/03/2024 08:03,Completed,Mobile App,Pickup,1,0,0.54,Card,797
+80095,10135,23/03/2024 13:55,Cancelled,Mobile App,Delivery,,1.17,1.72,Card,731
+80096,10189,12/03/2024 14:39,Placed,Web,Delivery,,1.69,1.02,Card,554
+80097,10440,12/03/2024 03:06,Placed,Mobile App,Delivery,,2.09,1.84,Card,157
+80098,10477,26/03/2024 03:52,Cancelled,Web,Delivery,,1.97,0.83,Mobile Wallet,478
+80099,10164,27/03/2024 00:16,Completed,Web,Pickup,1,0,1,Card,789
+80100,10092,24/03/2024 11:21,Placed,Mobile App,Delivery,,1.21,0.93,PayPal,966
+80101,10397,04/03/2024 22:21,Cancelled,Web,Pickup,3,0,0.74,PayPal,766
+80102,10289,22/03/2024 02:43,Completed,Mobile App,Pickup,2,0,2,Card,30
+80103,10376,07/03/2024 20:27,Placed,Mobile App,Delivery,,1.07,1.08,Mobile Wallet,479
+80104,10430,16/03/2024 05:55,Placed,Mobile App,Delivery,,3.55,1.45,Card,578
+80105,10106,20/03/2024 02:33,Cancelled,Web,Delivery,,3.92,0.28,PayPal,473
+80106,10048,11/03/2024 12:49,Cancelled,Mobile App,Delivery,,2.38,1.5,Mobile Wallet,466
+80107,10049,30/03/2024 00:00,Cancelled,Web,Delivery,,2.78,0.12,Mobile Wallet,975
+80108,10494,11/03/2024 18:37,Completed,Mobile App,Delivery,,3.55,1.85,PayPal,768
+80109,10359,21/03/2024 14:31,Completed,Web,Pickup,3,0,0.15,Card,71
+80110,10070,08/03/2024 01:44,Placed,Web,Delivery,,2.35,0.63,Card,21
+80111,10275,21/03/2024 13:36,Completed,Mobile App,Pickup,2,0,0.53,Card,971
+80112,10047,14/03/2024 20:17,Placed,Web,Delivery,,3.51,0.66,Card,621
+80113,10365,17/03/2024 04:33,Cancelled,Web,Delivery,,3.03,0.52,Card,593
+80114,10016,26/03/2024 07:14,Preparing,Web,Pickup,,0,0.92,Card,733
+80115,10063,03/03/2024 19:21,Preparing,Web,Delivery,,1.59,0.8,Mobile Wallet,792
+80116,10323,27/03/2024 12:03,Completed,Web,Delivery,,1.07,0.13,Mobile Wallet,43
+80117,10228,05/03/2024 04:27,Completed,Web,Delivery,,1.13,0.92,Card,664
+80118,10474,23/03/2024 13:54,Placed,Mobile App,Pickup,,0,1.37,Card,444
+80119,10182,09/03/2024 12:25,Completed,Mobile App,Delivery,,2.34,0.3,Mobile Wallet,181
+80120,10318,30/03/2024 11:00,Completed,Mobile App,Delivery,,2.24,1.1,Card,846
+80121,10045,07/03/2024 05:53,Cancelled,Web,Pickup,,0,1.29,Mobile Wallet,903
+80122,10128,18/03/2024 09:47,Completed,Mobile App,Delivery,,2.63,0.97,Mobile Wallet,685
+80123,10258,13/03/2024 07:23,Preparing,Web,Pickup,,0,0.64,Card,500
+80124,10016,22/03/2024 11:12,Completed,Web,Pickup,1,0,1.95,Card,902
+80125,10127,13/03/2024 03:07,Placed,Web,Delivery,,2.73,1.97,PayPal,738
+80126,10182,09/03/2024 00:20,Preparing,Mobile App,Delivery,,3.42,1.4,Mobile Wallet,729
+80127,10015,26/03/2024 15:03,Preparing,Mobile App,Pickup,2,0,1.08,Card,227
+80128,10252,05/03/2024 02:35,Placed,Web,Delivery,,2.8,0.04,PayPal,485
+80129,10001,06/03/2024 22:31,Completed,Web,Pickup,2,0,1.84,PayPal,465
+80130,10031,07/03/2024 17:20,Preparing,Web,Delivery,,3.54,1.72,Card,198
+80131,10192,16/03/2024 07:36,Completed,Mobile App,Pickup,1,0,0.27,Card,757
+80132,10375,30/03/2024 13:04,Completed,Web,Pickup,,0,1.41,Mobile Wallet,199
+80133,10356,27/03/2024 19:17,Preparing,Mobile App,Pickup,2,0,0.61,Mobile Wallet,726
+80134,10151,09/03/2024 02:06,Placed,Mobile App,Delivery,,3.55,1.54,Mobile Wallet,715
+80135,10017,28/03/2024 09:58,Completed,Web,Delivery,,2.92,0.21,PayPal,13
+80136,10073,11/03/2024 19:57,Completed,Mobile App,Pickup,1,0,0.34,Card,989
+80137,10421,01/03/2024 12:26,Completed,Web,Pickup,,0,0.5,Card,67
+80138,10180,01/03/2024 01:23,Placed,Mobile App,Pickup,1,0,0.88,PayPal,831
+80139,10497,19/03/2024 20:13,Cancelled,Mobile App,Delivery,,2.05,0.75,PayPal,783
+80140,10404,08/03/2024 09:39,Cancelled,Web,Delivery,,3.4,0.07,Card,462
+80141,10164,04/03/2024 09:02,Completed,Web,Pickup,1,0,1.78,Card,636
+80142,10375,25/03/2024 21:31,Placed,Mobile App,Delivery,,2.78,1.23,PayPal,217
+80143,10361,20/03/2024 15:07,Preparing,Mobile App,Delivery,,1.47,0.2,Card,566
+80144,10499,19/03/2024 15:02,Completed,Mobile App,Delivery,,1.89,0.19,PayPal,609
+80145,10293,03/03/2024 11:32,Completed,Web,Pickup,2,0,0.86,PayPal,290
+80146,10422,05/03/2024 09:56,Placed,Web,Pickup,2,0,0.34,PayPal,811
+80147,10042,15/03/2024 00:48,Cancelled,Mobile App,Pickup,1,0,0.98,Mobile Wallet,273
+80148,10136,30/03/2024 05:05,Cancelled,Web,Delivery,,2.11,0.76,Card,767
+80149,10229,12/03/2024 23:35,Cancelled,Mobile App,Delivery,,1.79,1.67,Mobile Wallet,413
+80150,10032,05/03/2024 09:37,Placed,Mobile App,Delivery,,3.42,0.83,Mobile Wallet,613
+80151,10117,18/03/2024 14:49,Cancelled,Mobile App,Delivery,,2.72,0.47,PayPal,27
+80152,10041,23/03/2024 20:25,Preparing,Web,Pickup,1,0,1.9,PayPal,42
+80153,10089,10/03/2024 15:26,Preparing,Web,Delivery,,1.13,0.16,Mobile Wallet,600
+80154,10223,29/03/2024 13:05,Preparing,Mobile App,Delivery,,1.96,1.45,Card,357
+80155,10045,26/03/2024 02:59,Completed,Mobile App,Pickup,,0,1.04,Card,422
+80156,10403,19/03/2024 20:40,Preparing,Web,Pickup,1,0,1.13,Mobile Wallet,466
+80157,10389,05/03/2024 19:22,Placed,Mobile App,Delivery,,3.6,1.76,PayPal,792
+80158,10136,27/03/2024 00:48,Cancelled,Web,Pickup,,0,0.34,PayPal,424
+80159,10074,19/03/2024 00:18,Completed,Web,Pickup,1,0,0.1,PayPal,511
+80160,10472,01/03/2024 22:05,Completed,Mobile App,Pickup,3,0,0.62,PayPal,135
+80161,10440,11/03/2024 08:59,Preparing,Mobile App,Delivery,,3.92,0.89,PayPal,997
+80162,10138,09/03/2024 13:16,Cancelled,Web,Pickup,1,0,1.83,PayPal,566
+80163,10380,03/03/2024 13:23,Preparing,Web,Pickup,3,0,0.62,Mobile Wallet,121
+80164,10207,24/03/2024 20:39,Placed,Web,Delivery,,1.58,1.67,Card,280
+80165,10128,21/03/2024 18:33,Placed,Mobile App,Delivery,,3.11,0.55,PayPal,565
+80166,10259,02/03/2024 09:22,Preparing,Mobile App,Pickup,1,0,0.98,PayPal,792
+80167,10091,16/03/2024 16:00,Preparing,Mobile App,Pickup,3,0,1.5,Mobile Wallet,744
+80168,10047,18/03/2024 14:13,Placed,Web,Pickup,1,0,1.71,Card,552
+80169,10439,30/03/2024 11:06,Preparing,Web,Delivery,,1.81,0.82,Card,330
+80170,10443,22/03/2024 13:50,Preparing,Web,Delivery,,2.8,0.02,PayPal,240
+80171,10312,20/03/2024 06:54,Cancelled,Mobile App,Pickup,3,0,0.92,Card,680
+80172,10239,27/03/2024 14:24,Placed,Web,Pickup,,0,1.02,Mobile Wallet,989
+80173,10495,14/03/2024 14:00,Placed,Mobile App,Pickup,3,0,0.13,PayPal,933
+80174,10328,12/03/2024 21:14,Completed,Web,Pickup,3,0,0.3,Card,671
+80175,10461,28/03/2024 07:23,Cancelled,Mobile App,Delivery,,3.04,1.44,Mobile Wallet,710
+80176,10255,20/03/2024 01:11,Cancelled,Mobile App,Pickup,3,0,1.47,Mobile Wallet,978
+80177,10363,16/03/2024 14:49,Preparing,Mobile App,Delivery,,3.72,1.34,Mobile Wallet,633
+80178,10154,30/03/2024 22:17,Preparing,Mobile App,Delivery,,1.29,0.26,PayPal,93
+80179,10372,16/03/2024 06:36,Placed,Web,Delivery,,2.07,1.49,PayPal,711
+80180,10216,12/03/2024 20:36,Completed,Mobile App,Pickup,3,0,1.7,PayPal,58
+80181,10028,22/03/2024 11:47,Preparing,Web,Delivery,,3.6,0.76,PayPal,544
+80182,10212,07/03/2024 20:41,Preparing,Web,Delivery,,2.03,1.97,PayPal,81
+80183,10074,04/03/2024 16:16,Cancelled,Mobile App,Pickup,2,0,1.26,Card,598
+80184,10161,01/03/2024 05:08,Cancelled,Mobile App,Delivery,,1.63,1.55,Mobile Wallet,683
+80185,10392,23/03/2024 06:44,Placed,Web,Delivery,,2.84,1.27,PayPal,560
+80186,10220,01/03/2024 05:05,Placed,Web,Pickup,,0,1.46,Card,655
+80187,10457,01/03/2024 19:34,Placed,Web,Pickup,2,0,0.45,PayPal,394
+80188,10160,05/03/2024 16:11,Cancelled,Mobile App,Delivery,,1.5,1.65,PayPal,589
+80189,10486,24/03/2024 16:17,Completed,Mobile App,Pickup,,0,1.78,Card,675
+80190,10176,09/03/2024 13:48,Preparing,Mobile App,Pickup,3,0,0.04,Card,509
+80191,10373,10/03/2024 14:40,Placed,Web,Delivery,,1.37,1.42,Card,361
+80192,10193,28/03/2024 00:43,Placed,Web,Pickup,1,0,1.31,Card,100
+80193,10025,19/03/2024 23:13,Cancelled,Mobile App,Delivery,,1.37,0.51,Mobile Wallet,374
+80194,10079,29/03/2024 16:28,Placed,Mobile App,Delivery,,2.26,0.2,Mobile Wallet,426
+80195,10139,20/03/2024 01:28,Placed,Web,Delivery,,1.85,1.57,PayPal,936
+80196,10102,12/03/2024 23:15,Preparing,Mobile App,Delivery,,3.11,0.59,Card,826
+80197,10281,22/03/2024 21:00,Completed,Web,Pickup,2,0,0.01,Mobile Wallet,987
+80198,10046,27/03/2024 03:07,Cancelled,Web,Delivery,,3.85,1.56,Card,867
+80199,10371,12/03/2024 15:30,Preparing,Mobile App,Delivery,,3.97,0.59,PayPal,550
+80200,10026,08/03/2024 22:49,Placed,Mobile App,Delivery,,2.08,1.35,PayPal,843
+80201,10379,05/03/2024 07:45,Placed,Web,Delivery,,3.56,1.33,Card,635
+80202,10169,29/03/2024 07:10,Completed,Web,Pickup,,0,0.75,PayPal,844
+80203,10094,19/03/2024 05:45,Cancelled,Mobile App,Delivery,,1.82,0.77,PayPal,144
+80204,10410,06/03/2024 03:29,Preparing,Web,Pickup,2,0,1.96,Card,100
+80205,10054,26/03/2024 21:26,Cancelled,Web,Pickup,,0,1.22,PayPal,380
+80206,10314,06/03/2024 22:42,Cancelled,Mobile App,Delivery,,1.34,0.82,Card,102
+80207,10033,01/03/2024 13:30,Preparing,Mobile App,Pickup,3,0,1.04,Mobile Wallet,380
+80208,10359,20/03/2024 16:47,Preparing,Mobile App,Delivery,,2.04,1.35,PayPal,703
+80209,10077,01/03/2024 12:43,Preparing,Mobile App,Delivery,,3.56,1.74,Card,283
+80210,10385,11/03/2024 23:07,Completed,Mobile App,Pickup,3,0,0.1,Card,218
+80211,10282,11/03/2024 16:40,Placed,Mobile App,Pickup,,0,0.89,Mobile Wallet,806
+80212,10230,23/03/2024 16:26,Cancelled,Mobile App,Delivery,,1.36,0.99,Mobile Wallet,833
+80213,10010,19/03/2024 08:39,Cancelled,Web,Delivery,,2.67,0,Card,284
+80214,10406,30/03/2024 18:59,Cancelled,Mobile App,Pickup,2,0,0.73,Card,677
+80215,10419,21/03/2024 16:23,Completed,Mobile App,Delivery,,3.15,0.73,PayPal,332
+80216,10059,30/03/2024 23:42,Preparing,Web,Delivery,,2.02,1.66,PayPal,432
+80217,10281,03/03/2024 02:00,Preparing,Mobile App,Pickup,1,0,0.28,Mobile Wallet,371
+80218,10381,12/03/2024 13:45,Preparing,Web,Pickup,1,0,0.24,PayPal,745
+80219,10111,16/03/2024 09:06,Placed,Mobile App,Pickup,2,0,0.09,Mobile Wallet,868
+80220,10429,21/03/2024 12:04,Cancelled,Web,Delivery,,3.89,0.01,Mobile Wallet,932
+80221,10025,24/03/2024 03:14,Preparing,Web,Pickup,,0,1.46,Card,152
+80222,10054,23/03/2024 22:37,Cancelled,Mobile App,Pickup,3,0,1.96,Mobile Wallet,544
+80223,10391,13/03/2024 10:50,Cancelled,Mobile App,Delivery,,3.91,0.91,Card,719
+80224,10071,25/03/2024 22:21,Completed,Web,Pickup,3,0,0.4,Mobile Wallet,910
+80225,10366,07/03/2024 00:54,Preparing,Mobile App,Pickup,3,0,1.42,PayPal,748
+80226,10288,25/03/2024 07:09,Completed,Mobile App,Pickup,,0,1.62,Mobile Wallet,977
+80227,10055,18/03/2024 08:00,Preparing,Web,Delivery,,3.01,0.4,Card,852
+80228,10147,03/03/2024 19:45,Completed,Web,Pickup,2,0,1.51,Card,134
+80229,10184,29/03/2024 00:57,Preparing,Mobile App,Pickup,1,0,0.48,Mobile Wallet,363
+80230,10148,18/03/2024 08:47,Cancelled,Mobile App,Delivery,,3.87,1.95,PayPal,320
+80231,10495,01/03/2024 14:09,Completed,Web,Delivery,,2.86,1.56,PayPal,494
+80232,10425,29/03/2024 20:15,Completed,Web,Delivery,,3.33,1.93,PayPal,118
+80233,10230,04/03/2024 09:20,Preparing,Web,Delivery,,3.21,0.24,Card,786
+80234,10220,06/03/2024 22:04,Preparing,Mobile App,Pickup,3,0,0.01,PayPal,280
+80235,10364,02/03/2024 19:37,Preparing,Mobile App,Delivery,,2.79,1.55,Mobile Wallet,891
+80236,10316,27/03/2024 01:30,Completed,Web,Pickup,,0,1.57,PayPal,759
+80237,10270,09/03/2024 08:50,Placed,Web,Delivery,,2.25,1.07,Card,465
+80238,10179,10/03/2024 17:02,Completed,Mobile App,Delivery,,2.08,0.44,Mobile Wallet,965
+80239,10272,06/03/2024 05:18,Completed,Mobile App,Pickup,1,0,0.48,Mobile Wallet,633
+80240,10315,02/03/2024 19:33,Completed,Mobile App,Delivery,,3.75,1.89,PayPal,435
+80241,10132,24/03/2024 12:33,Completed,Mobile App,Pickup,1,0,0.97,PayPal,774
+80242,10460,15/03/2024 13:52,Placed,Web,Delivery,,1.5,1.91,Mobile Wallet,695
+80243,10274,29/03/2024 12:46,Placed,Web,Delivery,,3.01,1.55,Mobile Wallet,405
+80244,10218,10/03/2024 08:32,Cancelled,Web,Delivery,,3.24,0.31,PayPal,141
+80245,10368,04/03/2024 23:35,Placed,Web,Pickup,1,0,0.36,PayPal,765
+80246,10286,27/03/2024 04:00,Preparing,Mobile App,Delivery,,2.22,0.9,PayPal,236
+80247,10222,18/03/2024 17:26,Placed,Web,Pickup,1,0,1.28,Mobile Wallet,471
+80248,10033,04/03/2024 07:17,Completed,Web,Delivery,,1.87,1.37,Mobile Wallet,727
+80249,10045,18/03/2024 08:36,Cancelled,Web,Pickup,,0,0.95,Mobile Wallet,333
+80250,10113,18/03/2024 19:04,Completed,Web,Delivery,,1.89,1.77,Mobile Wallet,448
+80251,10332,26/03/2024 04:35,Preparing,Web,Pickup,1,0,0.08,Mobile Wallet,406
+80252,10306,14/03/2024 20:48,Preparing,Mobile App,Pickup,1,0,0.42,Mobile Wallet,173
+80253,10436,08/03/2024 07:48,Preparing,Web,Delivery,,2.85,0.51,Card,199
+80254,10093,25/03/2024 23:29,Cancelled,Web,Delivery,,1.87,0.13,Card,150
+80255,10102,17/03/2024 06:05,Preparing,Web,Pickup,3,0,0.2,Mobile Wallet,975
+80256,10036,15/03/2024 11:06,Cancelled,Mobile App,Delivery,,1.99,1.32,Mobile Wallet,651
+80257,10300,26/03/2024 17:44,Completed,Mobile App,Delivery,,3.88,0.34,PayPal,70
+80258,10127,30/03/2024 03:57,Cancelled,Mobile App,Delivery,,3.52,0.27,Mobile Wallet,58
+80259,10170,21/03/2024 06:26,Completed,Mobile App,Pickup,,0,0.97,Card,39
+80260,10090,13/03/2024 18:30,Preparing,Web,Delivery,,1.79,1.77,Card,885
+80261,10373,01/03/2024 20:20,Placed,Mobile App,Delivery,,3.31,0.43,Card,568
+80262,10283,30/03/2024 18:14,Preparing,Mobile App,Pickup,,0,0.78,Mobile Wallet,488
+80263,10376,22/03/2024 03:34,Placed,Mobile App,Pickup,2,0,0.73,Card,921
+80264,10340,28/03/2024 22:41,Preparing,Web,Delivery,,2.34,0.36,Mobile Wallet,177
+80265,10338,23/03/2024 00:06,Completed,Web,Delivery,,1.66,0.98,Card,536
+80266,10136,02/03/2024 22:45,Preparing,Mobile App,Pickup,2,0,0.78,PayPal,794
+80267,10452,02/03/2024 19:35,Completed,Web,Delivery,,3.11,1.04,PayPal,338
+80268,10428,18/03/2024 03:24,Cancelled,Mobile App,Pickup,2,0,1.18,Card,742
+80269,10265,11/03/2024 03:27,Cancelled,Mobile App,Pickup,,0,1.63,PayPal,991
+80270,10250,23/03/2024 20:08,Preparing,Mobile App,Pickup,1,0,0.33,Card,386
+80271,10264,07/03/2024 20:06,Preparing,Web,Pickup,2,0,0.72,Mobile Wallet,371
+80272,10419,11/03/2024 11:35,Cancelled,Mobile App,Delivery,,3.16,0.96,PayPal,971
+80273,10246,27/03/2024 21:18,Preparing,Mobile App,Delivery,,1.07,0.09,Mobile Wallet,303
+80274,10304,07/03/2024 03:09,Placed,Web,Delivery,,1.17,0.52,Card,785
+80275,10265,13/03/2024 21:36,Placed,Web,Pickup,1,0,0.9,PayPal,852
+80276,10445,10/03/2024 23:36,Cancelled,Web,Pickup,2,0,1.59,Card,693
+80277,10320,16/03/2024 14:17,Cancelled,Web,Pickup,2,0,0.46,PayPal,547
+80278,10068,01/03/2024 18:05,Preparing,Mobile App,Delivery,,3.48,1.21,Card,695
+80279,10244,25/03/2024 04:27,Placed,Web,Delivery,,2.45,0.26,Mobile Wallet,541
+80280,10277,30/03/2024 13:08,Cancelled,Mobile App,Delivery,,2.11,0.09,Mobile Wallet,894
+80281,10220,22/03/2024 22:36,Cancelled,Mobile App,Delivery,,2.77,1.48,Mobile Wallet,957
+80282,10295,20/03/2024 08:44,Preparing,Mobile App,Delivery,,2.43,0.47,Card,782
+80283,10146,09/03/2024 14:27,Placed,Web,Pickup,3,0,1.16,Card,970
+80284,10267,18/03/2024 01:37,Preparing,Mobile App,Delivery,,2.23,0.21,PayPal,55
+80285,10334,25/03/2024 09:34,Cancelled,Mobile App,Pickup,3,0,1.22,Mobile Wallet,384
+80286,10204,19/03/2024 19:21,Cancelled,Web,Delivery,,2.11,1.11,PayPal,150
+80287,10158,07/03/2024 06:48,Placed,Web,Pickup,,0,0.89,Mobile Wallet,723
+80288,10487,05/03/2024 13:31,Preparing,Mobile App,Delivery,,3.36,1.6,Mobile Wallet,263
+80289,10357,08/03/2024 07:34,Cancelled,Web,Delivery,,3.41,1.65,PayPal,296
+80290,10475,03/03/2024 21:59,Completed,Web,Pickup,1,0,0.74,Mobile Wallet,655
+80291,10020,28/03/2024 22:36,Completed,Web,Pickup,,0,1.89,Card,17
+80292,10328,01/03/2024 11:41,Preparing,Mobile App,Pickup,,0,0.39,Mobile Wallet,630
+80293,10262,28/03/2024 23:57,Preparing,Web,Delivery,,2.08,1.31,Card,685
+80294,10045,17/03/2024 01:42,Cancelled,Mobile App,Pickup,,0,1.17,Mobile Wallet,539
+80295,10008,05/03/2024 02:29,Completed,Mobile App,Delivery,,2.04,1.63,Card,397
+80296,10311,21/03/2024 16:43,Cancelled,Web,Delivery,,1.78,0.81,Card,70
+80297,10287,23/03/2024 21:35,Completed,Mobile App,Delivery,,3.84,1.61,PayPal,775
+80298,10449,18/03/2024 03:52,Cancelled,Web,Pickup,,0,1.51,PayPal,834
+80299,10349,22/03/2024 22:26,Placed,Mobile App,Pickup,1,0,0.14,Mobile Wallet,187
+80300,10404,11/03/2024 11:08,Completed,Mobile App,Delivery,,3.87,1.03,Card,207
+80301,10359,14/03/2024 01:47,Placed,Mobile App,Pickup,2,0,1.35,PayPal,318
+80302,10039,22/03/2024 16:31,Completed,Mobile App,Delivery,,1.66,1.15,Card,772
+80303,10485,23/03/2024 17:02,Preparing,Web,Delivery,,3.21,1.75,Card,128
+80304,10118,12/03/2024 08:44,Completed,Web,Delivery,,3.34,0.24,Card,980
+80305,10347,25/03/2024 15:26,Placed,Mobile App,Pickup,1,0,0.74,PayPal,510
+80306,10253,09/03/2024 07:44,Completed,Mobile App,Pickup,,0,0.44,Mobile Wallet,435
+80307,10066,24/03/2024 22:14,Cancelled,Mobile App,Delivery,,3.82,0.07,PayPal,329
+80308,10202,21/03/2024 19:22,Placed,Mobile App,Delivery,,1.95,0.02,Mobile Wallet,618
+80309,10108,15/03/2024 19:27,Completed,Mobile App,Pickup,1,0,0.37,PayPal,44
+80310,10122,28/03/2024 21:39,Completed,Mobile App,Pickup,,0,0.37,PayPal,811
+80311,10108,17/03/2024 14:45,Cancelled,Mobile App,Pickup,3,0,0.9,Mobile Wallet,821
+80312,10068,05/03/2024 13:05,Completed,Web,Delivery,,2.67,1.71,Card,801
+80313,10075,22/03/2024 12:37,Placed,Web,Delivery,,2.26,0.27,Mobile Wallet,661
+80314,10265,14/03/2024 15:43,Completed,Web,Pickup,,0,0.8,Mobile Wallet,696
+80315,10084,10/03/2024 19:20,Completed,Mobile App,Delivery,,3.52,0.19,Mobile Wallet,79
+80316,10172,17/03/2024 09:33,Completed,Mobile App,Pickup,3,0,0.04,Card,286
+80317,10180,27/03/2024 06:04,Preparing,Mobile App,Delivery,,2.07,1.35,PayPal,531
+80318,10397,18/03/2024 08:13,Completed,Mobile App,Pickup,1,0,1.26,Card,267
+80319,10445,30/03/2024 03:41,Completed,Mobile App,Delivery,,2.89,1.14,Card,126
+80320,10041,16/03/2024 15:19,Preparing,Mobile App,Delivery,,1.95,0.58,PayPal,731
+80321,10310,21/03/2024 05:56,Completed,Mobile App,Pickup,3,0,0.83,Card,67
+80322,10438,06/03/2024 16:34,Preparing,Mobile App,Delivery,,3.82,1.4,Card,371
+80323,10108,19/03/2024 01:40,Placed,Web,Delivery,,1.19,1.76,Mobile Wallet,810
+80324,10028,19/03/2024 01:38,Placed,Web,Delivery,,1.79,0.31,Mobile Wallet,565
+80325,10477,11/03/2024 10:31,Preparing,Mobile App,Pickup,3,0,0.89,Card,408
+80326,10068,02/03/2024 07:12,Placed,Mobile App,Delivery,,3.58,0.65,PayPal,129
+80327,10240,07/03/2024 03:34,Preparing,Mobile App,Pickup,,0,1.26,Mobile Wallet,530
+80328,10450,16/03/2024 19:12,Cancelled,Web,Pickup,3,0,1.61,PayPal,515
+80329,10158,12/03/2024 19:46,Preparing,Mobile App,Pickup,,0,0.02,Mobile Wallet,166
+80330,10418,16/03/2024 15:36,Completed,Mobile App,Delivery,,2.61,1.38,PayPal,964
+80331,10485,01/03/2024 09:58,Cancelled,Mobile App,Pickup,3,0,1.19,Card,980
+80332,10281,19/03/2024 17:43,Cancelled,Mobile App,Pickup,2,0,0.5,Mobile Wallet,96
+80333,10378,11/03/2024 00:56,Completed,Web,Pickup,,0,0.84,Card,640
+80334,10265,30/03/2024 12:17,Completed,Mobile App,Pickup,3,0,0.38,Card,47
+80335,10094,14/03/2024 04:18,Placed,Mobile App,Delivery,,2.85,0.54,Mobile Wallet,32
+80336,10252,15/03/2024 14:13,Placed,Web,Delivery,,1.15,1.07,Card,251
+80337,10498,13/03/2024 20:08,Completed,Web,Delivery,,3.15,1.45,Card,451
+80338,10047,01/03/2024 16:05,Cancelled,Web,Delivery,,2.03,0.62,PayPal,148
+80339,10191,16/03/2024 00:43,Placed,Web,Pickup,1,0,0.11,PayPal,409
+80340,10037,09/03/2024 17:55,Completed,Mobile App,Pickup,2,0,1.66,Card,478
+80341,10499,18/03/2024 12:18,Cancelled,Web,Delivery,,3.21,0.07,PayPal,52
+80342,10377,24/03/2024 17:13,Preparing,Mobile App,Delivery,,2.17,1.92,PayPal,887
+80343,10082,26/03/2024 00:17,Placed,Mobile App,Delivery,,2.44,0.6,PayPal,164
+80344,10455,10/03/2024 21:52,Placed,Web,Delivery,,2.9,0.65,Card,316
+80345,10407,19/03/2024 00:19,Preparing,Web,Pickup,1,0,1.94,Mobile Wallet,990
+80346,10402,17/03/2024 21:39,Placed,Web,Pickup,2,0,0.32,Card,289
+80347,10352,03/03/2024 17:17,Completed,Web,Pickup,1,0,1.4,Card,9
+80348,10065,15/03/2024 09:57,Completed,Mobile App,Pickup,2,0,1.47,Card,413
+80349,10353,07/03/2024 03:09,Completed,Web,Pickup,3,0,0.97,PayPal,200
+80350,10287,09/03/2024 15:17,Preparing,Mobile App,Pickup,,0,0.65,PayPal,462
+80351,10141,04/03/2024 03:13,Preparing,Mobile App,Delivery,,1.89,0.53,PayPal,100
+80352,10233,30/03/2024 00:53,Cancelled,Web,Delivery,,3.65,1.24,PayPal,375
+80353,10398,15/03/2024 14:17,Placed,Mobile App,Delivery,,1.57,1.37,Mobile Wallet,47
+80354,10079,19/03/2024 15:36,Completed,Web,Pickup,3,0,0.19,Mobile Wallet,468
+80355,10035,06/03/2024 21:44,Preparing,Web,Delivery,,1.61,0.97,Card,628
+80356,10017,24/03/2024 22:20,Completed,Web,Pickup,,0,0.73,Mobile Wallet,520
+80357,10368,01/03/2024 14:17,Preparing,Mobile App,Delivery,,3.79,1.66,PayPal,18
+80358,10411,17/03/2024 10:13,Cancelled,Mobile App,Delivery,,3.38,0.12,Mobile Wallet,316
+80359,10137,04/03/2024 04:52,Completed,Web,Delivery,,3.83,1.92,Card,234
+80360,10052,25/03/2024 04:42,Cancelled,Web,Delivery,,1.58,1.31,Mobile Wallet,739
+80361,10321,26/03/2024 09:56,Cancelled,Web,Delivery,,3.3,1.15,Mobile Wallet,971
+80362,10235,08/03/2024 14:12,Preparing,Mobile App,Pickup,1,0,1.01,Mobile Wallet,156
+80363,10081,15/03/2024 08:13,Completed,Mobile App,Pickup,3,0,0.82,Mobile Wallet,627
+80364,10221,26/03/2024 15:06,Preparing,Mobile App,Pickup,2,0,1.53,Mobile Wallet,213
+80365,10131,21/03/2024 08:47,Cancelled,Web,Pickup,,0,1.45,PayPal,322
+80366,10306,24/03/2024 13:22,Preparing,Mobile App,Delivery,,1.02,1.97,Card,693
+80367,10439,13/03/2024 13:25,Preparing,Web,Pickup,1,0,0.08,PayPal,572
+80368,10080,13/03/2024 01:26,Completed,Web,Delivery,,1.7,1.62,Card,213
+80369,10293,04/03/2024 12:19,Completed,Mobile App,Pickup,2,0,0.35,Mobile Wallet,957
+80370,10360,28/03/2024 02:09,Completed,Web,Delivery,,3.19,1.15,Card,354
+80371,10400,16/03/2024 05:14,Completed,Mobile App,Delivery,,2.25,1.74,Card,947
+80372,10383,29/03/2024 20:22,Cancelled,Web,Delivery,,1.91,0.08,Mobile Wallet,848
+80373,10290,15/03/2024 20:59,Preparing,Web,Delivery,,1.15,1.46,PayPal,631
+80374,10498,11/03/2024 02:34,Cancelled,Mobile App,Pickup,1,0,1.57,Card,103
+80375,10068,22/03/2024 15:45,Placed,Mobile App,Pickup,1,0,0.53,PayPal,790
+80376,10257,07/03/2024 03:18,Cancelled,Web,Pickup,2,0,0.98,Mobile Wallet,958
+80377,10293,26/03/2024 12:56,Preparing,Web,Delivery,,1.21,1.55,PayPal,293
+80378,10351,06/03/2024 02:54,Cancelled,Mobile App,Delivery,,2.1,0.38,PayPal,548
+80379,10305,14/03/2024 20:56,Preparing,Mobile App,Delivery,,2.85,1.98,PayPal,858
+80380,10320,21/03/2024 01:06,Placed,Web,Delivery,,1.6,0.75,Mobile Wallet,508
+80381,10437,06/03/2024 02:44,Placed,Web,Delivery,,3.85,1.85,PayPal,306
+80382,10008,14/03/2024 21:16,Cancelled,Mobile App,Pickup,1,0,0.05,Card,657
+80383,10379,10/03/2024 06:36,Completed,Mobile App,Delivery,,2.87,1.98,Mobile Wallet,280
+80384,10358,18/03/2024 03:21,Placed,Mobile App,Delivery,,1.51,0.57,Mobile Wallet,470
+80385,10317,22/03/2024 03:51,Placed,Web,Pickup,1,0,0.78,PayPal,303
+80386,10340,01/03/2024 20:50,Completed,Mobile App,Pickup,1,0,0.46,PayPal,336
+80387,10261,15/03/2024 08:33,Cancelled,Web,Delivery,,1.56,1,PayPal,489
+80388,10288,02/03/2024 19:25,Preparing,Mobile App,Delivery,,2,0.79,Card,242
+80389,10010,17/03/2024 04:10,Completed,Web,Pickup,3,0,1.99,Mobile Wallet,741
+80390,10142,29/03/2024 11:31,Completed,Mobile App,Delivery,,3.67,1.63,Card,684
+80391,10484,07/03/2024 21:42,Completed,Mobile App,Pickup,2,0,1.31,Card,515
+80392,10374,19/03/2024 23:50,Preparing,Web,Pickup,2,0,0.85,PayPal,227
+80393,10466,25/03/2024 16:15,Preparing,Web,Pickup,,0,1.3,Mobile Wallet,766
+80394,10278,07/03/2024 06:51,Completed,Web,Delivery,,2.29,1.82,Card,681
+80395,10336,15/03/2024 10:47,Placed,Web,Delivery,,1.55,1.68,Card,541
+80396,10373,15/03/2024 12:05,Cancelled,Mobile App,Delivery,,1.91,1.49,Mobile Wallet,561
+80397,10478,09/03/2024 13:16,Placed,Web,Pickup,2,0,0.37,Mobile Wallet,875
+80398,10316,28/03/2024 03:23,Preparing,Web,Pickup,2,0,1.37,PayPal,94
+80399,10041,23/03/2024 20:40,Cancelled,Mobile App,Pickup,2,0,0.37,PayPal,426
+80400,10252,08/03/2024 10:53,Preparing,Web,Pickup,2,0,0.06,Card,23
+80401,10474,11/03/2024 03:05,Preparing,Web,Pickup,,0,0.13,PayPal,75
+80402,10444,21/03/2024 19:45,Preparing,Mobile App,Pickup,3,0,0.81,Card,958
+80403,10312,18/03/2024 22:31,Placed,Web,Pickup,3,0,0.9,Card,419
+80404,10450,24/03/2024 14:33,Cancelled,Web,Delivery,,2.67,1.03,Mobile Wallet,392
+80405,10493,09/03/2024 15:22,Completed,Mobile App,Delivery,,2.19,0.61,PayPal,700
+80406,10237,20/03/2024 05:26,Completed,Web,Delivery,,3.07,1.81,PayPal,551
+80407,10425,23/03/2024 18:51,Placed,Web,Pickup,1,0,1.56,Mobile Wallet,24
+80408,10280,18/03/2024 21:20,Cancelled,Mobile App,Delivery,,2.35,0.36,Mobile Wallet,844
+80409,10460,21/03/2024 16:38,Placed,Mobile App,Delivery,,1.97,1.3,Mobile Wallet,194
+80410,10408,06/03/2024 14:56,Placed,Web,Delivery,,3.12,1.27,Card,959
+80411,10269,18/03/2024 05:37,Cancelled,Web,Pickup,2,0,1.54,PayPal,35
+80412,10290,08/03/2024 09:04,Preparing,Web,Delivery,,3.31,0.1,PayPal,46
+80413,10159,29/03/2024 12:15,Preparing,Web,Pickup,3,0,1.8,Card,516
+80414,10002,21/03/2024 20:57,Cancelled,Mobile App,Pickup,1,0,1.09,Card,792
+80415,10312,10/03/2024 20:53,Cancelled,Mobile App,Pickup,2,0,0.82,Card,424
+80416,10308,12/03/2024 03:17,Completed,Web,Delivery,,1.15,0.3,Mobile Wallet,508
+80417,10179,07/03/2024 14:47,Placed,Mobile App,Delivery,,1.99,0.18,Card,714
+80418,10214,08/03/2024 08:13,Completed,Web,Delivery,,3.9,1.5,PayPal,773
+80419,10477,05/03/2024 05:43,Completed,Mobile App,Delivery,,2.11,0.76,Card,725
+80420,10389,14/03/2024 07:51,Cancelled,Web,Pickup,1,0,0.24,PayPal,992
+80421,10169,10/03/2024 12:20,Placed,Web,Pickup,2,0,1.14,Mobile Wallet,262
+80422,10271,23/03/2024 00:17,Completed,Mobile App,Delivery,,2.83,0.63,Mobile Wallet,380
+80423,10295,28/03/2024 22:58,Cancelled,Mobile App,Pickup,2,0,0.99,Card,387
+80424,10453,14/03/2024 05:17,Preparing,Web,Delivery,,1.35,0.93,Card,688
+80425,10378,29/03/2024 00:04,Cancelled,Mobile App,Delivery,,1.14,0.7,Mobile Wallet,931
+80426,10109,30/03/2024 03:43,Preparing,Mobile App,Delivery,,1.76,0.14,PayPal,773
+80427,10260,06/03/2024 04:20,Completed,Mobile App,Pickup,1,0,0.79,Mobile Wallet,246
+80428,10316,08/03/2024 23:50,Preparing,Mobile App,Delivery,,3.5,1.84,PayPal,665
+80429,10470,30/03/2024 09:13,Preparing,Mobile App,Pickup,1,0,0.31,PayPal,510
+80430,10457,19/03/2024 20:08,Placed,Mobile App,Pickup,,0,1.13,Mobile Wallet,209
+80431,10162,10/03/2024 11:28,Completed,Mobile App,Delivery,,1.2,0.3,Card,227
+80432,10174,26/03/2024 23:39,Cancelled,Web,Pickup,2,0,1.19,PayPal,201
+80433,10362,13/03/2024 08:32,Cancelled,Web,Pickup,1,0,0.99,Card,671
+80434,10191,10/03/2024 20:04,Completed,Web,Pickup,3,0,0.22,Card,173
+80435,10399,05/03/2024 05:08,Cancelled,Web,Delivery,,3.4,1.81,Card,911
+80436,10098,24/03/2024 19:56,Completed,Mobile App,Pickup,,0,0.29,Card,7
+80437,10421,10/03/2024 08:07,Placed,Mobile App,Delivery,,2.16,1.73,Card,155
+80438,10003,28/03/2024 01:07,Placed,Mobile App,Pickup,1,0,0.93,Card,633
+80439,10053,27/03/2024 06:50,Completed,Web,Pickup,1,0,0.64,Card,565
+80440,10147,21/03/2024 01:48,Placed,Mobile App,Pickup,3,0,0.3,PayPal,18
+80441,10059,29/03/2024 08:25,Placed,Web,Delivery,,2.63,1.1,PayPal,99
+80442,10073,08/03/2024 19:04,Placed,Mobile App,Pickup,2,0,1.23,PayPal,815
+80443,10277,06/03/2024 22:04,Placed,Mobile App,Pickup,1,0,1.81,Card,250
+80444,10055,04/03/2024 22:03,Cancelled,Mobile App,Pickup,1,0,0.36,Mobile Wallet,416
+80445,10457,15/03/2024 05:16,Completed,Web,Pickup,3,0,1.43,Mobile Wallet,10
+80446,10415,22/03/2024 04:39,Preparing,Web,Delivery,,3.44,1.84,PayPal,879
+80447,10050,30/03/2024 07:52,Cancelled,Mobile App,Pickup,3,0,0.46,Card,923
+80448,10074,18/03/2024 20:15,Preparing,Mobile App,Pickup,3,0,1.58,PayPal,557
+80449,10233,03/03/2024 23:23,Cancelled,Web,Pickup,1,0,0.7,PayPal,213
+80450,10434,13/03/2024 20:18,Completed,Web,Delivery,,2.52,0.81,Mobile Wallet,167
+80451,10408,15/03/2024 19:56,Placed,Mobile App,Delivery,,2.6,0.8,PayPal,394
+80452,10123,25/03/2024 22:30,Preparing,Mobile App,Delivery,,2.15,0.68,Mobile Wallet,998
+80453,10303,26/03/2024 19:32,Completed,Web,Pickup,,0,0.35,Mobile Wallet,78
+80454,10040,27/03/2024 22:48,Cancelled,Mobile App,Pickup,1,0,1.11,PayPal,650
+80455,10091,04/03/2024 04:01,Placed,Mobile App,Pickup,,0,0.65,Mobile Wallet,365
+80456,10339,05/03/2024 02:53,Preparing,Web,Delivery,,3.66,1.81,Mobile Wallet,634
+80457,10415,07/03/2024 16:15,Preparing,Mobile App,Delivery,,2.59,0.78,Mobile Wallet,158
+80458,10229,10/03/2024 08:38,Completed,Mobile App,Delivery,,2.71,1.83,PayPal,370
+80459,10471,05/03/2024 01:31,Placed,Mobile App,Pickup,3,0,1.7,PayPal,780
+80460,10032,01/03/2024 00:55,Completed,Web,Pickup,1,0,1.72,Card,460
+80461,10121,29/03/2024 10:54,Completed,Mobile App,Pickup,,0,0.81,PayPal,96
+80462,10280,08/03/2024 21:24,Cancelled,Web,Delivery,,1.56,0.77,PayPal,398
+80463,10431,14/03/2024 03:05,Preparing,Web,Pickup,2,0,0.02,Mobile Wallet,174
+80464,10009,23/03/2024 03:36,Cancelled,Web,Delivery,,1.25,1.28,PayPal,505
+80465,10441,29/03/2024 08:45,Preparing,Mobile App,Pickup,,0,1.02,Mobile Wallet,307
+80466,10420,17/03/2024 04:05,Preparing,Web,Pickup,,0,0.85,Card,253
+80467,10296,23/03/2024 20:01,Completed,Mobile App,Pickup,2,0,1.85,Mobile Wallet,139
+80468,10188,02/03/2024 17:21,Cancelled,Mobile App,Delivery,,1.34,0.96,Mobile Wallet,636
+80469,10041,24/03/2024 22:58,Completed,Mobile App,Delivery,,2.55,1.05,Mobile Wallet,441
+80470,10046,22/03/2024 12:02,Placed,Mobile App,Delivery,,2.84,1.81,Mobile Wallet,182
+80471,10399,22/03/2024 08:07,Cancelled,Mobile App,Delivery,,2.72,0.66,PayPal,590
+80472,10492,08/03/2024 14:57,Placed,Mobile App,Pickup,3,0,1.45,Mobile Wallet,117
+80473,10134,29/03/2024 15:21,Cancelled,Web,Delivery,,2.72,1.31,PayPal,976
+80474,10415,14/03/2024 01:16,Cancelled,Web,Delivery,,1.38,0.15,PayPal,299
+80475,10130,29/03/2024 00:36,Completed,Mobile App,Delivery,,3.57,0.03,Card,649
+80476,10310,27/03/2024 22:22,Preparing,Mobile App,Delivery,,2.11,0.35,Mobile Wallet,387
+80477,10121,25/03/2024 00:02,Placed,Mobile App,Pickup,2,0,1.97,Card,548
+80478,10305,23/03/2024 13:42,Cancelled,Mobile App,Delivery,,1.71,0.88,Mobile Wallet,654
+80479,10086,27/03/2024 07:03,Completed,Web,Delivery,,2.93,1.51,Card,663
+80480,10027,22/03/2024 02:49,Cancelled,Mobile App,Delivery,,1.9,1.49,Mobile Wallet,816
+80481,10120,22/03/2024 14:22,Completed,Web,Pickup,,0,1.06,PayPal,523
+80482,10007,18/03/2024 09:15,Completed,Web,Pickup,,0,0.19,Mobile Wallet,696
+80483,10327,28/03/2024 18:48,Completed,Mobile App,Pickup,,0,0.54,Card,303
+80484,10131,12/03/2024 00:06,Preparing,Mobile App,Pickup,,0,1.36,Card,964
+80485,10161,01/03/2024 09:15,Placed,Web,Delivery,,2.23,1.05,Mobile Wallet,212
+80486,10229,13/03/2024 21:26,Completed,Web,Pickup,2,0,0.07,Mobile Wallet,714
+80487,10048,28/03/2024 00:57,Preparing,Web,Delivery,,3.12,0.24,Mobile Wallet,728
+80488,10067,06/03/2024 01:04,Preparing,Mobile App,Pickup,2,0,0.59,Mobile Wallet,820
+80489,10480,30/03/2024 01:43,Cancelled,Mobile App,Delivery,,3.31,1.38,Mobile Wallet,566
+80490,10395,08/03/2024 08:54,Placed,Mobile App,Pickup,3,0,1.55,PayPal,817
+80491,10199,12/03/2024 18:03,Completed,Web,Pickup,1,0,0.88,PayPal,30
+80492,10476,28/03/2024 18:36,Cancelled,Web,Delivery,,2.94,0.22,Mobile Wallet,722
+80493,10394,28/03/2024 22:36,Placed,Mobile App,Pickup,2,0,1.43,Card,819
+80494,10018,04/03/2024 04:54,Completed,Mobile App,Delivery,,1.06,1,Mobile Wallet,269
+80495,10328,02/03/2024 17:19,Cancelled,Mobile App,Delivery,,1.45,0.66,PayPal,626
+80496,10295,24/03/2024 10:56,Cancelled,Mobile App,Delivery,,2.31,1.69,Card,469
+80497,10277,01/03/2024 03:36,Cancelled,Mobile App,Delivery,,1.36,1.07,PayPal,87
+80498,10171,03/03/2024 12:17,Placed,Mobile App,Pickup,,0,1.07,PayPal,188
+80499,10042,30/03/2024 11:33,Preparing,Web,Pickup,3,0,1.11,PayPal,142
+80500,10339,14/03/2024 14:26,Cancelled,Web,Delivery,,2.89,0.72,Card,942
+80501,10454,07/03/2024 08:51,Placed,Web,Pickup,2,0,0.05,Mobile Wallet,192
+80502,10123,03/03/2024 20:48,Completed,Mobile App,Pickup,,0,1.07,PayPal,10
+80503,10495,02/03/2024 16:27,Completed,Web,Delivery,,2.01,1.44,PayPal,669
+80504,10061,30/03/2024 18:10,Cancelled,Web,Delivery,,3.22,0.47,Card,861
+80505,10019,23/03/2024 06:00,Placed,Mobile App,Delivery,,3.72,1.24,Card,815
+80506,10360,01/03/2024 15:41,Preparing,Web,Delivery,,3.71,1.64,Card,296
+80507,10234,27/03/2024 21:34,Placed,Web,Delivery,,1.34,1.19,Mobile Wallet,116
+80508,10113,10/03/2024 05:20,Cancelled,Mobile App,Delivery,,3.43,1.96,Mobile Wallet,775
+80509,10206,27/03/2024 05:06,Preparing,Mobile App,Pickup,1,0,1.67,Card,436
+80510,10392,27/03/2024 23:48,Preparing,Mobile App,Delivery,,1.19,0.55,PayPal,34
+80511,10087,20/03/2024 23:08,Preparing,Web,Pickup,2,0,0.27,Mobile Wallet,121
+80512,10314,01/03/2024 17:04,Cancelled,Web,Pickup,2,0,0.01,Card,439
+80513,10475,30/03/2024 15:53,Completed,Mobile App,Delivery,,3.08,1.58,PayPal,61
+80514,10355,10/03/2024 09:10,Preparing,Mobile App,Delivery,,2.57,0.82,Card,300
+80515,10313,28/03/2024 03:17,Preparing,Mobile App,Delivery,,2.84,0.18,PayPal,769
+80516,10179,26/03/2024 09:10,Preparing,Web,Pickup,1,0,0.24,Mobile Wallet,887
+80517,10049,22/03/2024 03:02,Preparing,Mobile App,Pickup,2,0,0.11,Card,864
+80518,10408,22/03/2024 14:11,Cancelled,Web,Delivery,,1.48,1.85,Card,463
+80519,10331,10/03/2024 12:55,Cancelled,Mobile App,Pickup,3,0,0.67,PayPal,768
+80520,10023,03/03/2024 09:17,Preparing,Web,Delivery,,3.36,0.97,Card,500
+80521,10037,21/03/2024 05:51,Completed,Mobile App,Delivery,,1.6,1.35,PayPal,681
+80522,10118,15/03/2024 20:13,Preparing,Web,Delivery,,1.71,0.83,Card,440
+80523,10193,04/03/2024 08:18,Cancelled,Mobile App,Delivery,,1.16,0.87,Card,561
+80524,10476,18/03/2024 15:04,Completed,Web,Pickup,2,0,0.92,Card,699
+80525,10324,10/03/2024 04:52,Completed,Web,Pickup,3,0,0.06,Mobile Wallet,952
+80526,10031,06/03/2024 01:21,Cancelled,Mobile App,Pickup,2,0,0.84,PayPal,706
+80527,10113,30/03/2024 00:51,Preparing,Web,Pickup,2,0,0.17,Mobile Wallet,956
+80528,10251,27/03/2024 22:09,Cancelled,Mobile App,Delivery,,1.84,1.46,Mobile Wallet,381
+80529,10447,12/03/2024 06:41,Completed,Mobile App,Delivery,,2.74,1.78,Mobile Wallet,672
+80530,10485,27/03/2024 02:38,Placed,Mobile App,Delivery,,3.94,0.08,PayPal,80
+80531,10376,20/03/2024 08:58,Cancelled,Mobile App,Delivery,,3.43,1.39,Card,713
+80532,10232,04/03/2024 18:45,Placed,Mobile App,Pickup,2,0,1.9,Card,73
+80533,10184,30/03/2024 11:23,Placed,Web,Pickup,2,0,0.96,PayPal,377
+80534,10083,21/03/2024 16:48,Cancelled,Web,Pickup,1,0,1.75,PayPal,544
+80535,10095,29/03/2024 19:50,Placed,Web,Pickup,,0,0.77,Mobile Wallet,740
+80536,10171,14/03/2024 11:57,Cancelled,Mobile App,Delivery,,3.09,1.23,Mobile Wallet,704
+80537,10407,04/03/2024 16:25,Completed,Web,Delivery,,2.54,1.82,PayPal,771
+80538,10455,06/03/2024 01:12,Cancelled,Mobile App,Delivery,,2.4,0.08,PayPal,440
+80539,10090,26/03/2024 12:29,Preparing,Web,Delivery,,3.94,0.48,Card,87
+80540,10333,11/03/2024 06:14,Completed,Mobile App,Pickup,2,0,1.8,Mobile Wallet,868
+80541,10349,03/03/2024 11:29,Placed,Mobile App,Pickup,3,0,0.69,PayPal,662
+80542,10257,22/03/2024 09:32,Completed,Mobile App,Delivery,,2.86,1.6,Mobile Wallet,116
+80543,10415,09/03/2024 13:43,Cancelled,Web,Delivery,,1.24,1.8,PayPal,13
+80544,10491,05/03/2024 23:27,Preparing,Mobile App,Delivery,,1.34,0.3,Card,860
+80545,10448,24/03/2024 16:43,Placed,Mobile App,Delivery,,2.25,1.36,Card,789
+80546,10243,21/03/2024 04:48,Placed,Mobile App,Pickup,,0,0.38,Card,221
+80547,10447,24/03/2024 15:33,Completed,Mobile App,Delivery,,2.74,1.31,PayPal,644
+80548,10249,14/03/2024 20:08,Preparing,Mobile App,Pickup,,0,0.34,PayPal,550
+80549,10117,14/03/2024 02:43,Placed,Web,Pickup,3,0,0.71,PayPal,944
+80550,10490,29/03/2024 03:42,Preparing,Mobile App,Delivery,,1.55,0.35,Mobile Wallet,401
+80551,10355,08/03/2024 08:07,Preparing,Web,Delivery,,1.12,0.63,Card,251
+80552,10226,09/03/2024 09:31,Preparing,Web,Pickup,3,0,1.33,PayPal,624
+80553,10076,25/03/2024 13:40,Preparing,Mobile App,Pickup,,0,0.24,Card,725
+80554,10208,21/03/2024 20:18,Completed,Web,Pickup,2,0,0.01,Mobile Wallet,356
+80555,10280,22/03/2024 13:38,Completed,Web,Pickup,3,0,1.6,Mobile Wallet,908
+80556,10465,06/03/2024 02:40,Cancelled,Web,Pickup,3,0,0.28,Mobile Wallet,440
+80557,10060,19/03/2024 06:41,Preparing,Mobile App,Pickup,1,0,0.71,PayPal,79
+80558,10029,27/03/2024 13:15,Preparing,Mobile App,Delivery,,1.59,0.17,PayPal,880
+80559,10347,24/03/2024 07:00,Cancelled,Web,Delivery,,2.47,1.21,Mobile Wallet,588
+80560,10484,17/03/2024 10:22,Cancelled,Web,Delivery,,3.15,0.86,PayPal,884
+80561,10191,13/03/2024 22:54,Completed,Mobile App,Delivery,,1.92,0.89,Mobile Wallet,943
+80562,10045,21/03/2024 05:12,Cancelled,Mobile App,Delivery,,1.87,1.61,PayPal,936
+80563,10374,27/03/2024 17:21,Placed,Web,Pickup,2,0,0.42,PayPal,738
+80564,10445,27/03/2024 21:10,Cancelled,Web,Pickup,1,0,0.01,Mobile Wallet,123
+80565,10469,08/03/2024 23:01,Cancelled,Web,Pickup,,0,0.4,PayPal,899
+80566,10149,14/03/2024 17:51,Completed,Mobile App,Pickup,1,0,1.12,PayPal,567
+80567,10115,01/03/2024 02:40,Preparing,Mobile App,Delivery,,1.9,1.28,Mobile Wallet,804
+80568,10242,30/03/2024 18:08,Completed,Mobile App,Delivery,,1.54,1.81,Mobile Wallet,606
+80569,10126,06/03/2024 10:22,Completed,Mobile App,Delivery,,3.98,0.13,Mobile Wallet,816
+80570,10186,12/03/2024 17:42,Cancelled,Web,Pickup,,0,0.75,Mobile Wallet,555
+80571,10295,12/03/2024 19:29,Preparing,Web,Delivery,,1.44,0.92,Mobile Wallet,778
+80572,10070,03/03/2024 09:46,Completed,Mobile App,Pickup,2,0,0.84,PayPal,543
+80573,10025,25/03/2024 02:28,Placed,Web,Pickup,3,0,1.53,Card,287
+80574,10392,28/03/2024 06:00,Preparing,Mobile App,Delivery,,3.62,1.65,Mobile Wallet,718
+80575,10410,17/03/2024 11:58,Placed,Mobile App,Pickup,3,0,1.65,Card,518
+80576,10071,23/03/2024 01:38,Cancelled,Mobile App,Pickup,3,0,1.84,Card,582
+80577,10053,08/03/2024 00:48,Preparing,Web,Delivery,,3.39,1.12,Mobile Wallet,268
+80578,10426,19/03/2024 23:51,Cancelled,Web,Delivery,,1.35,0.26,Card,464
+80579,10246,17/03/2024 12:01,Preparing,Mobile App,Pickup,3,0,1.78,Mobile Wallet,789
+80580,10268,14/03/2024 20:47,Placed,Web,Pickup,2,0,0.44,Mobile Wallet,322
+80581,10073,14/03/2024 23:47,Preparing,Web,Delivery,,1.39,0.16,Mobile Wallet,316
+80582,10391,04/03/2024 12:54,Placed,Mobile App,Delivery,,3.27,0.09,Card,827
+80583,10017,22/03/2024 08:21,Placed,Mobile App,Delivery,,1.13,0.6,Card,878
+80584,10387,06/03/2024 15:12,Preparing,Web,Delivery,,1.55,0.7,Card,526
+80585,10075,17/03/2024 00:41,Preparing,Web,Pickup,3,0,1.01,Card,975
+80586,10051,25/03/2024 01:37,Preparing,Web,Delivery,,3.89,0.34,Mobile Wallet,105
+80587,10003,10/03/2024 17:45,Cancelled,Mobile App,Delivery,,3.09,0.37,Mobile Wallet,203
+80588,10491,09/03/2024 05:32,Completed,Mobile App,Delivery,,2.27,1.03,PayPal,266
+80589,10058,22/03/2024 04:53,Placed,Web,Pickup,1,0,0.99,PayPal,662
+80590,10361,04/03/2024 17:50,Completed,Mobile App,Pickup,1,0,0.23,PayPal,44
+80591,10234,11/03/2024 06:42,Cancelled,Mobile App,Pickup,,0,1.97,PayPal,31
+80592,10097,22/03/2024 15:33,Completed,Web,Delivery,,1.04,1.35,Mobile Wallet,931
+80593,10054,24/03/2024 18:53,Placed,Web,Pickup,,0,0.29,PayPal,629
+80594,10356,08/03/2024 16:17,Placed,Mobile App,Delivery,,3.93,0.68,Mobile Wallet,564
+80595,10433,11/03/2024 14:21,Cancelled,Mobile App,Pickup,1,0,0.56,Mobile Wallet,430
+80596,10393,17/03/2024 04:57,Cancelled,Mobile App,Pickup,,0,1.98,Mobile Wallet,20
+80597,10143,21/03/2024 16:34,Placed,Web,Delivery,,1.75,0.99,Mobile Wallet,801
+80598,10483,02/03/2024 08:27,Placed,Web,Delivery,,3.49,1,Card,185
+80599,10498,18/03/2024 09:56,Completed,Web,Delivery,,1.91,1.25,Card,831
+80600,10339,10/03/2024 04:33,Completed,Mobile App,Pickup,,0,0.98,PayPal,786
+80601,10278,02/03/2024 10:30,Cancelled,Web,Pickup,1,0,0.77,PayPal,247
+80602,10437,21/03/2024 22:04,Placed,Web,Pickup,,0,0.35,Mobile Wallet,867
+80603,10441,23/03/2024 08:49,Cancelled,Web,Pickup,2,0,0.62,PayPal,607
+80604,10250,26/03/2024 21:20,Cancelled,Mobile App,Delivery,,2.43,1.71,Mobile Wallet,721
+80605,10029,23/03/2024 12:20,Cancelled,Mobile App,Pickup,3,0,1.53,PayPal,193
+80606,10165,02/03/2024 06:44,Placed,Web,Delivery,,3.51,0.7,Mobile Wallet,93
+80607,10299,29/03/2024 10:50,Completed,Mobile App,Delivery,,1.29,0.69,PayPal,490
+80608,10211,12/03/2024 02:45,Preparing,Web,Pickup,1,0,1.3,Mobile Wallet,735
+80609,10044,14/03/2024 21:02,Placed,Mobile App,Delivery,,1.51,1.08,Card,152
+80610,10236,13/03/2024 03:13,Placed,Mobile App,Pickup,,0,1.18,PayPal,722
+80611,10194,27/03/2024 01:21,Placed,Mobile App,Pickup,3,0,0.2,Mobile Wallet,140
+80612,10106,23/03/2024 21:09,Completed,Web,Pickup,,0,1.23,PayPal,325
+80613,10497,23/03/2024 14:48,Placed,Web,Pickup,2,0,0.57,Card,604
+80614,10153,29/03/2024 10:11,Placed,Web,Pickup,2,0,1.18,PayPal,747
+80615,10035,10/03/2024 13:05,Completed,Web,Pickup,,0,1.3,PayPal,187
+80616,10259,25/03/2024 13:46,Completed,Web,Pickup,,0,0.83,PayPal,960
+80617,10320,01/03/2024 20:19,Preparing,Mobile App,Pickup,2,0,0.43,Mobile Wallet,328
+80618,10481,30/03/2024 00:47,Cancelled,Web,Pickup,3,0,1.04,PayPal,12
+80619,10237,11/03/2024 22:33,Preparing,Mobile App,Delivery,,3.53,0.82,Card,806
+80620,10325,19/03/2024 18:29,Completed,Mobile App,Delivery,,2.94,0.51,Mobile Wallet,751
+80621,10121,06/03/2024 04:02,Preparing,Web,Pickup,2,0,0.06,PayPal,388
+80622,10238,20/03/2024 04:57,Placed,Web,Pickup,,0,0.32,Card,885
+80623,10015,30/03/2024 23:26,Preparing,Web,Pickup,3,0,1.93,PayPal,21
+80624,10401,03/03/2024 12:25,Placed,Mobile App,Delivery,,2.8,1.73,PayPal,175
+80625,10460,19/03/2024 01:30,Preparing,Web,Pickup,1,0,0.22,Mobile Wallet,920
+80626,10257,24/03/2024 18:07,Completed,Mobile App,Delivery,,3.65,0.48,Card,966
+80627,10396,27/03/2024 14:14,Cancelled,Web,Pickup,3,0,1.87,Card,104
+80628,10074,08/03/2024 23:18,Preparing,Mobile App,Delivery,,2.32,0.51,Mobile Wallet,568
+80629,10029,06/03/2024 03:23,Completed,Mobile App,Pickup,3,0,0.95,Card,51
+80630,10494,17/03/2024 12:29,Cancelled,Mobile App,Pickup,2,0,1.64,Card,370
+80631,10331,03/03/2024 11:43,Preparing,Mobile App,Delivery,,2.66,0.62,Mobile Wallet,205
+80632,10186,25/03/2024 08:15,Preparing,Mobile App,Delivery,,2.17,1.82,PayPal,485
+80633,10475,05/03/2024 02:34,Preparing,Mobile App,Pickup,3,0,0.42,Card,917
+80634,10469,30/03/2024 07:53,Cancelled,Web,Pickup,3,0,0.55,Card,907
+80635,10422,19/03/2024 19:03,Completed,Mobile App,Pickup,,0,1.75,Card,451
+80636,10423,12/03/2024 21:02,Placed,Mobile App,Delivery,,2.26,1.46,Mobile Wallet,155
+80637,10378,02/03/2024 05:52,Placed,Web,Pickup,,0,1.26,Mobile Wallet,995
+80638,10070,19/03/2024 05:37,Preparing,Mobile App,Delivery,,1.94,0.16,Card,989
+80639,10128,28/03/2024 00:49,Cancelled,Mobile App,Delivery,,2.35,1.75,Card,81
+80640,10134,27/03/2024 23:44,Completed,Mobile App,Delivery,,1.6,0.83,Card,923
+80641,10202,01/03/2024 22:38,Placed,Web,Pickup,2,0,1.81,PayPal,172
+80642,10102,03/03/2024 06:22,Cancelled,Mobile App,Pickup,2,0,1.2,Card,81
+80643,10046,26/03/2024 19:34,Placed,Web,Pickup,2,0,1.44,PayPal,328
+80644,10396,06/03/2024 09:26,Preparing,Web,Pickup,,0,0.38,PayPal,878
+80645,10148,06/03/2024 22:12,Cancelled,Web,Pickup,,0,1.2,PayPal,536
+80646,10373,20/03/2024 00:55,Preparing,Mobile App,Delivery,,3.38,0.06,PayPal,603
+80647,10121,17/03/2024 19:44,Cancelled,Web,Pickup,2,0,0.02,Card,549
+80648,10447,10/03/2024 15:47,Cancelled,Mobile App,Pickup,,0,1.47,PayPal,498
+80649,10038,26/03/2024 08:23,Placed,Web,Delivery,,2,0.47,PayPal,634
+80650,10311,01/03/2024 05:51,Completed,Mobile App,Delivery,,1.91,0.79,PayPal,764
+80651,10068,27/03/2024 10:02,Preparing,Mobile App,Delivery,,1.51,0.99,PayPal,838
+80652,10450,05/03/2024 01:55,Completed,Mobile App,Pickup,2,0,0.28,Card,890
+80653,10161,06/03/2024 19:40,Cancelled,Mobile App,Delivery,,3.24,1.85,PayPal,747
+80654,10463,24/03/2024 12:40,Completed,Mobile App,Pickup,3,0,1.79,PayPal,217
+80655,10378,26/03/2024 06:56,Cancelled,Web,Pickup,2,0,0.38,Card,811
+80656,10118,02/03/2024 15:10,Cancelled,Mobile App,Delivery,,1.49,0.93,Card,872
+80657,10459,21/03/2024 02:15,Completed,Mobile App,Pickup,1,0,0.92,Card,34
+80658,10434,06/03/2024 15:03,Completed,Web,Delivery,,1.61,0.57,Card,378
+80659,10384,27/03/2024 13:23,Placed,Web,Pickup,2,0,0.83,Card,382
+80660,10127,15/03/2024 22:58,Placed,Mobile App,Pickup,1,0,1.36,Mobile Wallet,565
+80661,10063,27/03/2024 20:48,Placed,Mobile App,Pickup,3,0,0.31,Card,29
+80662,10236,29/03/2024 14:19,Completed,Web,Pickup,,0,0.66,Card,231
+80663,10336,26/03/2024 21:40,Preparing,Web,Pickup,3,0,1.73,Mobile Wallet,886
+80664,10145,04/03/2024 05:14,Cancelled,Web,Pickup,1,0,0.8,Card,821
+80665,10123,01/03/2024 22:24,Preparing,Web,Pickup,1,0,0.78,PayPal,917
+80666,10146,06/03/2024 11:43,Completed,Mobile App,Delivery,,3.4,1.47,PayPal,478
+80667,10463,17/03/2024 08:10,Placed,Mobile App,Delivery,,2.54,0.98,PayPal,8
+80668,10244,05/03/2024 02:32,Cancelled,Mobile App,Pickup,,0,1.23,PayPal,111
+80669,10323,02/03/2024 20:10,Completed,Mobile App,Pickup,1,0,1.35,Mobile Wallet,284
+80670,10352,23/03/2024 13:01,Placed,Mobile App,Delivery,,2.4,0.16,PayPal,530
+80671,10154,06/03/2024 19:34,Completed,Web,Delivery,,2.57,0.59,Card,144
+80672,10283,03/03/2024 01:15,Placed,Mobile App,Delivery,,2.24,0.93,Mobile Wallet,429
+80673,10292,12/03/2024 14:22,Placed,Web,Pickup,3,0,0.23,Mobile Wallet,586
+80674,10237,09/03/2024 07:01,Cancelled,Web,Delivery,,1.25,1.75,PayPal,804
+80675,10161,29/03/2024 09:22,Completed,Mobile App,Pickup,,0,1.93,Card,866
+80676,10109,04/03/2024 13:26,Completed,Web,Delivery,,2.3,0.04,PayPal,483
+80677,10060,08/03/2024 19:34,Cancelled,Mobile App,Delivery,,3.08,1.74,Mobile Wallet,92
+80678,10309,29/03/2024 03:33,Completed,Mobile App,Pickup,3,0,1.61,Card,909
+80679,10065,01/03/2024 15:09,Preparing,Web,Delivery,,3.45,1.39,Card,121
+80680,10440,10/03/2024 12:32,Cancelled,Web,Delivery,,2.95,0.87,Mobile Wallet,200
+80681,10440,04/03/2024 22:02,Completed,Mobile App,Delivery,,1.44,0.84,Card,424
+80682,10086,21/03/2024 06:20,Cancelled,Mobile App,Delivery,,1.06,0.9,Card,351
+80683,10104,03/03/2024 07:37,Completed,Web,Pickup,,0,0.21,Mobile Wallet,884
+80684,10222,27/03/2024 08:03,Completed,Web,Pickup,,0,0.97,PayPal,182
+80685,10263,03/03/2024 18:18,Placed,Mobile App,Pickup,2,0,1.15,Mobile Wallet,215
+80686,10033,22/03/2024 13:00,Placed,Mobile App,Pickup,,0,1.25,Mobile Wallet,782
+80687,10178,01/03/2024 22:43,Preparing,Mobile App,Pickup,,0,1.45,PayPal,440
+80688,10177,24/03/2024 02:28,Preparing,Mobile App,Pickup,2,0,1.84,Mobile Wallet,749
+80689,10337,14/03/2024 08:27,Cancelled,Mobile App,Pickup,2,0,1.67,Mobile Wallet,19
+80690,10335,08/03/2024 08:58,Preparing,Mobile App,Pickup,,0,1.38,Card,899
+80691,10342,08/03/2024 21:16,Preparing,Web,Pickup,2,0,1.21,Card,603
+80692,10407,14/03/2024 19:40,Preparing,Web,Pickup,,0,1.11,Card,298
+80693,10184,08/03/2024 05:14,Preparing,Web,Pickup,3,0,1.61,PayPal,704
+80694,10221,29/03/2024 02:32,Preparing,Web,Delivery,,2.69,0.97,PayPal,193
+80695,10402,26/03/2024 08:25,Completed,Web,Pickup,1,0,1.71,Mobile Wallet,230
+80696,10310,03/03/2024 07:04,Cancelled,Mobile App,Delivery,,3.89,1.51,Card,174
+80697,10401,26/03/2024 14:22,Placed,Web,Delivery,,1.5,0.24,Card,656
+80698,10467,14/03/2024 07:04,Cancelled,Mobile App,Pickup,2,0,1.47,Card,678
+80699,10079,07/03/2024 06:29,Placed,Web,Pickup,3,0,0.88,PayPal,119
+80700,10394,12/03/2024 03:57,Cancelled,Mobile App,Delivery,,1.86,0.34,PayPal,486
+80701,10191,29/03/2024 15:31,Preparing,Web,Pickup,3,0,1.51,Mobile Wallet,678
+80702,10216,07/03/2024 06:43,Cancelled,Mobile App,Delivery,,3.75,1.8,Mobile Wallet,718
+80703,10407,21/03/2024 03:24,Preparing,Web,Pickup,1,0,1.44,Mobile Wallet,633
+80704,10484,04/03/2024 20:36,Completed,Mobile App,Delivery,,2.2,1.54,PayPal,624
+80705,10032,30/03/2024 04:39,Preparing,Web,Pickup,1,0,1.96,Mobile Wallet,420
+80706,10410,19/03/2024 07:05,Completed,Mobile App,Pickup,,0,1.82,Card,956
+80707,10424,19/03/2024 09:12,Cancelled,Web,Pickup,2,0,1.78,Mobile Wallet,92
+80708,10404,30/03/2024 12:36,Cancelled,Web,Pickup,3,0,1.76,Card,93
+80709,10019,06/03/2024 17:37,Completed,Web,Pickup,,0,0.19,Mobile Wallet,237
+80710,10160,02/03/2024 01:34,Placed,Mobile App,Pickup,2,0,0.48,PayPal,52
+80711,10372,03/03/2024 17:28,Completed,Mobile App,Pickup,1,0,1.25,PayPal,821
+80712,10064,30/03/2024 15:01,Placed,Mobile App,Delivery,,1.89,1.47,PayPal,777
+80713,10174,27/03/2024 11:15,Preparing,Mobile App,Delivery,,1.9,1.33,Mobile Wallet,367
+80714,10294,18/03/2024 04:30,Preparing,Web,Delivery,,1.98,1.16,PayPal,835
+80715,10233,07/03/2024 16:04,Cancelled,Mobile App,Delivery,,1.25,0.12,Card,468
+80716,10244,21/03/2024 07:19,Placed,Mobile App,Delivery,,3.03,0.81,Mobile Wallet,908
+80717,10266,27/03/2024 14:12,Cancelled,Mobile App,Pickup,3,0,1.99,Mobile Wallet,427
+80718,10477,08/03/2024 09:52,Preparing,Web,Pickup,,0,0.97,PayPal,389
+80719,10067,10/03/2024 16:15,Cancelled,Mobile App,Delivery,,1.1,0.31,Mobile Wallet,500
+80720,10190,28/03/2024 09:06,Cancelled,Web,Delivery,,1.36,1.14,Card,268
+80721,10268,06/03/2024 08:36,Completed,Mobile App,Delivery,,3.97,0.61,PayPal,536
+80722,10015,07/03/2024 11:15,Cancelled,Web,Delivery,,3.81,0.61,PayPal,680
+80723,10111,23/03/2024 05:53,Placed,Web,Delivery,,2.64,0.14,Card,957
+80724,10214,26/03/2024 17:57,Cancelled,Mobile App,Pickup,3,0,1.56,PayPal,170
+80725,10428,07/03/2024 07:18,Cancelled,Mobile App,Delivery,,3,0.3,Mobile Wallet,994
+80726,10167,29/03/2024 10:24,Cancelled,Mobile App,Delivery,,1.7,0.79,Mobile Wallet,388
+80727,10024,30/03/2024 09:30,Placed,Web,Pickup,3,0,1.41,Mobile Wallet,821
+80728,10323,30/03/2024 07:19,Placed,Web,Pickup,1,0,1.91,Mobile Wallet,122
+80729,10296,26/03/2024 22:51,Preparing,Mobile App,Delivery,,2.51,0.04,Mobile Wallet,423
+80730,10480,01/03/2024 20:43,Completed,Web,Delivery,,1.74,1.41,Mobile Wallet,619
+80731,10228,25/03/2024 06:46,Completed,Mobile App,Delivery,,2.77,0.98,Card,350
+80732,10175,19/03/2024 21:13,Placed,Mobile App,Pickup,2,0,0.76,Card,574
+80733,10059,25/03/2024 15:46,Preparing,Mobile App,Delivery,,1.43,0.51,Card,100
+80734,10079,08/03/2024 16:48,Placed,Mobile App,Pickup,,0,0.36,Mobile Wallet,535
+80735,10030,05/03/2024 11:51,Completed,Web,Pickup,,0,0.83,PayPal,144
+80736,10133,03/03/2024 08:39,Preparing,Web,Pickup,1,0,1.5,Mobile Wallet,953
+80737,10122,06/03/2024 05:41,Completed,Web,Pickup,,0,0.64,Mobile Wallet,776
+80738,10209,23/03/2024 00:50,Placed,Mobile App,Delivery,,2.9,1.83,Card,675
+80739,10138,12/03/2024 05:02,Preparing,Mobile App,Delivery,,2.7,0.89,Mobile Wallet,50
+80740,10257,07/03/2024 11:30,Completed,Web,Delivery,,3.35,1.08,PayPal,944
+80741,10493,01/03/2024 01:05,Cancelled,Mobile App,Pickup,1,0,1.31,Card,397
+80742,10001,22/03/2024 22:40,Completed,Mobile App,Delivery,,3.52,0.76,PayPal,938
+80743,10432,27/03/2024 15:08,Completed,Web,Delivery,,1.48,1.07,Card,825
+80744,10154,18/03/2024 23:46,Placed,Web,Delivery,,3.18,2,PayPal,322
+80745,10108,29/03/2024 21:46,Completed,Mobile App,Pickup,3,0,0.55,Mobile Wallet,689
+80746,10165,21/03/2024 22:13,Completed,Web,Pickup,2,0,1.83,Card,711
+80747,10331,28/03/2024 16:57,Cancelled,Web,Delivery,,3.7,1.35,PayPal,597
+80748,10285,25/03/2024 11:46,Placed,Web,Pickup,,0,1.08,Mobile Wallet,14
+80749,10228,17/03/2024 01:33,Cancelled,Mobile App,Delivery,,2.16,1.68,Mobile Wallet,58
+80750,10005,22/03/2024 01:23,Completed,Web,Delivery,,2.33,0.44,Card,257
+80751,10389,09/03/2024 17:10,Placed,Mobile App,Pickup,3,0,1.62,Card,555
+80752,10120,02/03/2024 16:11,Completed,Mobile App,Pickup,3,0,1.81,Mobile Wallet,889
+80753,10311,01/03/2024 07:47,Preparing,Mobile App,Delivery,,1.33,0.55,Mobile Wallet,804
+80754,10253,26/03/2024 02:41,Preparing,Web,Delivery,,1.2,0.26,Card,427
+80755,10066,24/03/2024 19:20,Completed,Web,Pickup,2,0,1.7,Card,258
+80756,10497,01/03/2024 02:08,Cancelled,Web,Pickup,,0,1.71,PayPal,649
+80757,10222,06/03/2024 12:56,Cancelled,Mobile App,Pickup,3,0,0.72,Card,460
+80758,10453,03/03/2024 03:17,Completed,Mobile App,Delivery,,2.6,0.63,PayPal,178
+80759,10100,27/03/2024 00:34,Placed,Web,Pickup,1,0,1.96,PayPal,271
+80760,10491,12/03/2024 09:02,Preparing,Web,Delivery,,1.99,0.13,Mobile Wallet,478
+80761,10050,22/03/2024 20:15,Cancelled,Web,Delivery,,2.78,1.25,PayPal,793
+80762,10431,05/03/2024 21:47,Cancelled,Web,Pickup,2,0,1.92,Card,725
+80763,10421,04/03/2024 07:38,Cancelled,Web,Pickup,2,0,1.25,Mobile Wallet,806
+80764,10064,03/03/2024 18:17,Placed,Mobile App,Delivery,,1.94,1.7,Card,227
+80765,10401,03/03/2024 19:43,Cancelled,Web,Delivery,,1.9,1.25,Card,224
+80766,10053,26/03/2024 10:51,Placed,Mobile App,Delivery,,3.55,0.8,Mobile Wallet,355
+80767,10386,28/03/2024 06:53,Placed,Mobile App,Pickup,2,0,0.77,PayPal,907
+80768,10451,16/03/2024 10:57,Placed,Mobile App,Delivery,,2.55,1.18,Card,554
+80769,10053,28/03/2024 02:05,Placed,Web,Delivery,,3.71,0.25,Mobile Wallet,521
+80770,10132,22/03/2024 21:48,Cancelled,Web,Pickup,,0,0.49,Card,527
+80771,10031,15/03/2024 04:25,Cancelled,Mobile App,Delivery,,1.93,1.77,Card,8
+80772,10076,28/03/2024 10:59,Completed,Mobile App,Pickup,3,0,0.74,Card,107
+80773,10266,03/03/2024 14:36,Preparing,Web,Delivery,,2.27,0.39,Card,703
+80774,10328,04/03/2024 02:42,Completed,Web,Delivery,,3,1.39,PayPal,76
+80775,10308,29/03/2024 00:56,Completed,Mobile App,Pickup,3,0,0.66,Card,589
+80776,10233,23/03/2024 13:41,Preparing,Web,Delivery,,2.92,1.39,PayPal,646
+80777,10320,11/03/2024 21:04,Cancelled,Mobile App,Delivery,,3.42,0.75,PayPal,122
+80778,10095,17/03/2024 12:17,Placed,Web,Delivery,,2.07,1.11,Card,718
+80779,10149,29/03/2024 17:35,Completed,Web,Pickup,2,0,1.95,Card,703
+80780,10102,10/03/2024 23:08,Completed,Web,Pickup,2,0,0.68,Mobile Wallet,405
+80781,10126,09/03/2024 22:04,Placed,Web,Delivery,,3.53,1.82,Card,401
+80782,10426,18/03/2024 05:53,Placed,Mobile App,Delivery,,3.81,0.61,Card,909
+80783,10190,24/03/2024 23:32,Cancelled,Web,Pickup,2,0,0.24,Card,569
+80784,10407,09/03/2024 17:22,Cancelled,Mobile App,Delivery,,1.95,0.86,Mobile Wallet,404
+80785,10126,29/03/2024 00:52,Preparing,Mobile App,Delivery,,3.37,0.66,Card,928
+80786,10323,24/03/2024 03:09,Cancelled,Web,Pickup,2,0,1.45,PayPal,259
+80787,10405,08/03/2024 14:52,Cancelled,Mobile App,Delivery,,2.5,0.93,PayPal,661
+80788,10365,23/03/2024 12:26,Cancelled,Mobile App,Pickup,,0,1.16,Mobile Wallet,203
+80789,10472,10/03/2024 10:19,Preparing,Web,Delivery,,2.36,0.47,Card,672
+80790,10157,27/03/2024 00:05,Preparing,Mobile App,Pickup,,0,0.51,Card,498
+80791,10069,14/03/2024 10:16,Cancelled,Mobile App,Delivery,,1.69,0.08,Mobile Wallet,580
+80792,10319,21/03/2024 12:46,Cancelled,Mobile App,Pickup,,0,0.82,PayPal,321
+80793,10163,02/03/2024 02:59,Preparing,Mobile App,Pickup,,0,0.47,Mobile Wallet,369
+80794,10039,14/03/2024 09:41,Placed,Mobile App,Pickup,1,0,1.85,Card,457
+80795,10061,17/03/2024 09:28,Placed,Web,Delivery,,2,1.35,PayPal,180
+80796,10155,28/03/2024 11:45,Preparing,Mobile App,Pickup,2,0,0.02,PayPal,270
+80797,10145,19/03/2024 11:11,Placed,Mobile App,Pickup,,0,1.31,Card,32
+80798,10444,11/03/2024 07:51,Preparing,Mobile App,Pickup,2,0,0.47,Mobile Wallet,267
+80799,10403,16/03/2024 12:05,Placed,Mobile App,Pickup,,0,1.69,PayPal,229
+80800,10395,20/03/2024 23:09,Cancelled,Web,Pickup,2,0,0.75,Mobile Wallet,515
+80801,10448,14/03/2024 21:45,Placed,Mobile App,Delivery,,3.43,1.67,PayPal,457
+80802,10116,19/03/2024 08:35,Completed,Mobile App,Pickup,,0,1.17,Mobile Wallet,368
+80803,10403,07/03/2024 07:58,Preparing,Mobile App,Delivery,,2.7,1.6,Mobile Wallet,271
+80804,10294,10/03/2024 07:02,Cancelled,Web,Pickup,,0,1.07,Card,811
+80805,10244,15/03/2024 23:10,Cancelled,Mobile App,Delivery,,1.28,0.21,Mobile Wallet,665
+80806,10091,28/03/2024 11:02,Cancelled,Web,Delivery,,1.56,0.14,PayPal,558
+80807,10146,11/03/2024 14:32,Completed,Web,Delivery,,2.36,0.74,Card,670
+80808,10088,18/03/2024 19:11,Preparing,Web,Pickup,,0,0.26,PayPal,416
+80809,10245,18/03/2024 16:53,Preparing,Web,Delivery,,3.61,0.62,Mobile Wallet,494
+80810,10341,28/03/2024 11:24,Completed,Web,Pickup,2,0,1,Mobile Wallet,236
+80811,10235,01/03/2024 08:07,Preparing,Mobile App,Pickup,2,0,0.13,PayPal,192
+80812,10310,24/03/2024 22:22,Completed,Mobile App,Delivery,,2.38,1.15,Mobile Wallet,831
+80813,10047,16/03/2024 18:46,Completed,Mobile App,Pickup,,0,1.23,Card,216
+80814,10213,09/03/2024 04:08,Cancelled,Mobile App,Delivery,,2.15,1.32,Mobile Wallet,45
+80815,10292,18/03/2024 21:51,Placed,Web,Delivery,,3.66,0.32,Mobile Wallet,525
+80816,10276,10/03/2024 21:18,Cancelled,Mobile App,Pickup,1,0,1.98,Mobile Wallet,265
+80817,10063,05/03/2024 18:55,Completed,Mobile App,Pickup,1,0,0.9,PayPal,578
+80818,10107,22/03/2024 00:48,Placed,Web,Delivery,,2.92,1.35,PayPal,460
+80819,10196,09/03/2024 20:20,Cancelled,Web,Pickup,,0,0.02,Card,421
+80820,10364,15/03/2024 21:17,Cancelled,Mobile App,Delivery,,2.38,0.17,Mobile Wallet,524
+80821,10125,22/03/2024 10:13,Completed,Web,Pickup,2,0,0.34,Card,605
+80822,10311,09/03/2024 01:35,Completed,Web,Delivery,,2.6,0.78,Card,17
+80823,10344,13/03/2024 10:27,Preparing,Mobile App,Delivery,,2.07,0.43,Card,99
+80824,10458,21/03/2024 02:50,Placed,Web,Delivery,,2.17,0.62,Card,771
+80825,10307,03/03/2024 05:09,Cancelled,Web,Delivery,,3.79,0.75,Card,848
+80826,10103,01/03/2024 17:31,Cancelled,Web,Delivery,,3.97,0.67,Card,380
+80827,10349,11/03/2024 00:55,Placed,Web,Delivery,,3.17,0.09,Mobile Wallet,822
+80828,10056,26/03/2024 13:54,Preparing,Web,Pickup,3,0,1.87,PayPal,824
+80829,10481,11/03/2024 13:51,Preparing,Web,Pickup,1,0,0.71,Card,239
+80830,10008,01/03/2024 13:05,Cancelled,Web,Pickup,3,0,0.92,Card,6
+80831,10337,02/03/2024 23:59,Placed,Web,Pickup,3,0,0.82,Mobile Wallet,385
+80832,10256,25/03/2024 09:39,Preparing,Mobile App,Delivery,,3.88,1.2,Mobile Wallet,110
+80833,10357,16/03/2024 02:41,Preparing,Mobile App,Pickup,2,0,1.96,Mobile Wallet,549
+80834,10247,16/03/2024 06:01,Placed,Mobile App,Delivery,,2.15,1.28,Card,209
+80835,10258,11/03/2024 14:04,Placed,Web,Delivery,,1.93,1.48,Card,573
+80836,10318,03/03/2024 17:27,Preparing,Mobile App,Delivery,,2.5,0.4,PayPal,793
+80837,10105,11/03/2024 20:01,Cancelled,Mobile App,Delivery,,1.4,0.64,Card,802
+80838,10267,02/03/2024 01:52,Preparing,Mobile App,Pickup,3,0,0.69,Card,564
+80839,10277,12/03/2024 07:15,Preparing,Mobile App,Delivery,,2.56,0.37,Mobile Wallet,149
+80840,10004,23/03/2024 09:00,Placed,Web,Delivery,,1.16,1.98,Card,270
+80841,10065,08/03/2024 21:42,Preparing,Web,Delivery,,2.52,0.85,PayPal,411
+80842,10160,09/03/2024 23:45,Preparing,Mobile App,Delivery,,1.53,0.5,PayPal,507
+80843,10296,13/03/2024 08:56,Cancelled,Web,Pickup,2,0,1.9,PayPal,803
+80844,10204,22/03/2024 10:08,Cancelled,Mobile App,Pickup,2,0,1.01,Mobile Wallet,671
+80845,10222,22/03/2024 22:28,Placed,Mobile App,Delivery,,2.28,0.17,PayPal,410
+80846,10305,26/03/2024 03:51,Preparing,Mobile App,Delivery,,2.14,0.61,PayPal,531
+80847,10193,16/03/2024 03:58,Preparing,Mobile App,Pickup,1,0,0.39,Card,292
+80848,10003,23/03/2024 18:53,Completed,Mobile App,Delivery,,2.21,0.83,PayPal,987
+80849,10497,23/03/2024 06:43,Completed,Web,Pickup,,0,0.82,Card,268
+80850,10472,18/03/2024 12:19,Preparing,Web,Delivery,,3.29,1.91,Mobile Wallet,516
+80851,10179,03/03/2024 15:01,Cancelled,Mobile App,Pickup,3,0,1.47,Card,264
+80852,10245,17/03/2024 10:45,Placed,Web,Delivery,,1.78,0.91,Mobile Wallet,789
+80853,10076,28/03/2024 09:42,Preparing,Web,Pickup,2,0,0.23,Card,601
+80854,10330,27/03/2024 16:14,Placed,Web,Pickup,,0,1.75,Card,649
+80855,10425,14/03/2024 18:06,Cancelled,Mobile App,Pickup,3,0,1.47,Mobile Wallet,979
+80856,10446,05/03/2024 23:21,Completed,Web,Delivery,,1.81,0.42,Mobile Wallet,295
+80857,10204,08/03/2024 15:56,Cancelled,Web,Pickup,1,0,0.19,Mobile Wallet,954
+80858,10214,20/03/2024 14:42,Preparing,Web,Pickup,3,0,0.75,Mobile Wallet,588
+80859,10069,23/03/2024 03:21,Preparing,Web,Delivery,,2.35,1.63,Card,205
+80860,10103,09/03/2024 07:35,Preparing,Mobile App,Delivery,,3.95,1.74,PayPal,208
+80861,10321,29/03/2024 23:09,Preparing,Web,Delivery,,1.88,0.76,PayPal,110
+80862,10033,27/03/2024 15:40,Preparing,Mobile App,Pickup,1,0,0.97,Card,783
+80863,10005,13/03/2024 02:37,Placed,Web,Delivery,,1.29,1.04,Card,505
+80864,10193,22/03/2024 12:53,Completed,Mobile App,Pickup,,0,0.67,Mobile Wallet,769
+80865,10456,11/03/2024 21:42,Completed,Mobile App,Pickup,3,0,0.76,Card,554
+80866,10500,05/03/2024 13:25,Placed,Mobile App,Pickup,3,0,1.74,PayPal,1000
+80867,10372,02/03/2024 04:02,Placed,Mobile App,Delivery,,3.85,1.5,Card,9
+80868,10189,24/03/2024 10:25,Cancelled,Web,Pickup,,0,0.01,Mobile Wallet,334
+80869,10491,29/03/2024 20:15,Completed,Web,Pickup,1,0,1.94,Mobile Wallet,270
+80870,10167,28/03/2024 14:44,Cancelled,Mobile App,Pickup,2,0,1.48,Card,511
+80871,10179,30/03/2024 23:04,Placed,Mobile App,Pickup,,0,0.59,Card,411
+80872,10365,24/03/2024 16:02,Placed,Web,Delivery,,2.49,0.17,Mobile Wallet,235
+80873,10281,21/03/2024 07:27,Placed,Mobile App,Pickup,2,0,1.33,Card,877
+80874,10125,08/03/2024 18:09,Placed,Web,Delivery,,2.3,1.43,Card,10
+80875,10476,13/03/2024 18:13,Preparing,Mobile App,Pickup,,0,1.33,Mobile Wallet,738
+80876,10064,25/03/2024 07:51,Cancelled,Web,Delivery,,3.39,0.67,Card,880
+80877,10478,30/03/2024 07:24,Completed,Mobile App,Delivery,,3.73,1.49,Mobile Wallet,834
+80878,10196,11/03/2024 04:10,Completed,Web,Pickup,2,0,0.58,Card,343
+80879,10046,06/03/2024 06:49,Completed,Web,Pickup,2,0,1.71,PayPal,422
+80880,10296,15/03/2024 03:28,Placed,Web,Delivery,,3.54,1.96,PayPal,666
+80881,10395,24/03/2024 15:42,Preparing,Web,Pickup,2,0,0.79,Mobile Wallet,690
+80882,10437,07/03/2024 14:03,Completed,Web,Pickup,3,0,1,PayPal,629
+80883,10076,02/03/2024 13:30,Completed,Mobile App,Pickup,2,0,1,Mobile Wallet,828
+80884,10064,29/03/2024 17:18,Preparing,Mobile App,Pickup,,0,0.58,PayPal,166
+80885,10031,10/03/2024 14:02,Preparing,Web,Pickup,2,0,1.85,Card,274
+80886,10439,14/03/2024 14:41,Preparing,Web,Pickup,,0,1.1,PayPal,602
+80887,10217,18/03/2024 19:28,Cancelled,Web,Pickup,3,0,1.06,PayPal,746
+80888,10145,25/03/2024 22:34,Cancelled,Web,Delivery,,1.39,1.5,Mobile Wallet,407
+80889,10444,14/03/2024 20:07,Cancelled,Web,Delivery,,2.73,0.88,PayPal,27
+80890,10150,10/03/2024 13:07,Preparing,Web,Delivery,,3.21,0.02,Mobile Wallet,633
+80891,10439,07/03/2024 17:13,Cancelled,Mobile App,Delivery,,3.04,0.34,Card,254
+80892,10050,09/03/2024 04:12,Placed,Web,Pickup,,0,1.96,Mobile Wallet,859
+80893,10174,29/03/2024 12:49,Cancelled,Web,Pickup,2,0,0.07,Card,488
+80894,10204,28/03/2024 03:09,Preparing,Mobile App,Pickup,3,0,1.55,Mobile Wallet,139
+80895,10338,22/03/2024 02:27,Cancelled,Mobile App,Delivery,,2.9,0.89,Card,537
+80896,10062,04/03/2024 18:15,Placed,Mobile App,Delivery,,2.92,1.82,Card,825
+80897,10012,05/03/2024 07:16,Preparing,Mobile App,Pickup,3,0,0.97,Mobile Wallet,160
+80898,10360,27/03/2024 00:08,Preparing,Web,Pickup,3,0,0.65,Mobile Wallet,481
+80899,10466,19/03/2024 10:43,Placed,Mobile App,Delivery,,2.67,1.07,Mobile Wallet,10
+80900,10251,24/03/2024 14:46,Placed,Web,Delivery,,3.9,1.8,Card,383
+80901,10442,01/03/2024 05:48,Cancelled,Mobile App,Delivery,,1.37,0.26,Card,168
+80902,10335,04/03/2024 23:55,Completed,Web,Delivery,,1.25,0.25,PayPal,433
+80903,10187,20/03/2024 06:05,Placed,Web,Delivery,,1.9,1.89,Mobile Wallet,761
+80904,10464,07/03/2024 08:45,Cancelled,Mobile App,Pickup,,0,1.05,PayPal,297
+80905,10311,05/03/2024 12:08,Placed,Web,Delivery,,1.11,0.28,Card,638
+80906,10491,28/03/2024 09:42,Preparing,Mobile App,Delivery,,1.83,1.46,PayPal,993
+80907,10039,18/03/2024 09:00,Preparing,Mobile App,Pickup,3,0,0.91,PayPal,129
+80908,10347,25/03/2024 09:21,Preparing,Web,Pickup,2,0,1.26,PayPal,16
+80909,10325,17/03/2024 22:28,Preparing,Mobile App,Delivery,,3.46,0.63,PayPal,819
+80910,10195,28/03/2024 11:18,Preparing,Web,Delivery,,1.81,1.06,Mobile Wallet,83
+80911,10281,15/03/2024 23:44,Placed,Mobile App,Pickup,1,0,1.82,PayPal,482
+80912,10075,13/03/2024 10:53,Placed,Web,Delivery,,2.13,1.94,PayPal,13
+80913,10488,06/03/2024 14:53,Preparing,Mobile App,Delivery,,2.77,1.61,Card,999
+80914,10271,26/03/2024 02:25,Completed,Web,Pickup,3,0,1.79,Card,753
+80915,10163,16/03/2024 17:01,Cancelled,Mobile App,Pickup,2,0,1.18,PayPal,698
+80916,10005,30/03/2024 22:14,Preparing,Web,Delivery,,2.14,1.47,Card,960
+80917,10471,28/03/2024 16:51,Cancelled,Mobile App,Pickup,2,0,0.37,PayPal,909
+80918,10409,13/03/2024 13:16,Cancelled,Web,Pickup,3,0,0.61,Card,649
+80919,10486,15/03/2024 05:35,Placed,Web,Pickup,,0,0.15,Card,123
+80920,10484,08/03/2024 12:20,Placed,Web,Delivery,,3.23,1.11,PayPal,803
+80921,10414,20/03/2024 07:06,Preparing,Mobile App,Delivery,,2.49,1.37,Mobile Wallet,92
+80922,10455,19/03/2024 10:52,Placed,Web,Delivery,,3.73,1.49,Mobile Wallet,954
+80923,10218,25/03/2024 00:50,Placed,Mobile App,Pickup,2,0,1.93,Mobile Wallet,110
+80924,10477,08/03/2024 22:56,Placed,Mobile App,Delivery,,3.52,1.03,Card,661
+80925,10217,08/03/2024 18:12,Completed,Web,Pickup,,0,0.68,Mobile Wallet,706
+80926,10128,14/03/2024 04:49,Completed,Mobile App,Delivery,,1.88,0.43,Mobile Wallet,41
+80927,10324,14/03/2024 20:56,Placed,Mobile App,Pickup,2,0,1.78,PayPal,502
+80928,10030,29/03/2024 00:19,Cancelled,Mobile App,Pickup,1,0,0.6,Card,480
+80929,10003,19/03/2024 07:09,Completed,Web,Pickup,2,0,0.2,PayPal,159
+80930,10102,25/03/2024 01:54,Preparing,Mobile App,Delivery,,1.37,0.97,Card,465
+80931,10394,22/03/2024 10:07,Cancelled,Mobile App,Pickup,2,0,0.6,PayPal,20
+80932,10457,25/03/2024 09:55,Completed,Web,Delivery,,3.97,1.31,PayPal,65
+80933,10083,17/03/2024 02:22,Cancelled,Web,Delivery,,2.08,1.74,Card,628
+80934,10057,13/03/2024 23:11,Placed,Web,Delivery,,2.18,1.49,Card,536
+80935,10083,22/03/2024 19:31,Completed,Web,Delivery,,2.26,1.1,Mobile Wallet,33
+80936,10366,15/03/2024 18:51,Cancelled,Mobile App,Delivery,,1.39,1.92,Card,585
+80937,10065,16/03/2024 15:52,Placed,Web,Delivery,,1.16,1.66,PayPal,227
+80938,10500,20/03/2024 18:24,Cancelled,Mobile App,Delivery,,1.85,0.17,PayPal,912
+80939,10127,24/03/2024 06:24,Preparing,Web,Delivery,,1.84,0.23,PayPal,762
+80940,10359,20/03/2024 12:45,Preparing,Mobile App,Delivery,,3.12,1.62,Mobile Wallet,542
+80941,10374,09/03/2024 14:04,Preparing,Web,Delivery,,1.36,0.8,PayPal,222
+80942,10099,20/03/2024 09:38,Placed,Web,Delivery,,1.27,0.1,PayPal,195
+80943,10269,11/03/2024 02:14,Completed,Mobile App,Pickup,2,0,0.96,Mobile Wallet,971
+80944,10219,14/03/2024 20:21,Placed,Mobile App,Delivery,,2.09,1.89,Mobile Wallet,654
+80945,10215,15/03/2024 13:21,Placed,Web,Delivery,,1.12,0.1,Mobile Wallet,812
+80946,10165,13/03/2024 23:38,Cancelled,Mobile App,Delivery,,3.73,0.2,Card,615
+80947,10130,16/03/2024 05:07,Completed,Web,Pickup,3,0,0.19,Card,866
+80948,10350,16/03/2024 01:46,Completed,Mobile App,Delivery,,3.23,1.18,Mobile Wallet,247
+80949,10191,30/03/2024 14:14,Completed,Web,Delivery,,2.75,0.17,Card,464
+80950,10067,02/03/2024 20:49,Preparing,Web,Delivery,,3.11,1.85,Card,611
+80951,10483,22/03/2024 13:57,Preparing,Web,Pickup,3,0,0.09,Card,228
+80952,10215,17/03/2024 15:46,Cancelled,Web,Pickup,3,0,1.82,Card,567
+80953,10248,08/03/2024 14:20,Completed,Web,Pickup,1,0,0.58,Mobile Wallet,142
+80954,10032,19/03/2024 02:10,Cancelled,Web,Delivery,,1.5,1.5,PayPal,831
+80955,10288,28/03/2024 15:14,Completed,Web,Pickup,,0,0.37,Card,223
+80956,10293,27/03/2024 22:44,Placed,Mobile App,Delivery,,2.51,1.44,PayPal,846
+80957,10156,14/03/2024 11:42,Completed,Web,Delivery,,1.51,0.09,Card,828
+80958,10150,30/03/2024 02:37,Preparing,Mobile App,Delivery,,3.78,0.54,Card,901
+80959,10329,10/03/2024 13:20,Placed,Web,Delivery,,2.95,1.27,PayPal,669
+80960,10167,25/03/2024 23:57,Completed,Web,Delivery,,2.23,1.22,PayPal,537
+80961,10030,17/03/2024 04:16,Preparing,Mobile App,Delivery,,1.53,1.94,Mobile Wallet,715
+80962,10337,18/03/2024 09:13,Completed,Web,Delivery,,3.45,0.44,PayPal,610
+80963,10105,21/03/2024 07:12,Preparing,Mobile App,Pickup,2,0,0.74,PayPal,136
+80964,10048,21/03/2024 21:46,Preparing,Web,Pickup,2,0,0.38,PayPal,269
+80965,10483,30/03/2024 11:18,Completed,Web,Delivery,,1.93,1.77,PayPal,139
+80966,10352,04/03/2024 03:51,Preparing,Web,Delivery,,2.28,0.91,Mobile Wallet,586
+80967,10497,24/03/2024 23:22,Preparing,Web,Pickup,1,0,1.21,PayPal,273
+80968,10197,06/03/2024 00:11,Placed,Web,Delivery,,1.4,1.54,PayPal,424
+80969,10074,01/03/2024 10:15,Placed,Mobile App,Delivery,,3.56,0.17,Card,609
+80970,10246,14/03/2024 23:44,Completed,Mobile App,Pickup,2,0,0.31,Card,842
+80971,10279,01/03/2024 23:09,Placed,Web,Pickup,1,0,1.09,Card,838
+80972,10262,01/03/2024 01:19,Preparing,Web,Pickup,2,0,0.45,PayPal,746
+80973,10076,11/03/2024 06:43,Cancelled,Web,Pickup,3,0,0.98,Card,636
+80974,10115,13/03/2024 19:48,Completed,Web,Delivery,,2.85,0.24,Card,711
+80975,10459,28/03/2024 12:16,Preparing,Web,Delivery,,2.29,0.67,Card,215
+80976,10348,14/03/2024 17:23,Completed,Mobile App,Pickup,2,0,1.75,PayPal,638
+80977,10470,13/03/2024 01:53,Placed,Web,Pickup,3,0,1.72,Card,928
+80978,10399,15/03/2024 13:48,Preparing,Mobile App,Delivery,,2.34,1.59,PayPal,809
+80979,10418,06/03/2024 03:36,Cancelled,Mobile App,Delivery,,1.43,0.65,Card,677
+80980,10094,15/03/2024 12:46,Cancelled,Mobile App,Pickup,3,0,0.96,PayPal,300
+80981,10309,30/03/2024 18:17,Preparing,Mobile App,Pickup,2,0,0.84,PayPal,102
+80982,10276,18/03/2024 12:06,Placed,Mobile App,Pickup,2,0,1.05,Mobile Wallet,513
+80983,10416,04/03/2024 23:18,Preparing,Mobile App,Delivery,,1.01,1.99,Card,945
+80984,10186,06/03/2024 00:19,Placed,Mobile App,Pickup,2,0,0.72,Card,356
+80985,10151,26/03/2024 02:23,Cancelled,Web,Pickup,2,0,0.42,Card,283
+80986,10029,06/03/2024 08:03,Preparing,Mobile App,Delivery,,3.2,1.39,PayPal,569
+80987,10191,05/03/2024 19:47,Placed,Mobile App,Delivery,,3.51,1.74,Card,141
+80988,10076,04/03/2024 14:16,Preparing,Web,Pickup,2,0,0.02,PayPal,587
+80989,10077,22/03/2024 09:06,Preparing,Mobile App,Delivery,,2.41,1.45,PayPal,460
+80990,10401,14/03/2024 01:13,Placed,Web,Delivery,,1.18,1.28,Mobile Wallet,701
+80991,10385,23/03/2024 21:43,Preparing,Web,Delivery,,2.19,0.85,PayPal,139
+80992,10284,11/03/2024 08:17,Cancelled,Web,Pickup,3,0,0.54,Card,162
+80993,10268,10/03/2024 15:24,Cancelled,Web,Pickup,2,0,0.44,Card,860
+80994,10422,22/03/2024 07:39,Cancelled,Mobile App,Delivery,,2.96,0.81,PayPal,422
+80995,10085,17/03/2024 21:45,Cancelled,Web,Delivery,,1.81,0.21,PayPal,193
+80996,10309,11/03/2024 21:37,Completed,Web,Pickup,1,0,1.08,Card,274
+80997,10109,15/03/2024 01:38,Preparing,Web,Delivery,,2.92,0.06,PayPal,82
+80998,10044,26/03/2024 15:45,Cancelled,Web,Delivery,,1.14,0.19,PayPal,873
+80999,10005,19/03/2024 02:52,Preparing,Mobile App,Pickup,3,0,1.5,Mobile Wallet,232
+81000,10183,05/03/2024 10:21,Completed,Mobile App,Delivery,,3.69,1.01,Mobile Wallet,423
+81001,10414,02/03/2024 01:52,Cancelled,Mobile App,Delivery,,2.76,1.7,PayPal,159
+81002,10083,22/03/2024 01:50,Placed,Web,Delivery,,3.86,0.46,Card,465
+81003,10414,08/03/2024 07:54,Completed,Mobile App,Delivery,,3.36,0.68,PayPal,20
+81004,10320,18/03/2024 15:23,Preparing,Web,Pickup,1,0,1.99,Mobile Wallet,65
+81005,10039,26/03/2024 19:12,Cancelled,Web,Delivery,,3.41,0.29,PayPal,628
+81006,10281,23/03/2024 16:56,Placed,Mobile App,Delivery,,1.94,1.87,Card,536
+81007,10035,17/03/2024 01:58,Placed,Web,Pickup,3,0,0.36,PayPal,33
+81008,10133,21/03/2024 02:49,Preparing,Web,Pickup,3,0,1.94,PayPal,585
+81009,10021,19/03/2024 05:55,Cancelled,Web,Pickup,3,0,0.88,Mobile Wallet,227
+81010,10433,04/03/2024 19:11,Cancelled,Mobile App,Pickup,3,0,0.53,Mobile Wallet,912
+81011,10022,12/03/2024 03:24,Placed,Web,Delivery,,3.56,0.58,Card,762
+81012,10292,11/03/2024 03:37,Cancelled,Mobile App,Pickup,1,0,1.34,PayPal,542
+81013,10239,05/03/2024 23:11,Placed,Web,Pickup,,0,1.46,PayPal,222
+81014,10394,19/03/2024 06:34,Completed,Web,Pickup,2,0,0.63,Mobile Wallet,195
+81015,10249,22/03/2024 16:09,Placed,Mobile App,Delivery,,2.36,1.09,PayPal,971
+81016,10075,15/03/2024 13:43,Placed,Mobile App,Delivery,,1.19,1.62,PayPal,654
+81017,10243,03/03/2024 11:04,Preparing,Web,Delivery,,3.86,1.37,PayPal,812
+81018,10130,04/03/2024 19:18,Preparing,Web,Delivery,,1.82,0.16,Mobile Wallet,615
+81019,10232,12/03/2024 19:23,Preparing,Web,Pickup,2,0,0.18,PayPal,866
+81020,10176,10/03/2024 00:55,Completed,Mobile App,Pickup,2,0,0.96,Mobile Wallet,247
+81021,10353,20/03/2024 21:05,Completed,Mobile App,Delivery,,3.47,1.12,Mobile Wallet,464
+81022,10102,27/03/2024 07:51,Preparing,Mobile App,Delivery,,2.99,1.65,Mobile Wallet,611
+81023,10381,07/03/2024 20:23,Cancelled,Web,Pickup,1,0,1,PayPal,228
+81024,10059,24/03/2024 16:44,Placed,Mobile App,Pickup,3,0,1.89,Card,567
+81025,10325,02/03/2024 15:51,Preparing,Web,Pickup,1,0,0.84,Mobile Wallet,142
+81026,10397,28/03/2024 08:23,Cancelled,Web,Delivery,,2.04,1.9,Mobile Wallet,831
+81027,10296,17/03/2024 20:25,Completed,Web,Delivery,,1.91,0.61,Card,237
+81028,10359,19/03/2024 20:15,Cancelled,Mobile App,Pickup,,0,0.7,Mobile Wallet,52
+81029,10219,09/03/2024 00:02,Cancelled,Mobile App,Pickup,1,0,0.75,Mobile Wallet,821
+81030,10305,25/03/2024 16:50,Cancelled,Mobile App,Delivery,,1.86,1.32,Mobile Wallet,777
+81031,10224,04/03/2024 23:42,Placed,Web,Pickup,1,0,1.3,Mobile Wallet,367
+81032,10478,23/03/2024 14:12,Placed,Mobile App,Pickup,1,0,1.01,Card,835
+81033,10342,10/03/2024 15:25,Preparing,Mobile App,Pickup,,0,1.1,Card,468
+81034,10101,16/03/2024 22:57,Cancelled,Mobile App,Pickup,1,0,1.82,Mobile Wallet,908
+81035,10361,18/03/2024 01:12,Preparing,Mobile App,Pickup,1,0,0.54,Mobile Wallet,427
+81036,10136,11/03/2024 23:50,Placed,Mobile App,Pickup,,0,0.07,Card,389
+81037,10079,16/03/2024 06:00,Preparing,Mobile App,Pickup,3,0,0.48,PayPal,500
+81038,10099,27/03/2024 07:10,Cancelled,Web,Pickup,1,0,1.88,PayPal,268
+81039,10373,19/03/2024 08:18,Completed,Web,Delivery,,2.31,0.2,Card,536
+81040,10259,29/03/2024 17:42,Cancelled,Mobile App,Delivery,,3.51,0.32,PayPal,680
+81041,10105,05/03/2024 05:52,Placed,Mobile App,Delivery,,1.03,1.54,Card,957
+81042,10015,27/03/2024 00:33,Cancelled,Web,Delivery,,3.23,0.26,PayPal,170
+81043,10325,11/03/2024 21:50,Preparing,Mobile App,Pickup,2,0,0.39,Card,994
+81044,10372,03/03/2024 08:31,Completed,Web,Pickup,3,0,1.87,Mobile Wallet,388
+81045,10012,06/03/2024 01:10,Cancelled,Web,Delivery,,1.32,0.56,Card,821
+81046,10048,23/03/2024 11:50,Completed,Web,Delivery,,2.17,0.98,Card,122
+81047,10212,23/03/2024 03:24,Placed,Web,Delivery,,3.06,0.75,PayPal,423
+81048,10325,09/03/2024 04:23,Completed,Web,Pickup,2,0,1.81,Mobile Wallet,619
+81049,10291,06/03/2024 08:01,Completed,Mobile App,Delivery,,2.45,1.23,Mobile Wallet,350
+81050,10003,24/03/2024 17:53,Completed,Web,Delivery,,1.58,0.06,Card,574
+81051,10266,10/03/2024 20:15,Completed,Web,Delivery,,3.7,0.06,Card,100
+81052,10113,06/03/2024 18:15,Completed,Mobile App,Delivery,,2.44,1.91,PayPal,535
+81053,10363,23/03/2024 13:32,Cancelled,Mobile App,Pickup,,0,1.84,PayPal,144
+81054,10089,13/03/2024 19:01,Cancelled,Web,Delivery,,2.75,1.53,PayPal,115
+81055,10085,23/03/2024 04:50,Cancelled,Mobile App,Delivery,,2.27,1.49,PayPal,755
+81056,10319,28/03/2024 15:19,Cancelled,Mobile App,Delivery,,1.6,0.71,Mobile Wallet,33
+81057,10420,21/03/2024 10:52,Preparing,Web,Delivery,,3.87,0.51,PayPal,28
+81058,10151,02/03/2024 08:42,Placed,Web,Pickup,,0,1.62,PayPal,604
+81059,10405,17/03/2024 06:45,Preparing,Web,Delivery,,1.65,0.74,Card,433
+81060,10400,01/03/2024 10:31,Completed,Web,Pickup,1,0,1.43,Card,95
+81061,10239,26/03/2024 13:27,Placed,Mobile App,Pickup,2,0,0.57,Card,827
+81062,10270,05/03/2024 16:24,Completed,Web,Delivery,,2.72,1.29,Mobile Wallet,566
+81063,10388,15/03/2024 13:39,Preparing,Web,Pickup,3,0,0.1,PayPal,722
+81064,10256,13/03/2024 11:44,Cancelled,Web,Delivery,,1.37,0.34,PayPal,876
+81065,10303,27/03/2024 05:35,Placed,Mobile App,Pickup,2,0,0.04,Mobile Wallet,651
+81066,10003,06/03/2024 23:09,Cancelled,Web,Pickup,3,0,1.79,Mobile Wallet,274
+81067,10021,04/03/2024 03:51,Cancelled,Web,Pickup,1,0,1.66,PayPal,251
+81068,10371,15/03/2024 10:27,Completed,Mobile App,Pickup,3,0,0.16,PayPal,702
+81069,10253,18/03/2024 21:37,Completed,Mobile App,Delivery,,2.48,1.28,Card,33
+81070,10432,02/03/2024 07:59,Preparing,Web,Pickup,1,0,1.65,Card,966
+81071,10054,11/03/2024 07:13,Preparing,Web,Pickup,,0,0.38,PayPal,937
+81072,10418,03/03/2024 09:20,Completed,Web,Delivery,,1.33,1.89,Card,575
+81073,10136,13/03/2024 06:48,Preparing,Web,Pickup,,0,1.17,Card,371
+81074,10065,27/03/2024 14:01,Cancelled,Mobile App,Pickup,2,0,1.34,Mobile Wallet,94
+81075,10271,27/03/2024 07:12,Cancelled,Mobile App,Delivery,,3.93,0.64,Mobile Wallet,697
+81076,10248,05/03/2024 04:16,Completed,Mobile App,Delivery,,3.13,0.71,Card,480
+81077,10338,04/03/2024 13:12,Placed,Mobile App,Delivery,,1.18,0.03,Card,907
+81078,10240,23/03/2024 04:38,Placed,Mobile App,Pickup,2,0,0.42,Mobile Wallet,446
+81079,10390,21/03/2024 15:54,Preparing,Web,Pickup,3,0,1.83,Card,183
+81080,10470,21/03/2024 14:10,Preparing,Mobile App,Pickup,,0,0.38,PayPal,204
+81081,10217,14/03/2024 23:29,Placed,Web,Delivery,,2.38,0.21,Card,798
+81082,10124,21/03/2024 23:22,Preparing,Mobile App,Delivery,,1.09,1.32,PayPal,952
+81083,10181,26/03/2024 01:04,Placed,Mobile App,Pickup,1,0,0.86,Card,247
+81084,10204,03/03/2024 10:03,Cancelled,Mobile App,Pickup,3,0,0.74,Card,546
+81085,10333,09/03/2024 19:49,Completed,Web,Pickup,,0,0.81,Mobile Wallet,272
+81086,10142,05/03/2024 23:15,Placed,Web,Pickup,,0,1.92,Card,688
+81087,10059,02/03/2024 14:58,Completed,Web,Delivery,,1.2,0.2,Card,231
+81088,10452,18/03/2024 21:08,Placed,Web,Pickup,,0,1.47,Mobile Wallet,8
+81089,10138,08/03/2024 18:48,Preparing,Mobile App,Pickup,2,0,1.27,Mobile Wallet,928
+81090,10306,05/03/2024 06:56,Preparing,Mobile App,Pickup,1,0,1.48,Mobile Wallet,286
+81091,10123,15/03/2024 08:11,Placed,Web,Delivery,,1.56,1.8,Card,485
+81092,10493,22/03/2024 14:23,Cancelled,Mobile App,Delivery,,1.06,1.95,Card,100
+81093,10088,28/03/2024 00:48,Completed,Mobile App,Delivery,,2.75,0.98,Card,747
+81094,10242,03/03/2024 01:20,Placed,Mobile App,Delivery,,3.51,1.05,Card,746
+81095,10387,05/03/2024 06:34,Placed,Mobile App,Delivery,,3.41,0.67,PayPal,195
+81096,10377,23/03/2024 03:22,Completed,Mobile App,Pickup,3,0,0.92,PayPal,256
+81097,10155,06/03/2024 03:09,Completed,Web,Pickup,,0,0.3,PayPal,58
+81098,10439,07/03/2024 10:42,Completed,Mobile App,Delivery,,1.09,1.16,Mobile Wallet,544
+81099,10499,10/03/2024 09:20,Placed,Web,Pickup,3,0,1.84,PayPal,81
+81100,10328,13/03/2024 11:11,Cancelled,Web,Delivery,,1.8,1.36,PayPal,598
+81101,10201,15/03/2024 01:51,Preparing,Web,Pickup,3,0,1.16,Mobile Wallet,683
+81102,10176,20/03/2024 17:27,Cancelled,Mobile App,Delivery,,1.87,1.94,PayPal,560
+81103,10475,22/03/2024 05:20,Preparing,Mobile App,Delivery,,2.87,1.33,PayPal,655
+81104,10250,14/03/2024 09:55,Placed,Mobile App,Pickup,1,0,0.08,PayPal,394
+81105,10423,03/03/2024 10:06,Cancelled,Mobile App,Delivery,,1.02,0.7,Card,589
+81106,10026,16/03/2024 22:31,Completed,Web,Pickup,2,0,1.91,Mobile Wallet,675
+81107,10139,09/03/2024 22:52,Cancelled,Web,Delivery,,1.87,0.06,PayPal,509
+81108,10128,19/03/2024 03:56,Placed,Mobile App,Pickup,,0,1.84,Mobile Wallet,361
+81109,10160,26/03/2024 15:56,Cancelled,Mobile App,Delivery,,3.41,0.28,Card,100
+81110,10129,19/03/2024 22:43,Preparing,Mobile App,Delivery,,1.91,0.59,Mobile Wallet,374
+81111,10237,18/03/2024 02:39,Cancelled,Web,Delivery,,1.42,0.88,PayPal,426
+81112,10258,17/03/2024 02:52,Cancelled,Mobile App,Pickup,,0,0.84,PayPal,936
+81113,10237,26/03/2024 10:28,Placed,Mobile App,Delivery,,1.27,0.28,PayPal,826
+81114,10403,27/03/2024 09:52,Completed,Web,Delivery,,2.86,1.8,PayPal,987
+81115,10028,19/03/2024 08:07,Placed,Mobile App,Pickup,2,0,1.61,Mobile Wallet,867
+81116,10236,04/03/2024 20:28,Placed,Mobile App,Delivery,,3.49,1.3,PayPal,550
+81117,10305,14/03/2024 05:23,Cancelled,Mobile App,Delivery,,3.59,0.24,Mobile Wallet,843
+81118,10346,10/03/2024 07:59,Preparing,Mobile App,Delivery,,1.41,1.79,Mobile Wallet,635
+81119,10437,14/03/2024 16:39,Completed,Web,Delivery,,3.42,1.25,Card,844
+81120,10059,01/03/2024 00:02,Preparing,Web,Delivery,,2.56,0.49,Card,144
+81121,10243,24/03/2024 00:28,Cancelled,Mobile App,Delivery,,1.17,0.24,PayPal,100
+81122,10248,11/03/2024 16:36,Completed,Mobile App,Delivery,,3.58,1.23,PayPal,380
+81123,10075,09/03/2024 09:51,Preparing,Web,Delivery,,1.51,1.48,Mobile Wallet,102
+81124,10103,14/03/2024 04:47,Completed,Web,Pickup,,0,1.92,PayPal,380
+81125,10189,18/03/2024 13:25,Placed,Mobile App,Pickup,,0,0.83,PayPal,703
+81126,10076,13/03/2024 21:34,Cancelled,Web,Delivery,,2.69,0.02,PayPal,283
+81127,10018,17/03/2024 03:27,Preparing,Mobile App,Pickup,1,0,1.76,PayPal,218
+81128,10142,08/03/2024 04:55,Completed,Web,Delivery,,2.05,1.41,PayPal,806
+81129,10263,08/03/2024 22:35,Preparing,Mobile App,Delivery,,2.97,1.13,PayPal,833
+81130,10367,13/03/2024 16:01,Completed,Mobile App,Delivery,,1.2,1.68,PayPal,284
+81131,10193,27/03/2024 05:11,Completed,Web,Pickup,2,0,1.4,Mobile Wallet,677
+81132,10490,04/03/2024 01:48,Placed,Web,Pickup,,0,1.7,Card,332
+81133,10119,05/03/2024 20:01,Cancelled,Mobile App,Delivery,,1.97,0.46,Mobile Wallet,432
+81134,10408,05/03/2024 19:09,Preparing,Mobile App,Delivery,,3.27,0.84,Card,371
+81135,10032,02/03/2024 16:52,Placed,Mobile App,Pickup,1,0,1.53,Mobile Wallet,745
+81136,10324,08/03/2024 22:07,Completed,Web,Delivery,,3.1,0.76,Mobile Wallet,868
+81137,10294,09/03/2024 21:46,Completed,Mobile App,Delivery,,2.31,0.57,Card,932
+81138,10380,20/03/2024 18:06,Preparing,Web,Delivery,,2.75,1.26,Mobile Wallet,152
+81139,10050,02/03/2024 12:18,Preparing,Web,Delivery,,2.08,0.82,Mobile Wallet,544
+81140,10443,16/03/2024 12:08,Preparing,Mobile App,Delivery,,1.57,0.41,PayPal,719
+81141,10257,29/03/2024 03:32,Preparing,Web,Pickup,3,0,0.88,Mobile Wallet,910
+81142,10193,26/03/2024 21:39,Placed,Web,Delivery,,3.35,0.6,Card,748
+81143,10256,03/03/2024 08:13,Completed,Web,Delivery,,1.67,1.88,PayPal,977
+81144,10200,08/03/2024 04:25,Completed,Web,Pickup,1,0,1.07,Card,852
+81145,10437,29/03/2024 03:43,Placed,Web,Pickup,,0,1.17,PayPal,100
+81146,10335,02/03/2024 11:15,Completed,Mobile App,Delivery,,1.78,0.67,Card,375
+81147,10072,25/03/2024 21:33,Completed,Web,Delivery,,1.71,0.15,Mobile Wallet,47
+81148,10464,16/03/2024 17:45,Placed,Mobile App,Delivery,,2.79,1.22,Card,468
+81149,10455,13/03/2024 07:28,Placed,Web,Pickup,2,0,0.07,Mobile Wallet,628
+81150,10116,22/03/2024 17:39,Completed,Web,Pickup,,0,0.04,Card,520
+81151,10014,25/03/2024 07:28,Cancelled,Web,Delivery,,2.66,0.1,PayPal,18
+81152,10357,20/03/2024 13:22,Cancelled,Web,Delivery,,1.35,0.24,Mobile Wallet,316
+81153,10463,09/03/2024 19:30,Completed,Mobile App,Pickup,3,0,1.84,Card,234
+81154,10119,27/03/2024 18:55,Placed,Web,Delivery,,2.24,1.51,Mobile Wallet,739
+81155,10291,01/03/2024 16:16,Preparing,Web,Delivery,,1.23,0.25,Card,971
+81156,10145,15/03/2024 07:06,Completed,Web,Delivery,,3.99,0.26,PayPal,156
+81157,10246,30/03/2024 21:10,Placed,Web,Delivery,,1.75,1.09,PayPal,627
+81158,10362,21/03/2024 04:27,Completed,Mobile App,Pickup,2,0,1.56,PayPal,213
+81159,10445,24/03/2024 23:27,Completed,Mobile App,Delivery,,3.09,1.01,Card,322
+81160,10178,13/03/2024 17:35,Placed,Web,Pickup,,0,1.82,Mobile Wallet,693
+81161,10119,06/03/2024 14:04,Completed,Web,Pickup,2,0,0.07,Card,572
+81162,10358,06/03/2024 04:46,Placed,Mobile App,Pickup,,0,1.67,PayPal,213
+81163,10143,04/03/2024 20:17,Placed,Mobile App,Pickup,3,0,1.71,PayPal,957
+81164,10254,18/03/2024 09:53,Cancelled,Mobile App,Delivery,,1.13,0.41,Card,354
+81165,10338,14/03/2024 21:18,Placed,Mobile App,Pickup,1,0,1.87,Mobile Wallet,947
+81166,10387,27/03/2024 21:29,Preparing,Web,Pickup,3,0,0.68,Mobile Wallet,848
+81167,10223,05/03/2024 23:17,Cancelled,Mobile App,Pickup,1,0,1.72,Mobile Wallet,631
+81168,10238,08/03/2024 09:32,Cancelled,Mobile App,Pickup,3,0,1.49,Card,103
+81169,10068,13/03/2024 18:35,Completed,Web,Delivery,,4,1.54,PayPal,790
+81170,10173,29/03/2024 00:20,Completed,Mobile App,Pickup,1,0,0.54,PayPal,958
+81171,10401,06/03/2024 15:46,Completed,Mobile App,Delivery,,3.51,1.7,PayPal,293
+81172,10237,21/03/2024 00:29,Placed,Mobile App,Delivery,,1.11,0.72,Mobile Wallet,548
+81173,10433,19/03/2024 14:18,Placed,Web,Delivery,,1.83,1.22,PayPal,858
+81174,10489,21/03/2024 01:04,Preparing,Mobile App,Delivery,,3.3,0.55,PayPal,508
+81175,10066,29/03/2024 16:29,Preparing,Web,Delivery,,3.61,1.31,Card,306
+81176,10059,09/03/2024 09:15,Cancelled,Mobile App,Delivery,,1.13,1.43,Card,657
+81177,10488,01/03/2024 17:36,Completed,Web,Pickup,3,0,1.2,PayPal,280
+81178,10056,24/03/2024 01:42,Cancelled,Web,Delivery,,2.53,0.47,PayPal,470
+81179,10293,04/03/2024 05:58,Cancelled,Mobile App,Pickup,,0,0.29,PayPal,303
+81180,10311,19/03/2024 13:47,Completed,Mobile App,Pickup,3,0,1.88,PayPal,336
+81181,10319,08/03/2024 07:06,Completed,Web,Delivery,,1.87,0.3,Mobile Wallet,489
+81182,10014,28/03/2024 17:13,Preparing,Mobile App,Delivery,,2.53,1.56,Mobile Wallet,633
+81183,10402,18/03/2024 05:47,Placed,Web,Pickup,2,0,0.76,Mobile Wallet,93
+81184,10041,11/03/2024 05:18,Cancelled,Web,Delivery,,3.54,1.06,Card,711
+81185,10311,15/03/2024 10:10,Completed,Web,Pickup,,0,1.67,PayPal,58
+81186,10467,15/03/2024 23:00,Preparing,Mobile App,Delivery,,1.69,0.63,Card,544
+81187,10355,21/03/2024 06:04,Cancelled,Mobile App,Delivery,,1.24,1.12,Card,81
+81188,10469,28/03/2024 13:03,Preparing,Mobile App,Pickup,,0,1.57,Card,598
+81189,10292,25/03/2024 11:13,Preparing,Mobile App,Delivery,,3.02,1.33,Mobile Wallet,683
+81190,10134,15/03/2024 06:48,Placed,Web,Pickup,3,0,0.82,Mobile Wallet,560
+81191,10076,09/03/2024 04:30,Cancelled,Web,Pickup,2,0,0.33,PayPal,655
+81192,10135,06/03/2024 18:03,Placed,Mobile App,Pickup,1,0,0.05,Card,394
+81193,10038,24/03/2024 10:24,Cancelled,Mobile App,Delivery,,2.06,0.8,Mobile Wallet,589
+81194,10124,16/03/2024 07:53,Completed,Web,Pickup,1,0,1.99,Card,675
+81195,10038,19/03/2024 14:36,Cancelled,Mobile App,Pickup,,0,0.58,PayPal,509
+81196,10359,09/03/2024 08:22,Placed,Web,Delivery,,3.69,1.19,PayPal,361
+81197,10346,15/03/2024 14:00,Cancelled,Web,Pickup,,0,1.02,Mobile Wallet,100
+81198,10144,11/03/2024 13:41,Completed,Mobile App,Delivery,,2.02,1.13,Mobile Wallet,374
+81199,10297,15/03/2024 16:35,Cancelled,Mobile App,Pickup,3,0,1.51,Card,426
+81200,10022,20/03/2024 14:15,Completed,Mobile App,Delivery,,1.3,0.57,Card,936
+81201,10148,20/03/2024 23:24,Preparing,Web,Pickup,,0,0.58,PayPal,826
+81202,10311,11/03/2024 13:03,Completed,Web,Delivery,,1.29,1.1,Mobile Wallet,987
+81203,10387,02/03/2024 05:52,Placed,Web,Delivery,,1.02,1.67,Card,867
+81204,10190,13/03/2024 19:50,Cancelled,Mobile App,Delivery,,2.56,1.66,PayPal,550
+81205,10471,06/03/2024 11:00,Cancelled,Mobile App,Delivery,,2.48,0.17,Card,843
+81206,10143,17/03/2024 02:21,Placed,Web,Delivery,,3.18,0.65,Mobile Wallet,635
+81207,10172,29/03/2024 16:48,Placed,Mobile App,Pickup,,0,1.78,Card,844
+81208,10222,24/03/2024 17:23,Completed,Web,Delivery,,3.52,1.32,Mobile Wallet,144
+81209,10019,12/03/2024 04:36,Preparing,Mobile App,Delivery,,3.62,0.44,Card,100
+81210,10136,23/03/2024 01:12,Preparing,Mobile App,Pickup,2,0,0.57,Card,380
+81211,10326,24/03/2024 11:56,Preparing,Web,Delivery,,2.3,0.98,Mobile Wallet,102
+81212,10107,02/03/2024 18:23,Cancelled,Mobile App,Delivery,,2.84,1.26,Card,380
+81213,10327,25/03/2024 03:24,Preparing,Mobile App,Pickup,,0,1.68,PayPal,703
+81214,10343,29/03/2024 16:09,Cancelled,Mobile App,Pickup,,0,1.09,PayPal,283
+81215,10050,06/03/2024 02:44,Completed,Mobile App,Delivery,,3.91,0.65,Mobile Wallet,218
+81216,10218,09/03/2024 00:27,Cancelled,Mobile App,Delivery,,2.98,0.7,PayPal,806
+81217,10361,23/03/2024 00:22,Cancelled,Mobile App,Delivery,,3.06,0.06,PayPal,833
+81218,10260,19/03/2024 14:44,Placed,Mobile App,Delivery,,1.78,0.64,PayPal,586
+81219,10415,19/03/2024 03:27,Completed,Web,Pickup,,0,0.54,Mobile Wallet,804
+81220,10113,15/03/2024 00:58,Cancelled,Mobile App,Pickup,1,0,0.44,Card,866
+81221,10275,29/03/2024 10:58,Placed,Mobile App,Delivery,,1.39,1.08,Mobile Wallet,483
+81222,10011,16/03/2024 04:02,Completed,Web,Pickup,1,0,1.31,Mobile Wallet,92
+81223,10108,08/03/2024 03:28,Cancelled,Web,Pickup,2,0,0.58,Card,909
+81224,10467,19/03/2024 19:32,Preparing,Web,Pickup,3,0,1.88,Card,121
+81225,10433,24/03/2024 23:08,Placed,Mobile App,Delivery,,3.37,0.08,PayPal,200
+81226,10155,11/03/2024 11:13,Preparing,Web,Delivery,,1.82,0.25,PayPal,424
+81227,10336,13/03/2024 06:54,Placed,Web,Pickup,2,0,0.15,Mobile Wallet,351
+81228,10361,01/03/2024 16:06,Preparing,Web,Pickup,1,0,1.47,PayPal,884
+81229,10100,20/03/2024 08:22,Placed,Mobile App,Pickup,3,0,0.55,Card,182
+81230,10052,18/03/2024 03:19,Completed,Mobile App,Pickup,,0,0.19,PayPal,215
+81231,10288,13/03/2024 22:39,Preparing,Mobile App,Pickup,,0,0.03,PayPal,782
+81232,10373,25/03/2024 21:00,Placed,Mobile App,Pickup,3,0,0.45,Card,440
+81233,10204,21/03/2024 08:20,Completed,Mobile App,Delivery,,2.69,1.29,PayPal,749
+81234,10074,05/03/2024 08:11,Preparing,Web,Delivery,,3.59,0.98,Card,19
+81235,10043,19/03/2024 08:23,Cancelled,Web,Delivery,,1.18,0.99,PayPal,899
+81236,10160,02/03/2024 15:52,Completed,Mobile App,Pickup,2,0,1.74,PayPal,603
+81237,10354,26/03/2024 14:18,Cancelled,Mobile App,Delivery,,1.94,1.3,PayPal,298
+81238,10237,05/03/2024 18:44,Cancelled,Web,Pickup,1,0,0.75,Card,704
+81239,10083,08/03/2024 13:31,Preparing,Mobile App,Delivery,,3.61,0.23,PayPal,193
+81240,10254,29/03/2024 11:56,Cancelled,Web,Delivery,,3.25,1.09,PayPal,230
+81241,10005,20/03/2024 19:39,Completed,Mobile App,Pickup,1,0,1.04,Mobile Wallet,174
+81242,10456,07/03/2024 10:34,Completed,Web,Pickup,2,0,1.61,Mobile Wallet,656
+81243,10191,22/03/2024 01:35,Preparing,Mobile App,Pickup,,0,1.85,Mobile Wallet,678
+81244,10437,08/03/2024 11:23,Cancelled,Web,Delivery,,1.95,0.36,PayPal,119
+81245,10035,15/03/2024 04:36,Preparing,Web,Delivery,,3.08,1.08,PayPal,486
+81246,10049,29/03/2024 10:38,Cancelled,Web,Delivery,,1.2,1.27,Card,678
+81247,10177,09/03/2024 18:24,Completed,Mobile App,Delivery,,3.46,1.74,Mobile Wallet,718
+81248,10374,29/03/2024 10:07,Cancelled,Mobile App,Pickup,3,0,1.12,Mobile Wallet,633
+81249,10338,04/03/2024 12:37,Preparing,Web,Delivery,,3.19,0.56,PayPal,624
+81250,10289,06/03/2024 18:23,Cancelled,Mobile App,Delivery,,2.73,1.71,Mobile Wallet,420
+81251,10142,08/03/2024 15:36,Placed,Web,Pickup,2,0,1.98,Card,956
+81252,10476,07/03/2024 12:33,Preparing,Mobile App,Delivery,,3.62,0.65,Card,92
+81253,10071,22/03/2024 11:12,Completed,Mobile App,Pickup,,0,1,Card,93
+81254,10124,18/03/2024 13:06,Cancelled,Mobile App,Pickup,,0,0.62,Mobile Wallet,237
+81255,10163,28/03/2024 13:14,Preparing,Web,Delivery,,3.84,1.67,Mobile Wallet,52
+81256,10074,23/03/2024 07:18,Completed,Web,Pickup,,0,1.12,PayPal,821
+81257,10334,02/03/2024 03:37,Completed,Mobile App,Pickup,2,0,1.54,PayPal,777
+81258,10373,29/03/2024 01:54,Preparing,Mobile App,Pickup,2,0,0.75,Mobile Wallet,367
+81259,10006,21/03/2024 02:52,Completed,Web,Delivery,,1.02,0.62,Card,835
+81260,10467,23/03/2024 21:11,Placed,Mobile App,Pickup,3,0,0.07,PayPal,468
+81261,10329,02/03/2024 23:58,Completed,Mobile App,Pickup,,0,1.25,Mobile Wallet,908
+81262,10422,22/03/2024 10:14,Cancelled,Mobile App,Delivery,,1.52,1.5,Mobile Wallet,688
+81263,10385,02/03/2024 17:43,Completed,Web,Delivery,,2.84,1.43,Mobile Wallet,231
+81264,10377,06/03/2024 23:47,Placed,Mobile App,Delivery,,3.5,0.24,PayPal,8
+81265,10327,15/03/2024 07:13,Placed,Mobile App,Delivery,,3.95,0.39,Mobile Wallet,928
+81266,10378,16/03/2024 03:21,Completed,Web,Delivery,,3.72,1.17,PayPal,286
+81267,10265,19/03/2024 08:22,Cancelled,Web,Delivery,,1.19,1.65,Mobile Wallet,485
+81268,10076,08/03/2024 20:30,Cancelled,Web,Pickup,1,0,0.55,Card,100
+81269,10353,29/03/2024 21:55,Placed,Mobile App,Pickup,2,0,0.55,PayPal,747
+81270,10061,26/03/2024 20:35,Placed,Mobile App,Pickup,,0,0.18,Card,746
+81271,10094,09/03/2024 10:47,Completed,Web,Delivery,,3.3,1.58,Card,195
+81272,10327,04/03/2024 16:46,Preparing,Mobile App,Pickup,,0,1.67,Mobile Wallet,256
+81273,10483,07/03/2024 00:58,Completed,Web,Delivery,,2.14,0.57,PayPal,58
+81274,10072,11/03/2024 06:48,Preparing,Mobile App,Pickup,,0,1.77,Card,544
+81275,10152,13/03/2024 00:57,Placed,Mobile App,Pickup,,0,0.71,PayPal,81
+81276,10179,02/03/2024 16:07,Cancelled,Web,Pickup,2,0,1.08,Card,598
+81277,10360,30/03/2024 09:36,Completed,Web,Pickup,3,0,0.68,Mobile Wallet,683
+81278,10283,24/03/2024 08:37,Preparing,Mobile App,Pickup,1,0,0.44,PayPal,560
+81279,10017,24/03/2024 12:44,Preparing,Mobile App,Delivery,,1.42,1.17,PayPal,655
+81280,10289,15/03/2024 16:06,Placed,Mobile App,Pickup,1,0,1.74,Card,394
+81281,10082,16/03/2024 05:35,Completed,Web,Pickup,,0,0.37,PayPal,589
+81282,10157,22/03/2024 05:54,Preparing,Web,Delivery,,2.32,1.23,Mobile Wallet,675
+81283,10295,22/03/2024 13:16,Preparing,Mobile App,Pickup,,0,1.45,Mobile Wallet,509
+81284,10173,14/03/2024 15:52,Placed,Web,Pickup,,0,1.53,Mobile Wallet,361
+81285,10056,13/03/2024 06:12,Cancelled,Web,Pickup,,0,0.33,Card,100
+81286,10473,26/03/2024 20:23,Preparing,Web,Pickup,2,0,1.33,Card,374
+81287,10497,15/03/2024 01:48,Preparing,Mobile App,Delivery,,2.38,0.33,Card,426
+81288,10338,10/03/2024 02:53,Preparing,Mobile App,Delivery,,1.92,0.37,Card,936
+81289,10224,12/03/2024 03:18,Preparing,Mobile App,Delivery,,1.01,0.32,Card,826
+81290,10242,22/03/2024 11:53,Cancelled,Mobile App,Pickup,2,0,1.41,Card,987
+81291,10199,15/03/2024 11:43,Preparing,Mobile App,Delivery,,3.32,1.8,Mobile Wallet,867
+81292,10374,25/03/2024 07:23,Placed,Mobile App,Pickup,,0,0.98,Mobile Wallet,550
+81293,10497,11/03/2024 02:08,Preparing,Web,Delivery,,2.11,0.68,Card,843
+81294,10313,30/03/2024 09:08,Preparing,Web,Pickup,1,0,1,Card,635
+81295,10109,05/03/2024 05:25,Completed,Mobile App,Pickup,,0,1.31,PayPal,844
+81296,10078,18/03/2024 14:30,Cancelled,Web,Pickup,3,0,0.52,PayPal,144
+81297,10092,19/03/2024 02:57,Placed,Mobile App,Delivery,,3.42,0.69,Mobile Wallet,100
+81298,10052,08/03/2024 07:43,Completed,Web,Pickup,1,0,1.15,PayPal,380
+81299,10352,23/03/2024 02:59,Cancelled,Mobile App,Pickup,1,0,1.54,PayPal,102
+81300,10218,28/03/2024 11:19,Cancelled,Mobile App,Pickup,1,0,1.56,Mobile Wallet,380
+81301,10172,09/03/2024 03:20,Cancelled,Mobile App,Pickup,1,0,1.74,Card,703
+81302,10077,16/03/2024 08:13,Completed,Web,Delivery,,2.54,1.23,PayPal,283
+81303,10223,22/03/2024 03:38,Completed,Web,Delivery,,1.36,0.98,PayPal,218
+81304,10026,20/03/2024 08:58,Completed,Mobile App,Pickup,3,0,1.53,Card,806
+81305,10278,14/03/2024 08:17,Completed,Mobile App,Pickup,2,0,0.04,PayPal,833
+81306,10153,28/03/2024 02:44,Placed,Mobile App,Delivery,,3.2,1.06,PayPal,284
+81307,10128,04/03/2024 19:48,Placed,Web,Delivery,,3.18,1.27,PayPal,677
+81308,10458,21/03/2024 20:17,Preparing,Mobile App,Pickup,3,0,0.08,PayPal,332
+81309,10191,07/03/2024 16:17,Placed,Mobile App,Delivery,,2.54,1.45,PayPal,432
+81310,10475,19/03/2024 05:42,Placed,Web,Pickup,,0,1.9,PayPal,371
+81311,10370,20/03/2024 17:25,Placed,Web,Delivery,,2.71,1.99,Mobile Wallet,745
+81312,10264,03/03/2024 05:20,Completed,Mobile App,Delivery,,1.65,1.87,PayPal,868
+81313,10383,13/03/2024 14:23,Placed,Mobile App,Delivery,,3.73,1.36,PayPal,932
+81314,10003,01/03/2024 20:26,Cancelled,Web,Pickup,2,0,0.55,PayPal,152
+81315,10307,11/03/2024 01:44,Preparing,Web,Pickup,1,0,1.42,Card,544
+81316,10033,27/03/2024 18:09,Cancelled,Mobile App,Pickup,,0,1.08,PayPal,719
+81317,10477,16/03/2024 14:35,Completed,Mobile App,Delivery,,2.04,0.89,PayPal,910
+81318,10438,25/03/2024 05:20,Preparing,Mobile App,Pickup,2,0,0.51,Card,748
+81319,10339,29/03/2024 17:38,Cancelled,Mobile App,Delivery,,1.25,1.5,Mobile Wallet,977
+81320,10190,15/03/2024 08:25,Cancelled,Mobile App,Pickup,3,0,0.06,Mobile Wallet,852
+81321,10300,29/03/2024 09:51,Completed,Mobile App,Delivery,,2.25,1.53,PayPal,100
+81322,10285,18/03/2024 01:54,Preparing,Mobile App,Pickup,2,0,1.21,Card,375
+81323,10050,10/03/2024 14:48,Placed,Mobile App,Pickup,2,0,0.36,Card,47
+81324,10393,17/03/2024 00:30,Preparing,Mobile App,Pickup,,0,1.8,PayPal,468
+81325,10164,29/03/2024 19:32,Completed,Mobile App,Pickup,1,0,0.45,PayPal,628
+81326,10254,21/03/2024 10:55,Preparing,Web,Pickup,3,0,0.8,Card,520
+81327,10273,30/03/2024 20:44,Preparing,Web,Pickup,,0,0.77,Mobile Wallet,18
+81328,10215,09/03/2024 14:18,Placed,Web,Pickup,,0,0.28,Mobile Wallet,316
+81329,10258,28/03/2024 06:53,Cancelled,Web,Delivery,,1.98,0.5,Mobile Wallet,234
+81330,10321,17/03/2024 20:27,Placed,Mobile App,Pickup,1,0,1.1,Card,739
+81331,10436,21/03/2024 20:00,Completed,Web,Delivery,,1.53,1.87,Card,957
+81332,10166,14/03/2024 08:00,Placed,Web,Delivery,,1.62,0.92,Card,170
+81333,10351,09/03/2024 01:11,Cancelled,Web,Pickup,2,0,1.61,PayPal,994
+81334,10447,12/03/2024 03:27,Cancelled,Web,Delivery,,1.02,0.06,Mobile Wallet,388
+81335,10209,04/03/2024 04:51,Cancelled,Mobile App,Pickup,,0,1.77,Mobile Wallet,821
+81336,10062,20/03/2024 22:58,Cancelled,Web,Delivery,,1.88,0.8,Mobile Wallet,122
+81337,10394,17/03/2024 12:54,Cancelled,Mobile App,Delivery,,2.29,0.25,Card,423
+81338,10434,08/03/2024 16:32,Completed,Mobile App,Pickup,1,0,1.31,Card,619
+81339,10468,22/03/2024 23:07,Preparing,Mobile App,Delivery,,1.29,1.28,Card,350
+81340,10235,12/03/2024 19:59,Completed,Mobile App,Pickup,2,0,1.38,PayPal,574
+81341,10404,26/03/2024 20:39,Completed,Web,Pickup,3,0,1.52,Card,100
+81342,10268,11/03/2024 01:24,Completed,Mobile App,Pickup,1,0,1.43,PayPal,535
+81343,10484,26/03/2024 20:00,Completed,Mobile App,Delivery,,3.14,1.35,Card,144
+81344,10381,07/03/2024 16:02,Completed,Mobile App,Delivery,,1.77,0.46,Card,953
+81345,10299,27/03/2024 14:08,Placed,Mobile App,Pickup,2,0,0.73,Mobile Wallet,776
+81346,10382,29/03/2024 03:31,Preparing,Mobile App,Pickup,,0,1.29,Mobile Wallet,675
+81347,10437,18/03/2024 04:51,Cancelled,Web,Pickup,3,0,1.74,PayPal,50
+81348,10090,01/03/2024 15:32,Placed,Mobile App,Pickup,,0,0.45,Card,944
+81349,10115,13/03/2024 15:59,Placed,Web,Delivery,,2.07,0.92,Mobile Wallet,397
+81350,10465,24/03/2024 20:28,Preparing,Web,Delivery,,2.09,0.07,Mobile Wallet,938
+81351,10051,13/03/2024 08:31,Placed,Web,Pickup,1,0,0.89,Mobile Wallet,825
+81352,10127,12/03/2024 15:41,Preparing,Web,Delivery,,1.69,1.43,Card,322
+81353,10021,05/03/2024 03:47,Preparing,Web,Pickup,3,0,1.81,Card,689
+81354,10268,10/03/2024 10:53,Preparing,Web,Pickup,1,0,1.17,Mobile Wallet,711
+81355,10245,25/03/2024 10:28,Placed,Mobile App,Pickup,1,0,1.58,Card,597
+81356,10101,21/03/2024 02:40,Placed,Mobile App,Pickup,1,0,0.39,Mobile Wallet,14
+81357,10302,28/03/2024 05:29,Cancelled,Mobile App,Delivery,,2.71,1.16,Card,58
+81358,10369,27/03/2024 19:16,Cancelled,Web,Pickup,2,0,0.5,PayPal,257
+81359,10308,29/03/2024 17:21,Preparing,Mobile App,Pickup,,0,1.01,Mobile Wallet,555
+81360,10146,25/03/2024 05:17,Preparing,Mobile App,Pickup,3,0,0.55,Mobile Wallet,889
+81361,10258,06/03/2024 01:45,Preparing,Mobile App,Pickup,,0,0.01,Mobile Wallet,804
+81362,10241,09/03/2024 03:17,Placed,Mobile App,Pickup,2,0,1.35,Card,427
+81363,10474,30/03/2024 00:44,Preparing,Web,Pickup,3,0,1.56,Card,258
+81364,10110,15/03/2024 13:32,Cancelled,Web,Pickup,3,0,1.37,Mobile Wallet,649
+81365,10108,15/03/2024 17:38,Preparing,Web,Delivery,,3.3,1.57,Card,460
+81366,10313,15/03/2024 19:43,Cancelled,Mobile App,Delivery,,3.34,0.54,PayPal,178
+81367,10242,07/03/2024 14:21,Completed,Mobile App,Pickup,3,0,1.45,Mobile Wallet,271
+81368,10162,20/03/2024 08:32,Cancelled,Mobile App,Pickup,3,0,0.01,PayPal,478
+81369,10029,30/03/2024 09:22,Preparing,Mobile App,Pickup,3,0,1.53,Card,793
+81370,10420,10/03/2024 11:51,Completed,Mobile App,Delivery,,3.5,0.05,PayPal,725
+81371,10405,26/03/2024 09:33,Preparing,Web,Pickup,3,0,1.24,PayPal,806
+81372,10439,04/03/2024 09:17,Preparing,Web,Pickup,1,0,0.65,PayPal,227
+81373,10483,18/03/2024 18:03,Cancelled,Web,Pickup,1,0,0.56,Mobile Wallet,224
+81374,10301,05/03/2024 14:47,Placed,Mobile App,Pickup,1,0,0.55,PayPal,355
+81375,10225,22/03/2024 11:22,Preparing,Web,Pickup,1,0,0.65,Mobile Wallet,907
+81376,10212,07/03/2024 20:17,Completed,Web,Delivery,,2.69,0.88,PayPal,554
+81377,10294,01/03/2024 23:52,Preparing,Web,Pickup,3,0,1.74,Mobile Wallet,521
+81378,10365,21/03/2024 06:58,Preparing,Web,Pickup,3,0,0.64,Card,527
+81379,10236,10/03/2024 01:20,Completed,Mobile App,Pickup,3,0,1.21,Card,8
+81380,10072,30/03/2024 05:29,Cancelled,Mobile App,Delivery,,2.19,0.97,Card,107
+81381,10426,24/03/2024 07:31,Completed,Web,Delivery,,2.7,1.99,Mobile Wallet,703
+81382,10448,13/03/2024 20:43,Completed,Web,Pickup,,0,1.47,Mobile Wallet,76
+81383,10048,25/03/2024 04:49,Preparing,Web,Delivery,,2.72,0.94,Mobile Wallet,589
+81384,10098,20/03/2024 14:42,Completed,Mobile App,Delivery,,2.35,1.76,Mobile Wallet,646
+81385,10078,09/03/2024 06:26,Completed,Mobile App,Pickup,1,0,1.06,Mobile Wallet,122
+81386,10379,19/03/2024 06:30,Completed,Web,Pickup,1,0,1.25,PayPal,718
+81387,10010,11/03/2024 06:00,Completed,Mobile App,Delivery,,1.45,1.71,Mobile Wallet,703
+81388,10346,30/03/2024 17:55,Preparing,Mobile App,Pickup,,0,1.79,Mobile Wallet,405
+81389,10445,09/03/2024 14:16,Preparing,Web,Delivery,,1.93,0.2,Mobile Wallet,401
+81390,10309,06/03/2024 19:04,Completed,Web,Delivery,,1.98,0.63,Card,909
+81391,10337,10/03/2024 04:18,Completed,Web,Delivery,,2.27,0.54,Card,569
+81392,10396,07/03/2024 05:58,Cancelled,Web,Pickup,1,0,1.67,PayPal,404
+81393,10014,18/03/2024 07:30,Placed,Mobile App,Pickup,2,0,0.88,Card,928
+81394,10106,05/03/2024 05:25,Preparing,Web,Pickup,1,0,0.33,Card,259
+81395,10062,15/03/2024 10:07,Cancelled,Web,Pickup,3,0,0.42,Card,661
+81396,10410,12/03/2024 14:50,Placed,Mobile App,Pickup,,0,0.03,PayPal,203
+81397,10412,05/03/2024 13:17,Completed,Mobile App,Pickup,,0,1.89,Card,672
+81398,10223,04/03/2024 20:14,Cancelled,Mobile App,Pickup,2,0,0.03,PayPal,498
+81399,10374,07/03/2024 09:43,Preparing,Web,Pickup,1,0,1.13,Card,580
+81400,10266,07/03/2024 09:09,Cancelled,Web,Delivery,,1.18,1.6,Mobile Wallet,321
+81401,10339,29/03/2024 02:32,Cancelled,Web,Pickup,3,0,0.84,Card,369
+81402,10480,09/03/2024 06:22,Completed,Web,Delivery,,3.36,0.06,Card,457
+81403,10157,13/03/2024 01:38,Completed,Web,Pickup,3,0,1.57,PayPal,180
+81404,10015,07/03/2024 13:39,Cancelled,Web,Pickup,1,0,1.08,Mobile Wallet,270
+81405,10370,08/03/2024 04:45,Placed,Web,Delivery,,2.05,0.45,PayPal,32
+81406,10034,22/03/2024 15:34,Cancelled,Mobile App,Delivery,,3.57,1.07,Card,267
+81407,10439,15/03/2024 04:09,Cancelled,Mobile App,Delivery,,3.7,0.51,PayPal,229
+81408,10337,22/03/2024 17:52,Cancelled,Web,Pickup,1,0,0.25,Mobile Wallet,515
+81409,10067,11/03/2024 06:21,Placed,Web,Delivery,,3.15,0.56,Mobile Wallet,457
+81410,10054,11/03/2024 07:05,Completed,Web,Delivery,,3.19,0.6,Mobile Wallet,368
+81411,10499,06/03/2024 23:51,Completed,Mobile App,Pickup,3,0,0.75,Card,271
+81412,10297,18/03/2024 12:33,Placed,Web,Delivery,,3.94,0.03,Mobile Wallet,811
+81413,10018,08/03/2024 08:49,Cancelled,Mobile App,Delivery,,1.04,0.96,PayPal,665
+81414,10097,10/03/2024 18:39,Cancelled,Mobile App,Pickup,,0,1.09,Card,558
+81415,10382,16/03/2024 08:22,Preparing,Mobile App,Pickup,3,0,0.68,PayPal,670
+81416,10396,16/03/2024 13:57,Completed,Web,Pickup,1,0,1.56,PayPal,416
+81417,10329,25/03/2024 17:26,Preparing,Web,Delivery,,1.68,0.91,Card,494
+81418,10062,16/03/2024 19:41,Completed,Mobile App,Pickup,2,0,0.87,Card,236
+81419,10495,19/03/2024 02:14,Preparing,Web,Delivery,,3.52,0.44,Card,192
+81420,10102,26/03/2024 14:49,Placed,Mobile App,Pickup,2,0,1.08,Mobile Wallet,831
+81421,10485,18/03/2024 01:01,Preparing,Web,Delivery,,3.04,1.27,Mobile Wallet,216
+81422,10116,25/03/2024 14:43,Cancelled,Web,Delivery,,1.84,1.92,PayPal,45
+81423,10152,22/03/2024 16:30,Cancelled,Mobile App,Pickup,,0,0.27,PayPal,525
+81424,10001,12/03/2024 10:31,Completed,Web,Delivery,,3.77,1.23,Card,265
+81425,10031,07/03/2024 13:03,Cancelled,Web,Pickup,2,0,1.53,Card,578
+81426,10201,30/03/2024 09:41,Cancelled,Mobile App,Delivery,,2.77,0.5,PayPal,460
+81427,10037,13/03/2024 13:42,Preparing,Mobile App,Delivery,,1.37,1.48,Mobile Wallet,421
+81428,10078,21/03/2024 04:17,Preparing,Mobile App,Delivery,,3.28,0.02,Card,524
+81429,10267,29/03/2024 14:32,Cancelled,Web,Pickup,1,0,1.32,PayPal,605
+81430,10421,25/03/2024 15:11,Cancelled,Web,Delivery,,1.21,1.96,Mobile Wallet,17
+81431,10175,18/03/2024 08:42,Completed,Web,Pickup,1,0,1.25,PayPal,99
+81432,10300,23/03/2024 04:15,Completed,Web,Delivery,,2.57,0.18,Mobile Wallet,771
+81433,10309,23/03/2024 12:09,Cancelled,Mobile App,Pickup,2,0,0.11,Card,848
+81434,10443,12/03/2024 10:53,Completed,Mobile App,Pickup,3,0,1.33,PayPal,380
+81435,10183,01/03/2024 14:07,Placed,Mobile App,Delivery,,1.73,0.99,Mobile Wallet,822
+81436,10223,23/03/2024 04:52,Cancelled,Mobile App,Pickup,1,0,0.08,Card,824
+81437,10303,27/03/2024 04:44,Placed,Web,Delivery,,3.9,0.48,Mobile Wallet,239
+81438,10345,02/03/2024 19:32,Completed,Mobile App,Pickup,,0,1.7,Mobile Wallet,6
+81439,10443,19/03/2024 03:28,Cancelled,Web,Delivery,,1.65,0.36,Mobile Wallet,385
+81440,10485,14/03/2024 07:14,Cancelled,Web,Pickup,1,0,1.46,PayPal,110
+81441,10184,12/03/2024 07:38,Completed,Mobile App,Pickup,3,0,1.57,PayPal,549
+81442,10235,10/03/2024 12:41,Completed,Mobile App,Pickup,2,0,1.51,Card,209
+81443,10433,16/03/2024 04:33,Completed,Web,Pickup,1,0,0.63,PayPal,573
+81444,10052,30/03/2024 02:27,Cancelled,Mobile App,Delivery,,2.87,1.28,PayPal,793
+81445,10104,16/03/2024 22:56,Completed,Mobile App,Pickup,,0,1.79,Card,802
+81446,10492,15/03/2024 16:32,Placed,Web,Delivery,,1.57,0.62,Mobile Wallet,564
+81447,10359,19/03/2024 02:41,Placed,Web,Pickup,2,0,0.19,Mobile Wallet,149
+81448,10307,07/03/2024 15:12,Completed,Mobile App,Pickup,3,0,0.79,PayPal,270
+81449,10054,15/03/2024 17:42,Preparing,Mobile App,Pickup,1,0,1.65,Card,411
+81450,10281,13/03/2024 11:02,Placed,Mobile App,Delivery,,1.67,1.39,Card,507
+81451,10126,21/03/2024 00:59,Preparing,Web,Delivery,,1.04,0.49,Card,803
+81452,10440,19/03/2024 20:46,Preparing,Mobile App,Pickup,,0,0.37,Mobile Wallet,671
+81453,10298,12/03/2024 21:37,Completed,Mobile App,Pickup,,0,0.86,PayPal,410
+81454,10461,15/03/2024 13:41,Completed,Web,Delivery,,3.87,0.27,Mobile Wallet,531
+81455,10127,05/03/2024 09:32,Cancelled,Mobile App,Delivery,,1.31,1.65,Card,292
+81456,10369,22/03/2024 04:13,Completed,Web,Pickup,2,0,0.92,PayPal,987
+81457,10255,08/03/2024 19:09,Placed,Mobile App,Pickup,1,0,1.12,Card,268
+81458,10459,07/03/2024 17:31,Placed,Mobile App,Pickup,,0,0.13,Mobile Wallet,516
+81459,10142,28/03/2024 04:53,Cancelled,Mobile App,Pickup,1,0,1.41,Card,264
+81460,10203,21/03/2024 13:49,Completed,Mobile App,Delivery,,1.99,1.14,Mobile Wallet,789
+81461,10485,25/03/2024 13:24,Completed,Web,Pickup,2,0,1.94,Card,601
+81462,10365,04/03/2024 05:33,Placed,Mobile App,Pickup,1,0,1.46,Mobile Wallet,649
+81463,10100,28/03/2024 09:01,Preparing,Web,Delivery,,1.09,1.86,Mobile Wallet,979
+81464,10062,05/03/2024 06:50,Cancelled,Mobile App,Pickup,1,0,1.61,PayPal,295
+81465,10357,16/03/2024 14:58,Preparing,Web,Pickup,2,0,0.62,Card,954
+81466,10363,23/03/2024 17:47,Placed,Web,Pickup,3,0,0.52,Card,588
+81467,10117,16/03/2024 11:03,Cancelled,Web,Pickup,1,0,1.05,Card,205
+81468,10451,26/03/2024 08:31,Placed,Mobile App,Delivery,,1.29,0,Mobile Wallet,208
+81469,10007,15/03/2024 21:01,Cancelled,Mobile App,Delivery,,1.08,1.81,Mobile Wallet,110
+81470,10192,08/03/2024 20:17,Preparing,Mobile App,Delivery,,1.55,0.44,PayPal,783
+81471,10050,28/03/2024 07:03,Completed,Web,Delivery,,3.67,1.41,Card,505
+81472,10260,21/03/2024 06:10,Placed,Web,Delivery,,3.81,1.78,Card,769
+81473,10414,05/03/2024 21:43,Completed,Web,Pickup,3,0,1.18,Card,554
+81474,10461,23/03/2024 15:34,Preparing,Web,Delivery,,3.99,1.84,PayPal,1000
+81475,10476,06/03/2024 07:07,Placed,Mobile App,Pickup,,0,0.49,Card,9
+81476,10123,19/03/2024 09:35,Placed,Mobile App,Pickup,2,0,0.12,PayPal,334
+81477,10416,24/03/2024 15:48,Placed,Mobile App,Delivery,,3.74,1.13,Mobile Wallet,270
+81478,10273,13/03/2024 20:37,Completed,Web,Pickup,2,0,0.9,Card,511
+81479,10150,20/03/2024 19:17,Cancelled,Web,Pickup,,0,0.98,PayPal,411
+81480,10054,28/03/2024 17:54,Cancelled,Mobile App,Pickup,,0,1,PayPal,235
+81481,10395,25/03/2024 00:13,Placed,Web,Delivery,,3.84,0.61,Mobile Wallet,877
+81482,10383,30/03/2024 04:04,Completed,Web,Delivery,,2.6,0.09,PayPal,10
+81483,10198,17/03/2024 00:13,Placed,Mobile App,Delivery,,3.22,1.05,Card,738
+81484,10261,10/03/2024 18:17,Placed,Mobile App,Pickup,1,0,1.9,Card,880
+81485,10365,10/03/2024 06:23,Cancelled,Web,Pickup,1,0,1.14,Mobile Wallet,834
+81486,10008,18/03/2024 08:41,Preparing,Web,Delivery,,3.77,0.01,Card,343
+81487,10338,18/03/2024 17:53,Preparing,Mobile App,Pickup,2,0,1.84,PayPal,422
+81488,10023,07/03/2024 10:44,Preparing,Mobile App,Delivery,,3.65,0.85,Mobile Wallet,666
+81489,10364,30/03/2024 17:37,Completed,Mobile App,Pickup,2,0,1.38,PayPal,690
+81490,10422,13/03/2024 15:44,Preparing,Mobile App,Pickup,,0,0.51,Card,629
+81491,10321,21/03/2024 10:34,Preparing,Web,Pickup,1,0,0.14,Card,828
+81492,10060,23/03/2024 05:36,Placed,Web,Delivery,,2.61,0.33,Mobile Wallet,166
+81493,10132,25/03/2024 09:44,Completed,Mobile App,Pickup,3,0,1.71,PayPal,274
+81494,10056,18/03/2024 23:20,Preparing,Web,Delivery,,2.66,1,Card,602
+81495,10266,22/03/2024 08:13,Cancelled,Web,Delivery,,1.33,0.08,PayPal,746
+81496,10095,04/03/2024 01:37,Preparing,Mobile App,Delivery,,2.85,0.88,Card,407
+81497,10227,23/03/2024 22:05,Preparing,Web,Delivery,,3.17,0.09,Card,27
+81498,10486,16/03/2024 12:50,Completed,Web,Delivery,,2.05,0.4,Mobile Wallet,633
+81499,10029,07/03/2024 23:13,Completed,Web,Pickup,,0,0.45,Mobile Wallet,254
+81500,10100,02/03/2024 03:38,Cancelled,Web,Pickup,,0,1.69,Mobile Wallet,859
+81501,10271,07/03/2024 12:35,Completed,Web,Pickup,2,0,0.22,Card,488
+81502,10210,29/03/2024 03:39,Preparing,Mobile App,Delivery,,2.11,0.29,Card,139
+81503,10351,01/03/2024 06:26,Cancelled,Web,Delivery,,2.69,1.63,Mobile Wallet,537
+81504,10062,29/03/2024 14:15,Placed,Web,Delivery,,1.06,1.65,PayPal,825
+81505,10480,29/03/2024 00:53,Cancelled,Mobile App,Pickup,3,0,1.82,Card,160
+81506,10350,16/03/2024 16:59,Cancelled,Mobile App,Pickup,3,0,1.84,Card,481
+81507,10233,07/03/2024 13:43,Completed,Web,Pickup,2,0,1.93,PayPal,10
+81508,10132,17/03/2024 18:02,Placed,Mobile App,Delivery,,3.42,0.29,PayPal,383
+81509,10211,19/03/2024 07:20,Preparing,Mobile App,Delivery,,1.62,0.81,PayPal,168
+81510,10236,18/03/2024 16:16,Cancelled,Mobile App,Pickup,,0,0.68,Mobile Wallet,433
+81511,10205,25/03/2024 02:49,Preparing,Web,Delivery,,1.65,0.38,Card,761
+81512,10486,25/03/2024 22:47,Cancelled,Mobile App,Pickup,,0,1.29,Card,297
+81513,10202,22/03/2024 09:37,Placed,Mobile App,Delivery,,1.9,1.67,Mobile Wallet,638
+81514,10212,10/03/2024 01:48,Preparing,Mobile App,Delivery,,2.66,0.31,PayPal,993
+81515,10480,21/03/2024 03:51,Placed,Web,Pickup,2,0,0.77,Mobile Wallet,129
+81516,10089,30/03/2024 04:24,Cancelled,Web,Pickup,2,0,0.3,PayPal,16
+81517,10240,06/03/2024 22:36,Cancelled,Mobile App,Delivery,,2.83,1.53,Mobile Wallet,819
+81518,10377,05/03/2024 10:01,Placed,Web,Delivery,,1.06,1.84,Card,83
+81519,10170,15/03/2024 06:12,Completed,Web,Delivery,,3.23,1.92,PayPal,482
+81520,10431,17/03/2024 12:25,Completed,Mobile App,Delivery,,2.43,1.41,PayPal,867
+81521,10156,26/03/2024 13:43,Preparing,Web,Delivery,,1.49,0.24,Mobile Wallet,550
+81522,10210,26/03/2024 13:29,Cancelled,Mobile App,Delivery,,3.07,1.81,Card,843
+81523,10340,21/03/2024 05:57,Placed,Web,Delivery,,1.41,0.76,PayPal,635
+81524,10245,01/03/2024 21:47,Completed,Mobile App,Delivery,,2.75,0.36,Card,844
+81525,10497,16/03/2024 11:07,Placed,Mobile App,Pickup,3,0,0.14,Card,144
+81526,10320,07/03/2024 19:16,Placed,Web,Pickup,,0,1.92,PayPal,100
+81527,10150,17/03/2024 03:26,Cancelled,Web,Delivery,,2.87,1.18,Card,380
+81528,10187,24/03/2024 08:47,Completed,Web,Pickup,2,0,0.98,Card,102
+81529,10027,14/03/2024 22:55,Completed,Mobile App,Delivery,,3.99,0.68,PayPal,380
+81530,10384,16/03/2024 03:38,Placed,Web,Pickup,1,0,1.74,Mobile Wallet,703
+81531,10006,14/03/2024 18:38,Cancelled,Web,Delivery,,3.71,0.76,Card,283
+81532,10356,16/03/2024 06:36,Completed,Mobile App,Pickup,,0,0.81,PayPal,218
+81533,10068,26/03/2024 03:20,Preparing,Mobile App,Pickup,3,0,0.56,Card,806
+81534,10468,15/03/2024 12:00,Placed,Web,Pickup,1,0,1.62,Card,833
+81535,10125,09/03/2024 01:26,Completed,Web,Delivery,,1.46,1.6,Card,284
+81536,10443,01/03/2024 10:32,Placed,Mobile App,Delivery,,3.61,1.23,Card,677
+81537,10299,05/03/2024 19:35,Placed,Web,Pickup,3,0,1.41,Card,332
+81538,10471,09/03/2024 10:41,Placed,Web,Delivery,,1.01,1.58,Card,432
+81539,10108,04/03/2024 14:44,Cancelled,Mobile App,Delivery,,2.88,0.39,Card,371
+81540,10363,22/03/2024 08:30,Completed,Web,Pickup,2,0,0.89,Mobile Wallet,745
+81541,10004,09/03/2024 00:04,Preparing,Mobile App,Delivery,,1.43,1.08,Card,868
+81542,10359,04/03/2024 10:46,Preparing,Web,Delivery,,3.55,1.51,Card,932
+81543,10084,28/03/2024 09:03,Cancelled,Mobile App,Pickup,3,0,0.44,PayPal,152
+81544,10423,25/03/2024 03:30,Placed,Mobile App,Pickup,2,0,0.56,Card,544
+81545,10034,03/03/2024 20:34,Cancelled,Mobile App,Delivery,,3.71,0.12,PayPal,719
+81546,10041,05/03/2024 00:22,Completed,Mobile App,Pickup,1,0,1.4,Mobile Wallet,910
+81547,10348,26/03/2024 21:43,Completed,Mobile App,Delivery,,2.35,1.48,PayPal,748
+81548,10190,23/03/2024 06:12,Completed,Web,Pickup,3,0,0.46,Card,977
+81549,10022,22/03/2024 03:50,Cancelled,Mobile App,Pickup,,0,1.85,PayPal,852
+81550,10238,07/03/2024 22:46,Preparing,Mobile App,Pickup,,0,0.84,Card,134
+81551,10448,15/03/2024 09:56,Cancelled,Web,Delivery,,2.2,0.03,Mobile Wallet,363
+81552,10464,07/03/2024 20:58,Preparing,Web,Delivery,,1.28,0.78,Card,320
+81553,10139,01/03/2024 23:40,Cancelled,Mobile App,Pickup,2,0,0.32,Mobile Wallet,494
+81554,10143,09/03/2024 15:28,Cancelled,Mobile App,Delivery,,2.3,1.89,Card,118
+81555,10250,17/03/2024 01:58,Placed,Web,Delivery,,3.86,1.41,Mobile Wallet,786
+81556,10149,11/03/2024 16:50,Cancelled,Web,Delivery,,2.25,0.03,PayPal,280
+81557,10324,16/03/2024 09:49,Completed,Mobile App,Delivery,,2.83,1.2,Mobile Wallet,891
+81558,10145,06/03/2024 19:57,Completed,Mobile App,Pickup,3,0,0.13,PayPal,759
+81559,10190,10/03/2024 12:46,Completed,Web,Pickup,2,0,1.82,PayPal,465
+81560,10325,26/03/2024 06:12,Completed,Mobile App,Pickup,3,0,1.4,Card,965
+81561,10495,27/03/2024 23:32,Preparing,Web,Pickup,2,0,0.98,PayPal,633
+81562,10456,15/03/2024 06:22,Placed,Mobile App,Delivery,,3.25,1.25,Card,435
+81563,10271,28/03/2024 10:11,Completed,Web,Pickup,,0,0.9,Card,774
+81564,10406,17/03/2024 13:20,Placed,Mobile App,Pickup,2,0,0.49,Mobile Wallet,695
+81565,10002,29/03/2024 05:55,Cancelled,Web,Pickup,3,0,1.57,PayPal,405
+81566,10249,30/03/2024 09:25,Preparing,Web,Pickup,2,0,0.59,Card,141
+81567,10377,24/03/2024 19:48,Completed,Web,Delivery,,3.37,0.85,Card,765
+81568,10153,07/03/2024 13:21,Completed,Web,Pickup,2,0,0.06,Mobile Wallet,236
+81569,10391,17/03/2024 18:38,Cancelled,Web,Pickup,1,0,0.89,PayPal,471
+81570,10285,28/03/2024 00:38,Cancelled,Mobile App,Delivery,,1.32,0.55,PayPal,727
+81571,10102,08/03/2024 09:55,Preparing,Mobile App,Pickup,3,0,1.91,Card,333
+81572,10027,17/03/2024 18:51,Preparing,Mobile App,Pickup,,0,1.66,PayPal,448
+81573,10282,29/03/2024 14:54,Cancelled,Mobile App,Delivery,,2.19,0.65,Card,406
+81574,10330,26/03/2024 17:48,Placed,Web,Pickup,3,0,1.45,Mobile Wallet,173
+81575,10068,04/03/2024 02:09,Preparing,Web,Pickup,1,0,0.2,Card,199
+81576,10482,05/03/2024 04:20,Completed,Mobile App,Delivery,,2.01,0.83,Card,150
+81577,10253,24/03/2024 21:05,Cancelled,Mobile App,Pickup,1,0,1.39,Mobile Wallet,975
+81578,10422,10/03/2024 10:22,Cancelled,Web,Delivery,,1.35,1.82,PayPal,651
+81579,10117,03/03/2024 13:43,Placed,Web,Delivery,,2.93,1.39,PayPal,70
+81580,10022,10/03/2024 23:12,Preparing,Web,Delivery,,3.86,0.28,PayPal,58
+81581,10166,01/03/2024 21:01,Completed,Mobile App,Pickup,,0,0.05,Mobile Wallet,39
+81582,10357,02/03/2024 19:49,Preparing,Web,Pickup,1,0,0.42,Mobile Wallet,885
+81583,10252,16/03/2024 21:37,Placed,Mobile App,Delivery,,2.53,1.66,PayPal,568
+81584,10109,25/03/2024 09:42,Placed,Mobile App,Delivery,,1.8,0.75,PayPal,488
+81585,10082,28/03/2024 15:40,Completed,Mobile App,Delivery,,1.59,1.8,PayPal,921
+81586,10062,02/03/2024 07:28,Cancelled,Mobile App,Pickup,,0,0.41,Card,177
+81587,10022,10/03/2024 08:33,Preparing,Mobile App,Pickup,1,0,1.67,Mobile Wallet,536
+81588,10110,22/03/2024 02:34,Placed,Web,Pickup,3,0,1.13,PayPal,794
+81589,10112,15/03/2024 02:29,Placed,Web,Delivery,,3.49,1.72,Card,338
+81590,10256,21/03/2024 20:07,Cancelled,Web,Pickup,3,0,1.84,PayPal,742
+81591,10288,04/03/2024 12:50,Placed,Web,Pickup,2,0,1.71,Mobile Wallet,991
+81592,10026,13/03/2024 11:32,Placed,Mobile App,Delivery,,2.34,1.46,Card,386
+81593,10050,17/03/2024 18:00,Preparing,Web,Delivery,,3.91,1.48,PayPal,371
+81594,10039,30/03/2024 17:56,Placed,Mobile App,Pickup,,0,1.54,Card,971
+81595,10155,12/03/2024 22:57,Cancelled,Web,Delivery,,1.36,1.27,Mobile Wallet,303
+81596,10406,22/03/2024 16:28,Preparing,Web,Delivery,,1.34,1.45,PayPal,785
+81597,10446,02/03/2024 00:38,Cancelled,Web,Pickup,3,0,1.46,Card,852
+81598,10111,19/03/2024 02:13,Cancelled,Web,Delivery,,1.11,0.86,PayPal,693
+81599,10212,01/03/2024 14:29,Placed,Web,Delivery,,3.88,1.75,Mobile Wallet,547
+81600,10145,13/03/2024 03:56,Placed,Mobile App,Pickup,2,0,1.93,Card,695
+81601,10121,30/03/2024 14:10,Placed,Mobile App,Pickup,1,0,1.12,Mobile Wallet,541
+81602,10251,03/03/2024 03:39,Completed,Mobile App,Delivery,,1.27,0.73,PayPal,894
+81603,10279,17/03/2024 23:42,Completed,Web,Delivery,,1.96,1.28,PayPal,957
+81604,10090,22/03/2024 06:37,Completed,Mobile App,Pickup,3,0,0.3,Mobile Wallet,782
+81605,10385,17/03/2024 09:34,Cancelled,Web,Pickup,,0,1.2,Card,970
+81606,10171,21/03/2024 12:21,Preparing,Web,Pickup,,0,0.69,Mobile Wallet,55
+81607,10075,27/03/2024 02:37,Preparing,Web,Pickup,2,0,1.65,PayPal,384
+81608,10042,23/03/2024 19:38,Placed,Web,Pickup,1,0,1.15,PayPal,150
+81609,10479,11/03/2024 07:42,Completed,Mobile App,Delivery,,1.35,1.46,PayPal,723
+81610,10281,10/03/2024 23:17,Completed,Mobile App,Pickup,,0,1.38,Card,263
+81611,10116,09/03/2024 13:42,Placed,Web,Pickup,2,0,0.99,Card,296
+81612,10356,19/03/2024 11:35,Completed,Web,Pickup,2,0,1.08,Card,655
+81613,10488,02/03/2024 01:40,Placed,Web,Delivery,,1.89,0.41,Mobile Wallet,17
+81614,10037,12/03/2024 12:49,Cancelled,Web,Delivery,,2.27,0.72,PayPal,630
+81615,10006,18/03/2024 15:31,Completed,Web,Pickup,3,0,0.61,Mobile Wallet,685
+81616,10302,23/03/2024 08:40,Placed,Mobile App,Pickup,1,0,0.64,Card,539
+81617,10131,25/03/2024 12:45,Placed,Mobile App,Pickup,,0,1.38,Mobile Wallet,397
+81618,10451,02/03/2024 05:50,Cancelled,Web,Pickup,,0,1.93,Card,70
+81619,10244,04/03/2024 18:37,Preparing,Web,Pickup,1,0,0.91,Mobile Wallet,775
+81620,10173,28/03/2024 11:18,Cancelled,Web,Delivery,,1.97,1.11,Mobile Wallet,834
+81621,10438,28/03/2024 22:20,Cancelled,Web,Pickup,2,0,0.02,Card,187
+81622,10304,24/03/2024 01:00,Cancelled,Web,Delivery,,2.51,0.93,Mobile Wallet,207
+81623,10290,12/03/2024 12:33,Placed,Mobile App,Pickup,1,0,0.35,PayPal,318
+81624,10151,02/03/2024 19:29,Completed,Mobile App,Delivery,,2.28,1.37,Card,772
+81625,10102,12/03/2024 08:01,Placed,Mobile App,Pickup,,0,1.55,Mobile Wallet,128
+81626,10464,18/03/2024 03:28,Placed,Mobile App,Delivery,,1.55,0.68,Mobile Wallet,980
+81627,10299,21/03/2024 05:41,Placed,Web,Pickup,2,0,0.33,Card,510
+81628,10380,20/03/2024 22:31,Cancelled,Mobile App,Delivery,,3.38,0.86,Mobile Wallet,435
+81629,10269,20/03/2024 01:14,Cancelled,Web,Pickup,1,0,0.56,Mobile Wallet,329
+81630,10360,03/03/2024 23:11,Placed,Mobile App,Pickup,1,0,1.76,Mobile Wallet,618
+81631,10184,24/03/2024 01:54,Preparing,Web,Pickup,,0,0.24,Card,44
+81632,10045,09/03/2024 22:38,Cancelled,Mobile App,Delivery,,2.67,0.96,Mobile Wallet,811
+81633,10095,26/03/2024 11:18,Placed,Web,Pickup,1,0,0.4,PayPal,821
+81634,10069,17/03/2024 22:10,Placed,Web,Pickup,1,0,0.23,Mobile Wallet,801
+81635,10137,14/03/2024 19:19,Preparing,Mobile App,Delivery,,3.76,1.72,Card,661
+81636,10097,22/03/2024 18:54,Preparing,Web,Pickup,,0,0.34,Mobile Wallet,696
+81637,10325,07/03/2024 15:35,Preparing,Web,Delivery,,3.58,0.14,Mobile Wallet,79
+81638,10038,12/03/2024 05:51,Cancelled,Mobile App,Delivery,,3.81,1.66,PayPal,286
+81639,10031,15/03/2024 14:03,Cancelled,Web,Pickup,1,0,0.39,Mobile Wallet,531
+81640,10477,21/03/2024 11:19,Preparing,Web,Pickup,,0,0.96,Mobile Wallet,267
+81641,10456,11/03/2024 23:36,Completed,Mobile App,Pickup,2,0,1.55,PayPal,126
+81642,10308,19/03/2024 23:49,Placed,Web,Delivery,,3.11,1.55,Mobile Wallet,731
+81643,10021,18/03/2024 21:33,Completed,Mobile App,Pickup,3,0,1.3,PayPal,67
+81644,10156,22/03/2024 09:16,Cancelled,Mobile App,Pickup,3,0,1.51,Mobile Wallet,371
+81645,10302,22/03/2024 08:37,Completed,Web,Delivery,,3.07,1.95,Mobile Wallet,810
+81646,10265,12/03/2024 10:48,Completed,Mobile App,Delivery,,3.62,1.19,Card,565
+81647,10161,26/03/2024 18:14,Preparing,Mobile App,Pickup,2,0,1.94,Card,408
+81648,10423,13/03/2024 16:13,Completed,Mobile App,Pickup,,0,1.34,Card,129
+81649,10394,14/03/2024 10:14,Preparing,Mobile App,Delivery,,3.14,1.11,Card,530
+81650,10409,06/03/2024 08:01,Completed,Web,Pickup,2,0,0.41,Mobile Wallet,515
+81651,10426,30/03/2024 11:13,Cancelled,Mobile App,Pickup,2,0,0.49,PayPal,166
+81652,10368,25/03/2024 10:59,Completed,Web,Pickup,,0,0.51,Card,964
+81653,10130,18/03/2024 03:18,Cancelled,Web,Delivery,,1.2,1.62,PayPal,980
+81654,10476,26/03/2024 01:27,Completed,Mobile App,Pickup,,0,0.4,Card,96
+81655,10219,22/03/2024 16:19,Cancelled,Mobile App,Pickup,1,0,0.63,Card,640
+81656,10093,17/03/2024 10:40,Placed,Web,Delivery,,3.54,0.55,Mobile Wallet,47
+81657,10275,05/03/2024 08:44,Cancelled,Web,Pickup,2,0,0.08,Mobile Wallet,32
+81658,10291,01/03/2024 10:45,Placed,Mobile App,Delivery,,3.93,1.44,PayPal,251
+81659,10221,11/03/2024 11:45,Preparing,Mobile App,Delivery,,3.78,0.71,Card,451
+81660,10078,26/03/2024 04:47,Completed,Web,Delivery,,1.52,1.93,PayPal,148
+81661,10105,08/03/2024 07:11,Placed,Mobile App,Delivery,,3.43,0.25,Card,409
+81662,10433,12/03/2024 00:21,Cancelled,Web,Pickup,2,0,1.78,Card,478
+81663,10144,01/03/2024 03:27,Preparing,Mobile App,Delivery,,2.31,1.72,PayPal,52
+81664,10229,11/03/2024 13:36,Placed,Web,Delivery,,2.23,0.89,Card,887
+81665,10379,02/03/2024 01:09,Completed,Web,Pickup,,0,1.76,PayPal,164
+81666,10224,01/03/2024 22:37,Cancelled,Mobile App,Pickup,3,0,1.68,Mobile Wallet,316
+81667,10106,04/03/2024 12:29,Cancelled,Web,Pickup,2,0,1.58,Card,990
+81668,10112,19/03/2024 10:28,Completed,Web,Pickup,3,0,1.43,Card,289
+81669,10195,26/03/2024 15:17,Preparing,Web,Pickup,1,0,0.9,Card,9
+81670,10200,18/03/2024 08:07,Placed,Mobile App,Pickup,3,0,0.87,PayPal,413
+81671,10466,20/03/2024 21:42,Completed,Mobile App,Pickup,1,0,0.46,PayPal,200
+81672,10467,08/03/2024 04:41,Preparing,Web,Pickup,,0,1.71,Mobile Wallet,462
+81673,10265,02/03/2024 15:38,Cancelled,Mobile App,Delivery,,1.14,0.46,Mobile Wallet,100
+81674,10469,05/03/2024 04:54,Placed,Mobile App,Delivery,,1.24,1.86,PayPal,375
+81675,10077,20/03/2024 20:06,Completed,Web,Pickup,2,0,0.46,PayPal,47
+81676,10086,11/03/2024 13:12,Placed,Web,Delivery,,2.72,1.57,Mobile Wallet,468
+81677,10091,20/03/2024 06:19,Preparing,Web,Pickup,,0,0.03,Card,628
+81678,10309,04/03/2024 01:35,Placed,Mobile App,Delivery,,3.45,0.36,Card,520
+81679,10399,09/03/2024 03:25,Preparing,Web,Pickup,3,0,0.49,Card,18
+81680,10167,13/03/2024 09:27,Placed,Web,Delivery,,2.18,0.33,PayPal,316
+81681,10080,12/03/2024 00:14,Completed,Mobile App,Delivery,,2.39,0.91,Mobile Wallet,234
+81682,10057,08/03/2024 09:02,Placed,Web,Delivery,,3.95,0.27,PayPal,739
+81683,10236,26/03/2024 01:05,Cancelled,Mobile App,Pickup,,0,1.92,Mobile Wallet,971
+81684,10182,24/03/2024 19:46,Cancelled,Web,Pickup,3,0,1.01,PayPal,156
+81685,10065,10/03/2024 09:58,Placed,Mobile App,Delivery,,3.53,0.23,PayPal,627
+81686,10196,18/03/2024 00:05,Placed,Mobile App,Pickup,3,0,0.97,Card,213
+81687,10111,21/03/2024 11:27,Preparing,Mobile App,Pickup,2,0,0.79,Card,322
+81688,10009,20/03/2024 23:32,Completed,Mobile App,Delivery,,2.2,1.43,PayPal,693
+81689,10452,22/03/2024 02:02,Preparing,Mobile App,Delivery,,3.88,0.49,Card,572
+81690,10460,14/03/2024 10:40,Completed,Web,Delivery,,2.05,1.82,Mobile Wallet,213
+81691,10447,28/03/2024 05:26,Completed,Mobile App,Pickup,1,0,1.64,Mobile Wallet,957
+81692,10245,22/03/2024 19:41,Placed,Mobile App,Delivery,,1.99,0.62,Mobile Wallet,354
+81693,10085,05/03/2024 14:38,Preparing,Mobile App,Delivery,,1.18,1.02,Mobile Wallet,947
+81694,10267,21/03/2024 09:43,Cancelled,Mobile App,Pickup,1,0,1.6,PayPal,848
+81695,10178,17/03/2024 17:55,Placed,Web,Pickup,3,0,1.77,PayPal,631
+81696,10222,25/03/2024 22:33,Placed,Web,Delivery,,3.8,0.76,Mobile Wallet,103
+81697,10366,07/03/2024 13:14,Preparing,Web,Pickup,3,0,0.19,PayPal,790
+81698,10142,02/03/2024 21:45,Placed,Mobile App,Pickup,2,0,0.02,Card,958
+81699,10100,20/03/2024 00:07,Preparing,Mobile App,Pickup,2,0,1.09,PayPal,293
+81700,10470,01/03/2024 00:37,Placed,Web,Delivery,,3.58,0.53,PayPal,548
+81701,10403,10/03/2024 23:18,Cancelled,Web,Delivery,,3.77,0.99,Card,858
+81702,10343,29/03/2024 01:42,Completed,Mobile App,Pickup,3,0,1.91,PayPal,508
+81703,10296,24/03/2024 23:18,Preparing,Mobile App,Pickup,3,0,1.61,Card,306
+81704,10116,20/03/2024 17:54,Cancelled,Mobile App,Delivery,,1.98,1.02,PayPal,657
+81705,10499,27/03/2024 22:17,Completed,Mobile App,Pickup,1,0,0.21,Card,280
+81706,10285,10/03/2024 23:09,Preparing,Mobile App,Delivery,,3.72,1.85,Mobile Wallet,470
+81707,10278,19/03/2024 04:44,Cancelled,Mobile App,Pickup,,0,0.6,Card,303
+81708,10084,15/03/2024 06:55,Placed,Mobile App,Pickup,1,0,0.81,PayPal,336
+81709,10079,02/03/2024 09:25,Completed,Mobile App,Pickup,,0,0.24,Card,489
+81710,10250,27/03/2024 18:42,Preparing,Mobile App,Pickup,,0,0.86,Card,242
+81711,10147,28/03/2024 18:54,Preparing,Mobile App,Delivery,,1.48,0.65,PayPal,741
+81712,10437,05/03/2024 13:56,Placed,Web,Delivery,,3.39,0.02,Mobile Wallet,684
+81713,10220,30/03/2024 11:45,Preparing,Web,Pickup,1,0,0,Card,515
+81714,10017,14/03/2024 06:18,Completed,Mobile App,Delivery,,3,0.18,Card,227
+81715,10458,05/03/2024 13:11,Placed,Web,Pickup,3,0,1.98,Mobile Wallet,766
+81716,10001,08/03/2024 17:36,Cancelled,Mobile App,Delivery,,1.32,1.19,Mobile Wallet,681
+81717,10429,28/03/2024 21:16,Completed,Web,Delivery,,1.19,1.21,PayPal,541
+81718,10081,23/03/2024 14:13,Preparing,Mobile App,Delivery,,1.1,1.7,Mobile Wallet,561
+81719,10084,17/03/2024 07:51,Completed,Mobile App,Pickup,,0,1.31,PayPal,875
+81720,10215,15/03/2024 01:51,Completed,Web,Delivery,,1.72,0.3,Card,94
+81721,10019,03/03/2024 16:10,Placed,Web,Delivery,,1.32,0.9,Card,426
+81722,10371,13/03/2024 20:32,Completed,Mobile App,Delivery,,2.74,1.44,PayPal,23
+81723,10210,30/03/2024 07:45,Completed,Web,Delivery,,3.69,1.31,PayPal,75
+81724,10081,16/03/2024 16:55,Placed,Web,Pickup,2,0,0.06,PayPal,958
+81725,10200,23/03/2024 15:31,Cancelled,Mobile App,Delivery,,3.35,1.73,PayPal,419
+81726,10069,30/03/2024 23:09,Completed,Web,Pickup,,0,0.01,Card,392
+81727,10489,05/03/2024 05:49,Cancelled,Mobile App,Pickup,,0,0.3,Card,700
+81728,10123,10/03/2024 04:55,Preparing,Mobile App,Pickup,3,0,0.08,Card,551
+81729,10324,28/03/2024 23:36,Completed,Mobile App,Pickup,3,0,0.01,PayPal,24
+81730,10396,10/03/2024 14:32,Preparing,Mobile App,Delivery,,3.04,1.72,Mobile Wallet,844
+81731,10259,25/03/2024 01:31,Preparing,Mobile App,Pickup,,0,1.54,Mobile Wallet,194
+81732,10410,21/03/2024 16:55,Completed,Mobile App,Delivery,,1.13,0.67,PayPal,959
+81733,10302,22/03/2024 14:17,Cancelled,Mobile App,Delivery,,3.74,1.22,Card,35
+81734,10473,21/03/2024 10:43,Completed,Mobile App,Pickup,2,0,1.78,Card,46
+81735,10419,27/03/2024 09:02,Completed,Mobile App,Delivery,,1.8,1.06,Card,516
+81736,10114,19/03/2024 01:36,Placed,Mobile App,Pickup,2,0,0.1,Card,792
+81737,10411,01/03/2024 17:51,Completed,Web,Pickup,,0,0.99,Mobile Wallet,424
+81738,10110,11/03/2024 16:30,Cancelled,Mobile App,Pickup,1,0,0.35,Mobile Wallet,508
+81739,10103,20/03/2024 13:07,Placed,Mobile App,Delivery,,2.94,1.89,Card,714
+81740,10051,12/03/2024 18:00,Preparing,Mobile App,Delivery,,3.02,0.83,PayPal,773
+81741,10105,17/03/2024 10:46,Placed,Mobile App,Delivery,,1.93,1.08,Mobile Wallet,725
+81742,10328,04/03/2024 11:15,Preparing,Web,Delivery,,3.56,0.01,Card,992
+81743,10034,06/03/2024 03:49,Cancelled,Mobile App,Pickup,2,0,0.24,Mobile Wallet,262
+81744,10239,22/03/2024 21:38,Completed,Web,Delivery,,2.07,0.18,Card,380
+81745,10199,25/03/2024 19:37,Completed,Web,Delivery,,3.73,1.24,Card,387
+81746,10033,07/03/2024 15:15,Completed,Web,Delivery,,2.57,1.38,Card,688
+81747,10246,16/03/2024 11:34,Cancelled,Mobile App,Pickup,1,0,0.21,Mobile Wallet,931
+81748,10398,08/03/2024 14:58,Preparing,Mobile App,Pickup,2,0,1.55,Mobile Wallet,773
+81749,10358,11/03/2024 07:40,Cancelled,Mobile App,Delivery,,2.16,1.29,Card,246
+81750,10461,02/03/2024 15:44,Cancelled,Web,Delivery,,1.01,0.71,Mobile Wallet,665
+81751,10479,19/03/2024 21:52,Placed,Mobile App,Pickup,3,0,1.72,Card,510
+81752,10069,28/03/2024 01:30,Placed,Web,Delivery,,2.42,1.11,Mobile Wallet,209
+81753,10372,29/03/2024 10:36,Placed,Mobile App,Pickup,1,0,0.49,Mobile Wallet,227
+81754,10421,02/03/2024 18:31,Placed,Web,Pickup,3,0,1.88,Mobile Wallet,201
+81755,10494,12/03/2024 18:06,Cancelled,Web,Delivery,,1.84,1.7,Card,671
+81756,10500,23/03/2024 16:15,Completed,Mobile App,Pickup,1,0,0.81,Card,173
+81757,10146,05/03/2024 05:39,Preparing,Web,Pickup,2,0,0.73,Card,911
+81758,10500,15/03/2024 11:40,Placed,Web,Pickup,3,0,1.15,Mobile Wallet,7
+81759,10410,11/03/2024 12:52,Placed,Mobile App,Delivery,,1.93,1.52,Mobile Wallet,155
+81760,10468,25/03/2024 23:35,Completed,Mobile App,Delivery,,1.3,0.81,Card,633
+81761,10160,30/03/2024 22:35,Completed,Mobile App,Pickup,1,0,1.48,Card,565
+81762,10036,27/03/2024 18:35,Placed,Web,Delivery,,3.67,0.09,PayPal,18
+81763,10208,13/03/2024 00:40,Preparing,Web,Delivery,,1.25,0.34,Mobile Wallet,99
+81764,10471,29/03/2024 17:02,Placed,Mobile App,Delivery,,1.66,1.42,Card,815
+81765,10378,19/03/2024 13:32,Placed,Mobile App,Delivery,,2.73,1.46,Card,250
+81766,10253,03/03/2024 16:50,Cancelled,Web,Delivery,,2.84,0.78,Mobile Wallet,416
+81767,10150,19/03/2024 09:50,Cancelled,Mobile App,Pickup,2,0,0.54,Mobile Wallet,10
+81768,10439,20/03/2024 02:59,Completed,Mobile App,Delivery,,1,0.23,Mobile Wallet,879
+81769,10098,27/03/2024 05:49,Preparing,Web,Pickup,2,0,1.93,Card,923
+81770,10068,11/03/2024 12:09,Preparing,Web,Delivery,,3.19,1.37,Card,557
+81771,10495,13/03/2024 14:03,Placed,Web,Delivery,,2.96,1.43,Mobile Wallet,213
+81772,10008,16/03/2024 12:51,Preparing,Mobile App,Pickup,1,0,0.29,Mobile Wallet,167
+81773,10332,17/03/2024 18:46,Completed,Mobile App,Delivery,,2.14,1.04,PayPal,394
+81774,10228,29/03/2024 21:38,Preparing,Web,Delivery,,2.17,0.38,Mobile Wallet,998
+81775,10440,23/03/2024 07:06,Cancelled,Mobile App,Delivery,,2.31,0.5,PayPal,78
+81776,10238,03/03/2024 19:04,Placed,Mobile App,Delivery,,2.57,0.41,Card,650
+81777,10452,13/03/2024 21:35,Completed,Web,Pickup,2,0,0.85,Card,365
+81778,10243,27/03/2024 16:35,Cancelled,Mobile App,Delivery,,1.91,0.45,Card,634
+81779,10353,18/03/2024 18:38,Completed,Web,Pickup,,0,0.96,PayPal,158
+81780,10464,01/03/2024 18:43,Preparing,Mobile App,Delivery,,2.15,1.97,Mobile Wallet,370
+81781,10261,05/03/2024 23:57,Completed,Mobile App,Delivery,,2.57,1.38,PayPal,780
+81782,10442,01/03/2024 22:10,Placed,Web,Pickup,,0,0.48,PayPal,460
+81783,10130,26/03/2024 07:15,Preparing,Mobile App,Delivery,,3.93,0.01,Card,96
+81784,10168,01/03/2024 01:35,Cancelled,Web,Pickup,3,0,0.37,Mobile Wallet,398
+81785,10157,13/03/2024 09:01,Preparing,Mobile App,Pickup,3,0,1.34,Mobile Wallet,174
+81786,10290,18/03/2024 06:58,Cancelled,Web,Pickup,1,0,1.78,PayPal,505
+81787,10024,22/03/2024 10:52,Preparing,Mobile App,Pickup,3,0,0.99,PayPal,307
+81788,10491,04/03/2024 11:18,Placed,Web,Delivery,,1.69,1.73,Card,253
+81789,10240,05/03/2024 16:04,Cancelled,Web,Pickup,1,0,0.44,Card,139
+81790,10112,02/03/2024 15:59,Completed,Web,Pickup,1,0,1.84,PayPal,636
+81791,10062,10/03/2024 12:22,Placed,Mobile App,Pickup,,0,1.85,Mobile Wallet,441
+81792,10061,12/03/2024 09:24,Preparing,Web,Delivery,,2.43,0.55,Card,182
+81793,10337,23/03/2024 06:43,Preparing,Mobile App,Delivery,,3.66,0.2,Mobile Wallet,590
+81794,10299,27/03/2024 04:47,Completed,Web,Delivery,,2.28,0.7,PayPal,117
+81795,10386,02/03/2024 05:22,Placed,Web,Pickup,2,0,1.33,Card,976
+81796,10089,11/03/2024 15:49,Placed,Web,Delivery,,1.59,0.42,Card,299
+81797,10152,21/03/2024 10:56,Preparing,Web,Pickup,1,0,0.06,Mobile Wallet,649
+81798,10468,17/03/2024 16:28,Completed,Mobile App,Delivery,,1.46,0.13,Card,387
+81799,10243,08/03/2024 19:11,Completed,Web,Pickup,1,0,1.07,Mobile Wallet,548
+81800,10432,04/03/2024 20:39,Preparing,Web,Pickup,1,0,0.15,PayPal,654
+81801,10056,08/03/2024 13:31,Completed,Mobile App,Pickup,2,0,1.77,Card,663
+81802,10425,21/03/2024 10:29,Cancelled,Web,Delivery,,2.83,1.59,PayPal,816
+81803,10162,01/03/2024 21:52,Preparing,Mobile App,Pickup,2,0,0.59,Mobile Wallet,523
+81804,10239,27/03/2024 11:02,Placed,Web,Delivery,,3.7,0.46,Mobile Wallet,696
+81805,10274,26/03/2024 11:44,Cancelled,Mobile App,Delivery,,3.73,1.16,Mobile Wallet,303
+81806,10419,03/03/2024 09:42,Preparing,Web,Delivery,,3.4,0.48,Card,964
+81807,10261,11/03/2024 23:46,Placed,Mobile App,Delivery,,2.58,0.19,PayPal,212
+81808,10171,09/03/2024 02:45,Placed,Mobile App,Delivery,,2.47,1.68,Card,714
+81809,10412,29/03/2024 22:57,Placed,Web,Delivery,,2.87,0.14,Mobile Wallet,728
+81810,10325,15/03/2024 15:32,Cancelled,Web,Delivery,,3.04,1.99,PayPal,820
+81811,10016,01/03/2024 12:35,Placed,Web,Delivery,,3.59,1.45,Card,566
+81812,10166,29/03/2024 23:49,Placed,Web,Delivery,,3.06,0.96,Card,817
+81813,10225,29/03/2024 17:03,Placed,Web,Pickup,1,0,1.98,PayPal,30
+81814,10195,23/03/2024 22:31,Completed,Mobile App,Delivery,,1.78,0.17,Card,722
+81815,10308,23/03/2024 08:27,Placed,Web,Pickup,3,0,0.35,PayPal,819
+81816,10257,15/03/2024 07:05,Cancelled,Mobile App,Delivery,,1.12,0.87,Card,269
+81817,10023,01/03/2024 03:03,Completed,Web,Delivery,,2.13,1.27,Card,626
+81818,10186,19/03/2024 10:34,Cancelled,Web,Pickup,2,0,0.47,Card,469
+81819,10409,15/03/2024 15:19,Completed,Web,Pickup,2,0,0.73,Card,87
+81820,10402,26/03/2024 03:31,Placed,Mobile App,Pickup,1,0,0.11,Card,188
+81821,10124,29/03/2024 03:07,Completed,Web,Pickup,,0,1.54,Mobile Wallet,142
+81822,10488,06/03/2024 17:22,Placed,Web,Delivery,,1.8,0.09,Card,942
+81823,10444,25/03/2024 01:20,Placed,Web,Pickup,3,0,0.52,Mobile Wallet,192
+81824,10133,25/03/2024 21:59,Cancelled,Mobile App,Delivery,,3.64,0.5,Card,10
+81825,10194,25/03/2024 01:04,Placed,Mobile App,Delivery,,1.8,0.31,Card,669
+81826,10073,08/03/2024 18:38,Completed,Mobile App,Pickup,3,0,0.6,Card,861
+81827,10125,17/03/2024 18:14,Cancelled,Web,Pickup,2,0,0.21,PayPal,815
+81828,10043,18/03/2024 18:11,Completed,Mobile App,Pickup,1,0,0.31,PayPal,296
+81829,10388,09/03/2024 11:48,Cancelled,Web,Pickup,1,0,1.44,PayPal,116
+81830,10175,14/03/2024 08:56,Preparing,Web,Delivery,,3.01,0.94,PayPal,775
+81831,10211,24/03/2024 08:18,Placed,Web,Pickup,3,0,1.46,PayPal,436
+81832,10124,13/03/2024 12:50,Completed,Web,Delivery,,2.4,1.66,Card,34
+81833,10345,14/03/2024 04:25,Placed,Mobile App,Pickup,1,0,0.48,Card,121
+81834,10107,24/03/2024 22:45,Completed,Mobile App,Pickup,2,0,1.77,Card,439
+81835,10203,07/03/2024 10:27,Placed,Web,Delivery,,1.28,1.2,Mobile Wallet,61
+81836,10239,25/03/2024 18:36,Placed,Web,Delivery,,1.72,0.18,Mobile Wallet,300
+81837,10102,07/03/2024 03:08,Cancelled,Mobile App,Pickup,2,0,2,Card,769
+81838,10452,04/03/2024 11:55,Placed,Mobile App,Pickup,1,0,1.52,PayPal,887
+81839,10200,22/03/2024 00:18,Cancelled,Web,Delivery,,1.03,0.37,Card,864
+81840,10416,27/03/2024 16:10,Placed,Mobile App,Delivery,,3.34,0.22,Card,463
+81841,10429,12/03/2024 02:56,Cancelled,Mobile App,Delivery,,2.42,1.41,PayPal,768
+81842,10374,19/03/2024 21:50,Placed,Web,Pickup,1,0,0.78,Mobile Wallet,500
+81843,10406,03/03/2024 15:17,Placed,Mobile App,Pickup,2,0,1.21,Card,681
+81844,10446,25/03/2024 12:58,Completed,Web,Pickup,1,0,0.46,Mobile Wallet,440
+81845,10245,27/03/2024 16:40,Preparing,Mobile App,Pickup,1,0,0.39,Mobile Wallet,561
+81846,10081,28/03/2024 14:32,Preparing,Web,Delivery,,1.72,0.55,PayPal,699
+81847,10215,05/03/2024 04:44,Completed,Web,Delivery,,3.09,1.71,PayPal,952
+81848,10067,17/03/2024 16:40,Placed,Mobile App,Pickup,1,0,0.48,PayPal,706
+81849,10220,24/03/2024 15:15,Placed,Web,Pickup,1,0,1.49,PayPal,956
+81850,10400,02/03/2024 22:02,Preparing,Web,Delivery,,2.56,0.41,PayPal,381
+81851,10204,02/03/2024 05:47,Cancelled,Web,Delivery,,3.05,0.15,Mobile Wallet,672
+81852,10109,08/03/2024 23:42,Preparing,Mobile App,Delivery,,3.69,0.71,PayPal,80
+81853,10261,20/03/2024 20:29,Placed,Mobile App,Delivery,,2.88,0.97,Mobile Wallet,713
+81854,10330,29/03/2024 06:29,Preparing,Mobile App,Delivery,,1.87,1.93,Card,73
+81855,10124,25/03/2024 00:30,Cancelled,Web,Pickup,1,0,0.69,Card,377
+81856,10245,19/03/2024 13:03,Placed,Web,Delivery,,1.7,0.75,Mobile Wallet,544
+81857,10064,05/03/2024 15:55,Completed,Mobile App,Delivery,,3.07,0.04,Card,740
+81858,10260,14/03/2024 04:02,Completed,Web,Pickup,1,0,1.87,Mobile Wallet,704
+81859,10232,19/03/2024 08:01,Cancelled,Mobile App,Pickup,2,0,1.74,Mobile Wallet,771
+81860,10152,24/03/2024 18:23,Completed,Web,Pickup,1,0,1.07,PayPal,440
+81861,10297,07/03/2024 16:29,Completed,Web,Pickup,2,0,0.59,Mobile Wallet,87
+81862,10455,08/03/2024 23:16,Preparing,Web,Pickup,2,0,0.37,Card,868
+81863,10151,20/03/2024 13:32,Cancelled,Web,Delivery,,2.22,1.4,Mobile Wallet,662
+81864,10243,19/03/2024 02:42,Placed,Mobile App,Delivery,,3.29,1.94,Card,116
+81865,10329,10/03/2024 19:49,Completed,Web,Pickup,2,0,1.04,Card,13
+81866,10167,24/03/2024 16:12,Preparing,Web,Pickup,2,0,1.67,PayPal,860
+81867,10424,16/03/2024 16:29,Cancelled,Web,Delivery,,3.94,1.8,Mobile Wallet,789
+81868,10313,02/03/2024 08:42,Preparing,Mobile App,Pickup,3,0,1.18,PayPal,221
+81869,10279,20/03/2024 18:12,Completed,Web,Delivery,,3.35,0.76,PayPal,644
+81870,10177,10/03/2024 20:37,Placed,Mobile App,Pickup,1,0,1.62,Card,550
+81871,10345,09/03/2024 15:50,Completed,Mobile App,Delivery,,3.94,1.5,PayPal,944
+81872,10432,13/03/2024 03:41,Cancelled,Web,Delivery,,1.72,1.59,PayPal,401
+81873,10436,02/03/2024 08:10,Preparing,Mobile App,Pickup,1,0,1.5,Card,251
+81874,10004,18/03/2024 17:12,Placed,Web,Pickup,,0,0.23,PayPal,624
+81875,10258,04/03/2024 09:58,Placed,Web,Delivery,,3.44,0.67,Card,725
+81876,10025,18/03/2024 01:48,Placed,Mobile App,Delivery,,1.24,1.26,Card,356
+81877,10440,21/03/2024 14:56,Cancelled,Web,Pickup,1,0,1.73,Mobile Wallet,908
+81878,10101,29/03/2024 12:49,Preparing,Web,Pickup,,0,1.46,Card,440
+81879,10327,01/03/2024 18:22,Cancelled,Mobile App,Pickup,3,0,0.89,PayPal,79
+81880,10201,03/03/2024 15:33,Cancelled,Web,Delivery,,3.18,1.53,PayPal,880
+81881,10344,28/03/2024 03:19,Preparing,Mobile App,Delivery,,1.06,1.6,Mobile Wallet,588
+81882,10447,18/03/2024 11:56,Placed,Web,Pickup,,0,1.13,Mobile Wallet,884
+81883,10035,19/03/2024 01:56,Completed,Web,Pickup,1,0,1.94,Card,943
+81884,10104,05/03/2024 01:24,Preparing,Mobile App,Pickup,2,0,0.72,Card,936
+81885,10104,05/03/2024 22:44,Cancelled,Web,Pickup,,0,0.93,Card,738
+81886,10435,05/03/2024 15:02,Placed,Web,Delivery,,1,0.23,PayPal,123
+81887,10122,22/03/2024 06:53,Cancelled,Mobile App,Pickup,2,0,0.75,Card,899
+81888,10112,25/03/2024 19:29,Completed,Mobile App,Pickup,1,0,0.53,Card,567
+81889,10372,27/03/2024 08:12,Completed,Web,Delivery,,1.42,0.79,Mobile Wallet,804
+81890,10023,20/03/2024 14:56,Completed,Mobile App,Delivery,,3.98,0.47,Card,606
+81891,10350,19/03/2024 03:06,Cancelled,Web,Pickup,1,0,1.86,PayPal,816
+81892,10380,09/03/2024 11:52,Placed,Web,Pickup,2,0,1.67,Mobile Wallet,555
+81893,10048,05/03/2024 15:46,Preparing,Mobile App,Pickup,2,0,1.04,PayPal,778
+81894,10088,28/03/2024 14:27,Cancelled,Web,Pickup,,0,1.52,Card,543
+81895,10448,06/03/2024 05:35,Preparing,Mobile App,Delivery,,2.23,0.68,Mobile Wallet,287
+81896,10385,23/03/2024 10:17,Cancelled,Mobile App,Pickup,1,0,1.36,Card,718
+81897,10233,19/03/2024 07:48,Cancelled,Web,Pickup,1,0,1.8,Mobile Wallet,518
+81898,10400,01/03/2024 16:53,Completed,Web,Delivery,,2.13,0.29,Mobile Wallet,582
+81899,10431,09/03/2024 05:05,Preparing,Mobile App,Delivery,,1.98,0.32,PayPal,268
+81900,10348,16/03/2024 05:57,Cancelled,Web,Pickup,1,0,1.37,PayPal,464
+81901,10292,04/03/2024 07:35,Preparing,Web,Delivery,,3.95,0.28,Mobile Wallet,789
+81902,10204,26/03/2024 08:58,Completed,Web,Pickup,1,0,0.86,Mobile Wallet,322
+81903,10278,08/03/2024 04:56,Preparing,Web,Pickup,1,0,1.7,Card,316
+81904,10488,25/03/2024 16:19,Cancelled,Mobile App,Delivery,,2.52,0.58,Card,827
+81905,10153,30/03/2024 10:59,Placed,Mobile App,Pickup,1,0,0.69,Mobile Wallet,878
+81906,10280,30/03/2024 19:15,Cancelled,Web,Pickup,1,0,0.71,Card,526
+81907,10121,18/03/2024 18:31,Cancelled,Web,Pickup,,0,1.08,Mobile Wallet,975
+81908,10096,29/03/2024 00:22,Cancelled,Mobile App,Delivery,,2.14,0.16,Mobile Wallet,105
+81909,10033,28/03/2024 18:45,Cancelled,Mobile App,Pickup,,0,1.08,Mobile Wallet,203
+81910,10295,08/03/2024 00:06,Preparing,Mobile App,Pickup,,0,1.03,Card,266
+81911,10253,30/03/2024 06:39,Completed,Web,Delivery,,2.2,0.37,Mobile Wallet,662
+81912,10406,17/03/2024 18:41,Placed,Mobile App,Delivery,,3.65,1.33,PayPal,44
+81913,10387,29/03/2024 04:42,Completed,Mobile App,Pickup,,0,1.14,Card,31
+81914,10345,08/03/2024 15:24,Completed,Web,Delivery,,3.34,0.69,PayPal,931
+81915,10138,24/03/2024 19:53,Cancelled,Mobile App,Pickup,2,0,1.19,Card,629
+81916,10072,09/03/2024 10:49,Preparing,Web,Pickup,3,0,1.37,Mobile Wallet,564
+81917,10295,11/03/2024 02:41,Preparing,Web,Pickup,,0,0.68,Card,430
+81918,10134,15/03/2024 22:07,Preparing,Mobile App,Delivery,,3.17,1.86,Card,20
+81919,10468,08/03/2024 15:09,Preparing,Mobile App,Pickup,,0,1.89,Card,801
+81920,10445,16/03/2024 15:00,Completed,Web,Delivery,,1.67,1.98,Mobile Wallet,185
+81921,10055,17/03/2024 15:33,Placed,Mobile App,Pickup,3,0,1.04,PayPal,831
+81922,10487,28/03/2024 18:09,Completed,Mobile App,Pickup,1,0,1.55,PayPal,786
+81923,10423,01/03/2024 08:18,Preparing,Mobile App,Pickup,2,0,1.26,Card,247
+81924,10450,06/03/2024 03:38,Cancelled,Mobile App,Delivery,,1.49,0.4,Mobile Wallet,867
+81925,10171,13/03/2024 05:57,Placed,Web,Delivery,,3.52,0.42,PayPal,607
+81926,10046,21/03/2024 15:32,Placed,Mobile App,Pickup,3,0,1.66,Card,721
+81927,10055,08/03/2024 21:31,Completed,Web,Delivery,,3.45,0.95,Mobile Wallet,193
+81928,10050,20/03/2024 09:34,Cancelled,Mobile App,Delivery,,1.14,1.92,PayPal,93
+81929,10488,30/03/2024 06:40,Placed,Mobile App,Delivery,,3.85,1.58,Card,490
+81930,10398,21/03/2024 18:45,Cancelled,Web,Pickup,2,0,1.39,Mobile Wallet,735
+81931,10243,28/03/2024 12:53,Preparing,Mobile App,Delivery,,1.02,0.72,Card,152
+81932,10433,08/03/2024 09:48,Preparing,Mobile App,Pickup,,0,1.11,PayPal,722
+81933,10214,15/03/2024 18:23,Cancelled,Mobile App,Delivery,,2.62,0.56,Card,140
+81934,10071,24/03/2024 05:17,Completed,Mobile App,Pickup,3,0,1.08,PayPal,325
+81935,10376,15/03/2024 10:36,Completed,Web,Pickup,3,0,1,PayPal,604
+81936,10491,04/03/2024 18:38,Cancelled,Mobile App,Delivery,,1.08,1.87,Card,747
+81937,10452,02/03/2024 22:49,Preparing,Mobile App,Delivery,,2.12,0.46,Mobile Wallet,187
+81938,10450,04/03/2024 07:27,Preparing,Web,Delivery,,2.93,1.65,Card,960
+81939,10410,04/03/2024 03:37,Preparing,Web,Pickup,3,0,0.65,PayPal,328
+81940,10018,29/03/2024 19:51,Cancelled,Web,Delivery,,3.05,0.57,PayPal,12
+81941,10436,27/03/2024 16:32,Cancelled,Web,Pickup,,0,1,Mobile Wallet,806
+81942,10480,20/03/2024 06:06,Cancelled,Mobile App,Delivery,,3.16,0.59,PayPal,751
+81943,10077,06/03/2024 21:42,Completed,Web,Delivery,,3.76,0.58,Card,388
+81944,10270,08/03/2024 20:49,Placed,Web,Delivery,,1.57,0.13,Card,885
+81945,10311,30/03/2024 08:40,Placed,Mobile App,Delivery,,2.87,0.12,Mobile Wallet,21
+81946,10005,24/03/2024 15:31,Preparing,Mobile App,Delivery,,1.79,0.32,Mobile Wallet,175
+81947,10284,02/03/2024 02:27,Preparing,Mobile App,Pickup,3,0,0.81,Mobile Wallet,920
+81948,10045,09/03/2024 05:20,Completed,Mobile App,Pickup,2,0,0.93,PayPal,966
+81949,10383,23/03/2024 00:28,Preparing,Mobile App,Pickup,3,0,0.31,Mobile Wallet,104
+81950,10483,15/03/2024 19:27,Preparing,Web,Delivery,,2.53,1.55,Mobile Wallet,568
+81951,10380,30/03/2024 22:21,Preparing,Web,Pickup,,0,0.78,Mobile Wallet,51
+81952,10445,21/03/2024 00:05,Placed,Mobile App,Delivery,,1.53,0.91,Card,370
+81953,10102,26/03/2024 16:34,Preparing,Web,Pickup,2,0,0.65,Card,205
+81954,10080,19/03/2024 17:56,Preparing,Web,Delivery,,3.2,1.6,Mobile Wallet,485
+81955,10438,30/03/2024 03:26,Completed,Web,Delivery,,2.66,0.29,Card,917
+81956,10167,27/03/2024 06:53,Preparing,Mobile App,Pickup,2,0,1.11,PayPal,907
+81957,10137,23/03/2024 06:13,Cancelled,Mobile App,Pickup,1,0,0.44,PayPal,451
+81958,10149,01/03/2024 21:21,Completed,Mobile App,Delivery,,3.6,1.16,PayPal,155
+81959,10313,09/03/2024 05:06,Cancelled,Mobile App,Delivery,,1.01,1.14,PayPal,995
+81960,10036,03/03/2024 12:33,Completed,Web,Delivery,,3,1.19,Mobile Wallet,989
+81961,10467,10/03/2024 18:00,Cancelled,Mobile App,Pickup,1,0,0.28,Mobile Wallet,81
+81962,10485,06/03/2024 22:43,Preparing,Web,Delivery,,3.44,1.51,Card,923
+81963,10069,03/03/2024 11:17,Preparing,Web,Pickup,,0,0.08,Card,172
+81964,10136,24/03/2024 14:28,Cancelled,Mobile App,Pickup,,0,1.37,Mobile Wallet,81
+81965,10379,09/03/2024 09:41,Preparing,Mobile App,Pickup,3,0,1.85,Card,328
+81966,10104,13/03/2024 15:47,Completed,Web,Delivery,,3.77,1.29,Mobile Wallet,878
+81967,10438,21/03/2024 22:40,Placed,Mobile App,Pickup,1,0,1.67,Card,536
+81968,10489,26/03/2024 23:09,Placed,Web,Delivery,,3.34,1.29,Card,603
+81969,10399,05/03/2024 05:00,Completed,Web,Pickup,1,0,0.96,Mobile Wallet,549
+81970,10445,03/03/2024 13:55,Preparing,Web,Delivery,,2.73,1.98,Card,498
+81971,10108,28/03/2024 16:51,Placed,Web,Pickup,1,0,0.8,Mobile Wallet,634
+81972,10078,06/03/2024 06:13,Preparing,Web,Delivery,,1.35,1.37,Mobile Wallet,764
+81973,10492,22/03/2024 05:36,Preparing,Web,Pickup,,0,0.23,Mobile Wallet,838
+81974,10345,06/03/2024 06:37,Placed,Mobile App,Delivery,,2.21,0.26,Card,890
+81975,10022,29/03/2024 02:29,Placed,Mobile App,Delivery,,1.41,0.69,Mobile Wallet,747
+81976,10474,10/03/2024 00:12,Preparing,Web,Pickup,2,0,0.59,Card,217
+81977,10221,10/03/2024 11:37,Placed,Web,Pickup,3,0,0.91,Mobile Wallet,811
+81978,10416,07/03/2024 19:26,Completed,Web,Pickup,1,0,0.2,PayPal,872
+81979,10012,16/03/2024 08:15,Placed,Mobile App,Pickup,2,0,1.96,Card,34
+81980,10306,06/03/2024 20:41,Placed,Web,Pickup,,0,1.4,PayPal,378
+81981,10496,04/03/2024 00:06,Placed,Web,Pickup,,0,1.43,Mobile Wallet,382
+81982,10306,27/03/2024 13:17,Cancelled,Web,Pickup,2,0,1.55,Card,565
+81983,10497,07/03/2024 10:58,Completed,Web,Pickup,1,0,0.85,PayPal,29
+81984,10282,18/03/2024 15:06,Completed,Web,Pickup,3,0,0.42,Card,231
+81985,10133,08/03/2024 02:34,Placed,Web,Delivery,,3.97,1.86,PayPal,886
+81986,10064,22/03/2024 19:32,Preparing,Mobile App,Pickup,2,0,0.56,Card,821
+81987,10307,21/03/2024 03:59,Placed,Mobile App,Delivery,,2.28,1.18,PayPal,917
+81988,10117,06/03/2024 18:09,Completed,Web,Delivery,,2.03,0.52,Card,478
+81989,10424,11/03/2024 02:18,Completed,Web,Delivery,,1.75,0.25,Mobile Wallet,8
+81990,10186,26/03/2024 16:30,Cancelled,Mobile App,Pickup,,0,0.85,PayPal,111
+81991,10319,17/03/2024 21:06,Cancelled,Mobile App,Delivery,,2.12,0.85,Card,284
+81992,10485,12/03/2024 10:27,Cancelled,Web,Delivery,,1.41,1.62,PayPal,530
+81993,10223,06/03/2024 00:45,Placed,Web,Delivery,,3.31,1.59,Mobile Wallet,144
+81994,10063,10/03/2024 10:20,Placed,Mobile App,Delivery,,2.66,0.2,PayPal,429
+81995,10142,23/03/2024 06:06,Preparing,Mobile App,Delivery,,2.55,1.09,Mobile Wallet,586
+81996,10050,05/03/2024 21:18,Preparing,Web,Pickup,,0,1.74,Card,804
+81997,10499,22/03/2024 02:13,Placed,Web,Pickup,1,0,1.02,PayPal,866
+81998,10232,12/03/2024 05:14,Placed,Mobile App,Delivery,,3.14,0.66,Card,483
+81999,10417,25/03/2024 03:39,Completed,Mobile App,Pickup,3,0,0.6,PayPal,92
+82000,10090,09/03/2024 22:41,Placed,Web,Delivery,,2.7,0.36,Mobile Wallet,909

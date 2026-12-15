@@ -1,0 +1,1001 @@
+store_id,trans_datetime,staff_id,payment_type,order_channel,loyalty_member_id,,pos_receipt_id
+3,05/01/2024 18:23,5002,Voucher,Click-and-Collect,3002,,90655
+1,17/03/2024 07:44,5007,Mobile Wallet,Click-and-Collect,3001,,90143
+2,15/01/2024 12:47,5006,Mobile Wallet,In-Store,3003,,90433
+4,01/01/2024 03:38,5002,Voucher,In-Store,3001,,90617
+4,29/01/2024 17:07,5002,Card,In-Store,3003,,90460
+1,12/01/2024 11:47,5005,Voucher,Click-and-Collect,3005,,90715
+1,12/02/2024 17:11,5005,Mobile Wallet,Click-and-Collect,3004,,90105
+5,15/03/2024 18:05,5009,Mobile Wallet,In-Store,,,90271
+5,22/03/2024 06:39,5007,Voucher,Click-and-Collect,,,90081
+1,16/02/2024 10:15,5003,Card,Click-and-Collect,3005,,90197
+3,16/01/2024 11:38,5006,Voucher,In-Store,,,90082
+5,05/02/2024 06:50,5006,Card,In-Store,3002,,90465
+3,16/03/2024 16:39,5001,Mobile Wallet,In-Store,,,90687
+5,18/02/2024 10:09,5001,Mobile Wallet,Click-and-Collect,3004,,90747
+4,19/02/2024 12:45,5003,Cash,Click-and-Collect,,,90225
+4,09/03/2024 10:00,5001,Card,In-Store,,,90842
+1,18/01/2024 14:00,5005,Mobile Wallet,Click-and-Collect,,,90936
+4,27/02/2024 17:34,5001,Card,In-Store,,,90906
+1,05/03/2024 08:34,5002,Voucher,In-Store,,,90763
+5,07/01/2024 16:31,5007,Card,Click-and-Collect,3005,,90409
+4,27/03/2024 23:54,5001,Mobile Wallet,Click-and-Collect,,,90506
+2,03/01/2024 03:58,5007,Card,In-Store,,,90812
+2,01/03/2024 20:55,5002,Card,Click-and-Collect,3005,,90611
+3,14/01/2024 07:14,5007,Mobile Wallet,In-Store,,,90699
+1,17/02/2024 01:37,5003,Voucher,Click-and-Collect,3001,,90301
+2,08/03/2024 11:31,5008,Card,Click-and-Collect,,,90781
+4,20/03/2024 06:53,5005,Voucher,In-Store,3003,,90624
+3,17/02/2024 11:25,5009,Cash,Click-and-Collect,3002,,90977
+3,19/02/2024 15:34,5004,Mobile Wallet,In-Store,3005,,90115
+5,25/03/2024 15:12,5004,Cash,Click-and-Collect,3005,,90060
+1,06/02/2024 05:48,5009,Card,In-Store,3004,,90779
+1,10/03/2024 00:07,5004,Mobile Wallet,In-Store,3002,,90170
+3,24/02/2024 14:56,5002,Mobile Wallet,In-Store,3003,,90409
+4,12/03/2024 13:13,5008,Voucher,In-Store,3005,,90254
+5,05/03/2024 23:14,5008,Mobile Wallet,Click-and-Collect,3004,,90226
+5,17/03/2024 11:45,5003,Card,Click-and-Collect,,,90070
+5,04/03/2024 07:57,5002,Card,Click-and-Collect,,,90244
+4,02/02/2024 22:27,5006,Mobile Wallet,In-Store,,,90591
+2,01/02/2024 05:22,5003,Voucher,In-Store,,,90097
+5,04/02/2024 03:55,5005,Cash,Click-and-Collect,,,90885
+3,07/01/2024 07:04,5002,Mobile Wallet,Click-and-Collect,3001,,90413
+4,26/03/2024 22:40,5001,Voucher,Click-and-Collect,3002,,90197
+5,12/02/2024 09:00,5006,Cash,Click-and-Collect,3005,,90474
+4,17/03/2024 12:51,5010,Mobile Wallet,In-Store,,,90668
+5,15/02/2024 14:26,5005,Mobile Wallet,In-Store,3003,,90417
+1,12/01/2024 05:26,5007,Voucher,In-Store,,,90169
+1,18/02/2024 16:57,5008,Cash,Click-and-Collect,,,90293
+2,22/03/2024 03:34,5010,Card,Click-and-Collect,3005,,90992
+5,05/03/2024 05:43,5001,Mobile Wallet,Click-and-Collect,3004,,90599
+1,03/03/2024 14:56,5005,Mobile Wallet,In-Store,,,90071
+4,02/02/2024 13:14,5001,Card,Click-and-Collect,3003,,90123
+1,19/01/2024 01:03,5005,Cash,In-Store,3005,,90084
+4,15/02/2024 11:54,5004,Mobile Wallet,In-Store,3002,,90245
+5,10/02/2024 07:07,5009,Mobile Wallet,In-Store,3002,,90324
+4,27/02/2024 20:14,5007,Voucher,In-Store,3001,,90551
+4,21/02/2024 21:12,5007,Mobile Wallet,In-Store,,,90901
+2,13/01/2024 05:57,5004,Cash,In-Store,3004,,90721
+2,23/03/2024 19:58,5002,Voucher,In-Store,3001,,90962
+3,07/02/2024 12:30,5009,Card,In-Store,3004,,90160
+4,07/03/2024 12:23,5005,Cash,Click-and-Collect,3002,,90704
+3,26/01/2024 17:14,5004,Card,Click-and-Collect,3003,,90095
+2,12/02/2024 09:45,5007,Cash,Click-and-Collect,,,90342
+2,21/02/2024 00:23,5007,Card,Click-and-Collect,3001,,90760
+2,27/01/2024 02:29,5008,Card,In-Store,3002,,90968
+3,11/02/2024 21:06,5009,Card,Click-and-Collect,,,90566
+3,27/01/2024 06:47,5004,Voucher,In-Store,3002,,90921
+1,16/02/2024 06:52,5010,Mobile Wallet,In-Store,3004,,90683
+4,28/03/2024 07:27,5003,Voucher,In-Store,,,90768
+1,13/01/2024 19:05,5003,Card,Click-and-Collect,3001,,90026
+2,09/01/2024 22:32,5004,Voucher,Click-and-Collect,3004,,90274
+4,01/03/2024 04:38,5001,Card,In-Store,3002,,90228
+1,11/02/2024 23:48,5003,Card,Click-and-Collect,,,90025
+2,28/03/2024 00:34,5004,Cash,Click-and-Collect,,,90991
+2,02/03/2024 03:06,5002,Card,Click-and-Collect,,,90340
+4,01/03/2024 21:47,5006,Cash,In-Store,3001,,90595
+1,20/02/2024 01:51,5002,Cash,Click-and-Collect,3004,,90747
+5,12/01/2024 09:18,5001,Mobile Wallet,Click-and-Collect,,,90922
+2,03/02/2024 17:36,5007,Card,Click-and-Collect,,,90533
+1,29/01/2024 12:47,5006,Card,Click-and-Collect,3002,,90639
+2,04/02/2024 10:53,5010,Mobile Wallet,Click-and-Collect,3002,,90317
+5,07/03/2024 18:12,5009,Cash,Click-and-Collect,3002,,90131
+2,18/01/2024 10:43,5006,Voucher,Click-and-Collect,3005,,90631
+5,29/02/2024 11:33,5009,Cash,Click-and-Collect,3001,,90294
+1,24/01/2024 16:46,5003,Cash,Click-and-Collect,3003,,90453
+2,10/01/2024 04:13,5010,Card,Click-and-Collect,3002,,90291
+1,22/03/2024 06:16,5006,Card,Click-and-Collect,,,90231
+3,12/01/2024 20:11,5007,Card,Click-and-Collect,3002,,90487
+5,01/03/2024 15:24,5002,Mobile Wallet,Click-and-Collect,3005,,90507
+2,10/02/2024 00:07,5001,Card,In-Store,3002,,90798
+4,25/03/2024 20:37,5007,Mobile Wallet,In-Store,3003,,90571
+1,05/02/2024 06:19,5007,Cash,In-Store,3001,,90573
+4,14/03/2024 12:23,5003,Card,In-Store,3005,,90835
+2,08/02/2024 08:20,5007,Mobile Wallet,In-Store,3001,,90762
+5,12/01/2024 02:32,5007,Mobile Wallet,In-Store,3004,,90785
+3,20/03/2024 15:31,5005,Mobile Wallet,In-Store,3003,,90080
+3,29/01/2024 01:05,5004,Voucher,In-Store,,,90915
+4,05/01/2024 02:13,5002,Cash,In-Store,3001,,90711
+2,20/02/2024 01:13,5002,Voucher,In-Store,,,90556
+4,21/02/2024 19:45,5009,Mobile Wallet,In-Store,3004,,90927
+4,09/01/2024 03:55,5001,Mobile Wallet,In-Store,3004,,90007
+1,02/03/2024 11:00,5003,Card,In-Store,,,90552
+4,13/03/2024 13:26,5010,Voucher,Click-and-Collect,3003,,90498
+4,28/02/2024 12:29,5007,Card,In-Store,3001,,90861
+2,20/01/2024 15:50,5003,Mobile Wallet,Click-and-Collect,,,90607
+3,05/03/2024 05:49,5005,Voucher,In-Store,3002,,90888
+1,18/03/2024 19:29,5010,Cash,In-Store,,,90217
+2,23/03/2024 20:41,5009,Voucher,In-Store,,,90771
+4,27/01/2024 23:11,5006,Mobile Wallet,Click-and-Collect,3004,,90020
+1,16/01/2024 09:35,5006,Card,In-Store,,,90666
+3,14/03/2024 00:29,5007,Cash,In-Store,3002,,90860
+5,22/01/2024 01:46,5007,Cash,In-Store,,,90578
+5,25/03/2024 22:28,5004,Voucher,Click-and-Collect,,,90172
+5,26/03/2024 08:36,5007,Mobile Wallet,Click-and-Collect,,,90111
+2,17/01/2024 01:28,5002,Card,In-Store,,,90965
+1,25/03/2024 22:48,5003,Cash,In-Store,,,90714
+2,08/03/2024 18:03,5009,Cash,In-Store,,,90802
+1,15/02/2024 12:33,5008,Cash,Click-and-Collect,,,90519
+5,30/03/2024 20:27,5008,Cash,In-Store,,,90109
+4,08/03/2024 22:49,5007,Mobile Wallet,In-Store,,,90446
+4,19/03/2024 17:09,5002,Mobile Wallet,Click-and-Collect,,,90447
+1,02/01/2024 07:36,5001,Mobile Wallet,Click-and-Collect,,,90286
+2,11/03/2024 20:14,5009,Voucher,Click-and-Collect,3004,,90625
+2,03/01/2024 23:20,5003,Voucher,In-Store,,,90187
+1,09/02/2024 00:13,5006,Cash,Click-and-Collect,,,90287
+3,19/02/2024 13:14,5002,Mobile Wallet,In-Store,3001,,90248
+5,11/01/2024 17:59,5003,Card,Click-and-Collect,,,90662
+4,06/02/2024 09:08,5002,Cash,In-Store,,,90302
+3,21/01/2024 20:00,5007,Voucher,In-Store,,,90378
+3,07/01/2024 16:00,5009,Voucher,In-Store,3004,,90720
+1,24/01/2024 09:46,5002,Mobile Wallet,In-Store,3004,,90739
+1,08/01/2024 12:00,5007,Voucher,Click-and-Collect,,,90222
+1,06/03/2024 01:08,5007,Card,In-Store,3005,,90853
+5,27/03/2024 04:04,5007,Voucher,Click-and-Collect,,,90015
+1,01/02/2024 18:47,5006,Cash,In-Store,3001,,90300
+4,10/02/2024 10:47,5009,Mobile Wallet,In-Store,3004,,90894
+3,14/03/2024 04:04,5006,Mobile Wallet,In-Store,,,90189
+4,25/02/2024 01:34,5006,Cash,In-Store,,,90842
+2,17/03/2024 07:27,5004,Mobile Wallet,In-Store,,,90153
+2,20/02/2024 19:13,5005,Cash,In-Store,,,90572
+3,13/02/2024 21:37,5008,Voucher,Click-and-Collect,3005,,90390
+3,09/02/2024 17:14,5002,Voucher,Click-and-Collect,3002,,90583
+5,23/03/2024 12:12,5006,Voucher,In-Store,3004,,90641
+1,11/03/2024 11:20,5003,Voucher,Click-and-Collect,3005,,90178
+2,25/02/2024 06:52,5005,Cash,In-Store,,,90706
+1,14/03/2024 13:06,5010,Voucher,In-Store,,,90724
+2,12/02/2024 09:31,5003,Mobile Wallet,In-Store,3003,,90807
+3,28/03/2024 19:19,5007,Cash,In-Store,,,90931
+5,25/01/2024 09:57,5004,Cash,Click-and-Collect,3004,,90610
+5,23/02/2024 12:40,5001,Mobile Wallet,In-Store,,,90717
+2,03/01/2024 08:14,5003,Mobile Wallet,In-Store,,,90083
+1,04/01/2024 14:19,5004,Card,Click-and-Collect,3004,,90257
+2,08/01/2024 14:33,5008,Voucher,In-Store,3002,,90591
+5,30/03/2024 07:13,5009,Card,In-Store,3002,,90186
+2,07/02/2024 17:22,5004,Mobile Wallet,In-Store,,,90482
+2,10/03/2024 14:48,5010,Mobile Wallet,Click-and-Collect,3001,,90338
+4,26/02/2024 00:32,5005,Voucher,Click-and-Collect,3003,,90038
+5,24/03/2024 05:35,5003,Cash,In-Store,3005,,90994
+4,08/03/2024 17:18,5009,Cash,In-Store,3003,,90474
+2,18/02/2024 04:33,5004,Voucher,In-Store,3002,,90775
+2,28/01/2024 13:08,5001,Voucher,Click-and-Collect,3004,,90563
+2,20/02/2024 06:59,5010,Voucher,In-Store,3005,,90030
+5,23/01/2024 21:24,5005,Mobile Wallet,In-Store,3003,,90015
+2,26/02/2024 04:34,5004,Card,In-Store,,,90970
+3,16/02/2024 16:31,5008,Card,In-Store,,,90723
+5,30/01/2024 10:02,5002,Voucher,Click-and-Collect,3002,,90468
+4,10/03/2024 05:41,5001,Cash,Click-and-Collect,,,90283
+4,12/01/2024 13:58,5008,Mobile Wallet,In-Store,,,90290
+3,13/02/2024 16:12,5006,Card,In-Store,,,90458
+3,28/03/2024 09:09,5005,Card,In-Store,3001,,90956
+3,28/02/2024 14:40,5006,Voucher,Click-and-Collect,,,90393
+2,14/01/2024 16:56,5004,Cash,Click-and-Collect,3004,,90396
+4,06/03/2024 15:19,5003,Cash,Click-and-Collect,,,90515
+2,04/02/2024 08:52,5005,Mobile Wallet,Click-and-Collect,,,90539
+1,03/03/2024 13:22,5004,Voucher,In-Store,3004,,90892
+5,15/01/2024 02:05,5006,Voucher,Click-and-Collect,3001,,90639
+4,29/02/2024 09:36,5006,Voucher,In-Store,3004,,90390
+3,03/01/2024 01:55,5003,Mobile Wallet,In-Store,,,90037
+2,17/01/2024 14:14,5004,Cash,In-Store,3005,,90765
+4,12/03/2024 06:59,5009,Voucher,In-Store,,,90171
+4,21/02/2024 06:30,5005,Mobile Wallet,In-Store,3002,,90816
+4,22/01/2024 03:13,5005,Card,Click-and-Collect,3003,,90251
+4,28/03/2024 18:55,5005,Voucher,Click-and-Collect,3001,,90180
+2,06/01/2024 00:58,5003,Voucher,Click-and-Collect,3004,,90935
+5,10/01/2024 08:52,5008,Card,Click-and-Collect,3003,,90262
+2,27/03/2024 06:32,5004,Card,In-Store,3002,,90694
+5,16/02/2024 11:12,5009,Voucher,Click-and-Collect,3005,,90307
+2,28/02/2024 02:00,5006,Voucher,In-Store,3004,,90204
+2,16/03/2024 05:36,5001,Cash,Click-and-Collect,3005,,90368
+4,19/03/2024 08:30,5005,Cash,Click-and-Collect,,,90850
+2,12/01/2024 12:05,5003,Card,Click-and-Collect,3004,,90764
+3,28/03/2024 02:42,5002,Voucher,In-Store,3001,,90822
+5,03/02/2024 16:09,5010,Card,Click-and-Collect,,,90644
+1,29/02/2024 16:27,5003,Cash,Click-and-Collect,,,90594
+4,23/01/2024 09:18,5010,Mobile Wallet,In-Store,,,90766
+4,26/01/2024 15:21,5010,Mobile Wallet,Click-and-Collect,,,90514
+5,16/02/2024 08:40,5006,Cash,Click-and-Collect,,,90991
+1,17/02/2024 17:11,5003,Cash,Click-and-Collect,3001,,90480
+3,01/03/2024 16:12,5007,Voucher,In-Store,3004,,90991
+1,30/01/2024 21:42,5004,Cash,In-Store,3003,,90271
+2,24/01/2024 20:33,5007,Cash,Click-and-Collect,,,90391
+2,09/03/2024 03:29,5001,Card,In-Store,3003,,90026
+1,23/01/2024 11:17,5008,Mobile Wallet,Click-and-Collect,3004,,90651
+4,02/03/2024 04:07,5007,Card,Click-and-Collect,,,90120
+2,30/03/2024 02:14,5010,Voucher,In-Store,,,90119
+3,21/01/2024 12:31,5009,Card,In-Store,,,90465
+3,28/02/2024 04:19,5008,Card,In-Store,,,90671
+5,02/01/2024 16:15,5001,Voucher,In-Store,3003,,90707
+1,06/03/2024 03:42,5003,Mobile Wallet,In-Store,3005,,90102
+2,23/01/2024 00:44,5004,Voucher,In-Store,3001,,90408
+5,07/01/2024 08:56,5004,Voucher,Click-and-Collect,3003,,90679
+2,04/03/2024 00:27,5008,Voucher,In-Store,3002,,90129
+1,08/02/2024 11:40,5008,Card,Click-and-Collect,3002,,90222
+4,13/01/2024 23:40,5010,Cash,In-Store,3004,,90003
+2,21/01/2024 07:04,5003,Card,Click-and-Collect,3005,,90113
+2,09/01/2024 15:28,5004,Card,Click-and-Collect,,,90603
+3,24/03/2024 12:09,5002,Cash,Click-and-Collect,3001,,90760
+1,14/03/2024 03:29,5005,Card,Click-and-Collect,3004,,90797
+3,03/02/2024 11:20,5008,Cash,Click-and-Collect,,,90045
+1,04/01/2024 12:34,5001,Card,In-Store,,,90491
+2,05/02/2024 13:36,5009,Card,In-Store,,,90730
+2,07/03/2024 05:39,5003,Cash,Click-and-Collect,3005,,90623
+4,06/01/2024 17:33,5001,Card,Click-and-Collect,3002,,90612
+4,24/01/2024 19:59,5008,Mobile Wallet,In-Store,3003,,90813
+2,12/02/2024 06:54,5010,Mobile Wallet,Click-and-Collect,,,90463
+5,27/02/2024 14:10,5005,Cash,In-Store,3004,,90426
+4,12/03/2024 07:32,5006,Card,In-Store,,,90384
+2,20/03/2024 16:12,5008,Voucher,In-Store,,,90094
+3,29/01/2024 04:03,5009,Mobile Wallet,In-Store,3002,,90832
+2,09/02/2024 23:34,5003,Voucher,Click-and-Collect,3003,,90421
+4,29/03/2024 00:13,5002,Mobile Wallet,In-Store,3004,,90615
+1,08/01/2024 17:59,5010,Mobile Wallet,Click-and-Collect,3003,,90673
+4,29/01/2024 18:02,5005,Card,In-Store,3001,,90377
+5,21/03/2024 17:41,5007,Mobile Wallet,Click-and-Collect,3001,,90998
+2,24/01/2024 20:11,5005,Voucher,In-Store,,,90185
+2,07/01/2024 11:43,5004,Cash,Click-and-Collect,3003,,90186
+2,29/01/2024 13:00,5005,Card,Click-and-Collect,,,90146
+2,15/03/2024 19:54,5007,Voucher,In-Store,3001,,90430
+5,27/01/2024 09:25,5010,Card,In-Store,,,90796
+2,09/02/2024 16:05,5005,Mobile Wallet,Click-and-Collect,3001,,90773
+2,07/03/2024 01:58,5008,Cash,In-Store,3001,,90678
+3,03/02/2024 03:46,5003,Voucher,In-Store,3004,,90221
+4,10/03/2024 15:24,5003,Card,In-Store,3002,,90695
+2,14/01/2024 05:19,5009,Card,In-Store,3002,,90226
+4,23/01/2024 01:06,5008,Mobile Wallet,In-Store,,,90786
+4,20/03/2024 10:32,5002,Card,Click-and-Collect,3004,,90510
+4,22/03/2024 04:19,5010,Mobile Wallet,In-Store,3003,,90721
+2,16/01/2024 18:38,5005,Cash,Click-and-Collect,3001,,90020
+2,06/02/2024 15:07,5006,Voucher,Click-and-Collect,3005,,90415
+2,17/03/2024 04:39,5002,Cash,Click-and-Collect,,,90990
+1,21/03/2024 02:39,5004,Mobile Wallet,In-Store,3004,,90091
+4,28/01/2024 01:20,5007,Card,Click-and-Collect,,,90081
+2,21/01/2024 04:31,5007,Card,Click-and-Collect,,,90798
+2,10/01/2024 10:41,5004,Card,In-Store,3004,,90523
+3,16/01/2024 18:51,5007,Mobile Wallet,In-Store,3002,,90106
+3,01/01/2024 11:09,5009,Mobile Wallet,Click-and-Collect,3002,,90182
+3,02/01/2024 07:04,5007,Voucher,Click-and-Collect,3005,,90659
+4,28/03/2024 01:02,5008,Voucher,In-Store,3003,,90451
+1,26/03/2024 18:51,5007,Card,Click-and-Collect,3004,,90606
+1,23/03/2024 00:43,5001,Voucher,In-Store,3002,,90463
+3,21/01/2024 04:23,5006,Mobile Wallet,In-Store,3005,,90661
+2,18/02/2024 18:55,5009,Voucher,In-Store,3005,,90595
+3,27/01/2024 03:36,5007,Card,In-Store,3001,,90620
+1,02/02/2024 12:51,5005,Card,In-Store,3001,,90831
+5,18/02/2024 11:28,5010,Voucher,In-Store,3003,,90662
+3,26/01/2024 20:19,5006,Voucher,Click-and-Collect,3003,,90537
+2,20/02/2024 19:38,5004,Voucher,Click-and-Collect,3004,,90419
+2,02/01/2024 18:14,5005,Voucher,Click-and-Collect,3001,,90068
+3,30/03/2024 12:17,5005,Card,In-Store,,,90259
+3,13/01/2024 05:39,5006,Mobile Wallet,Click-and-Collect,,,90318
+5,20/03/2024 03:33,5001,Card,In-Store,,,90573
+2,24/01/2024 03:43,5009,Mobile Wallet,In-Store,,,90521
+5,26/01/2024 23:52,5009,Cash,Click-and-Collect,,,90350
+5,10/03/2024 12:38,5006,Voucher,Click-and-Collect,,,90080
+1,14/02/2024 11:26,5010,Card,Click-and-Collect,3003,,90898
+3,18/02/2024 10:49,5008,Card,Click-and-Collect,3005,,90186
+1,11/01/2024 17:21,5003,Voucher,Click-and-Collect,3003,,90374
+3,28/03/2024 11:34,5002,Cash,Click-and-Collect,3002,,90240
+1,09/02/2024 19:20,5007,Card,Click-and-Collect,3003,,90377
+2,16/02/2024 21:20,5001,Cash,In-Store,3003,,90515
+1,05/01/2024 05:08,5009,Cash,In-Store,3004,,90142
+1,31/01/2024 18:51,5009,Cash,Click-and-Collect,,,90568
+2,01/02/2024 09:35,5006,Card,In-Store,,,90086
+2,25/03/2024 08:00,5009,Card,Click-and-Collect,3002,,90094
+5,11/03/2024 04:15,5002,Card,In-Store,,,90425
+4,15/01/2024 01:07,5009,Voucher,Click-and-Collect,3001,,90084
+2,05/01/2024 18:08,5002,Cash,In-Store,,,90811
+2,11/03/2024 00:23,5004,Card,Click-and-Collect,3001,,90778
+4,06/02/2024 11:33,5009,Voucher,Click-and-Collect,3005,,90020
+1,30/03/2024 12:02,5003,Voucher,Click-and-Collect,3004,,90795
+5,11/01/2024 02:14,5007,Mobile Wallet,In-Store,,,90430
+3,30/01/2024 17:53,5003,Mobile Wallet,In-Store,3001,,90549
+4,09/03/2024 14:38,5002,Voucher,Click-and-Collect,,,90002
+4,29/01/2024 20:33,5010,Card,Click-and-Collect,3001,,90681
+4,17/01/2024 18:29,5007,Voucher,Click-and-Collect,3005,,90977
+3,29/01/2024 01:55,5009,Voucher,In-Store,,,90651
+4,31/01/2024 14:08,5002,Mobile Wallet,Click-and-Collect,3004,,90808
+1,19/01/2024 10:23,5004,Mobile Wallet,Click-and-Collect,3001,,90753
+2,13/02/2024 11:13,5008,Mobile Wallet,In-Store,3001,,90347
+1,11/02/2024 05:34,5005,Card,Click-and-Collect,3003,,90647
+2,30/01/2024 16:39,5005,Cash,In-Store,3003,,90301
+5,23/03/2024 20:16,5002,Mobile Wallet,Click-and-Collect,3004,,90956
+5,25/02/2024 11:38,5007,Voucher,Click-and-Collect,3004,,90038
+1,18/02/2024 20:29,5005,Mobile Wallet,In-Store,,,90280
+5,25/01/2024 18:04,5001,Card,In-Store,3004,,90917
+4,26/02/2024 11:16,5001,Cash,In-Store,,,90709
+5,29/02/2024 06:49,5002,Mobile Wallet,Click-and-Collect,3002,,90745
+1,27/01/2024 09:13,5001,Cash,In-Store,,,90301
+5,01/03/2024 12:36,5005,Mobile Wallet,Click-and-Collect,,,90457
+5,08/02/2024 07:46,5008,Mobile Wallet,In-Store,3001,,90458
+4,12/03/2024 02:43,5005,Card,In-Store,3005,,90655
+2,08/02/2024 07:49,5006,Mobile Wallet,Click-and-Collect,3003,,90526
+2,11/03/2024 14:57,5003,Mobile Wallet,Click-and-Collect,3004,,90695
+4,30/03/2024 08:03,5008,Mobile Wallet,Click-and-Collect,3005,,90798
+3,19/03/2024 14:00,5009,Cash,In-Store,,,90158
+1,02/03/2024 12:41,5003,Voucher,In-Store,3003,,90782
+1,28/02/2024 12:56,5002,Cash,In-Store,3004,,90666
+4,06/03/2024 03:30,5003,Card,In-Store,3001,,90512
+5,02/01/2024 09:08,5009,Cash,In-Store,3002,,90794
+5,05/02/2024 20:47,5004,Cash,Click-and-Collect,3003,,90205
+1,17/03/2024 17:07,5002,Voucher,Click-and-Collect,3004,,90921
+1,05/03/2024 04:14,5010,Voucher,Click-and-Collect,,,90727
+5,31/01/2024 14:06,5001,Card,In-Store,3005,,90813
+5,21/02/2024 05:37,5008,Mobile Wallet,In-Store,,,90243
+5,03/03/2024 19:25,5009,Mobile Wallet,Click-and-Collect,3001,,90823
+3,29/01/2024 18:24,5004,Voucher,Click-and-Collect,,,90317
+2,17/03/2024 19:39,5001,Voucher,In-Store,3003,,90076
+4,29/03/2024 08:17,5001,Voucher,Click-and-Collect,3003,,90697
+4,08/02/2024 07:05,5010,Mobile Wallet,Click-and-Collect,,,90444
+3,12/03/2024 14:48,5006,Mobile Wallet,Click-and-Collect,,,90169
+3,17/02/2024 12:51,5007,Cash,In-Store,3001,,90971
+2,07/03/2024 23:15,5006,Card,Click-and-Collect,3005,,90651
+1,18/03/2024 00:56,5005,Mobile Wallet,In-Store,3005,,90547
+2,26/02/2024 03:47,5009,Mobile Wallet,Click-and-Collect,3001,,90675
+3,13/02/2024 06:19,5002,Mobile Wallet,In-Store,,,90084
+1,07/03/2024 22:50,5001,Voucher,In-Store,3005,,90655
+2,15/01/2024 19:11,5010,Cash,Click-and-Collect,,,90495
+3,08/01/2024 13:33,5001,Card,Click-and-Collect,,,90162
+1,14/02/2024 13:54,5010,Voucher,In-Store,,,90622
+2,25/03/2024 03:27,5006,Card,Click-and-Collect,,,90999
+2,07/02/2024 06:59,5005,Cash,In-Store,,,90248
+3,15/02/2024 17:27,5005,Mobile Wallet,In-Store,,,90100
+2,08/01/2024 19:04,5008,Card,Click-and-Collect,3003,,90986
+1,23/03/2024 16:28,5010,Voucher,In-Store,,,90782
+2,09/01/2024 21:07,5008,Voucher,In-Store,3002,,90901
+5,18/01/2024 07:44,5005,Mobile Wallet,Click-and-Collect,3002,,90469
+2,19/02/2024 21:27,5007,Voucher,Click-and-Collect,,,90052
+2,30/03/2024 15:24,5007,Mobile Wallet,Click-and-Collect,,,90550
+4,07/01/2024 18:14,5008,Mobile Wallet,In-Store,3003,,90783
+4,05/03/2024 18:17,5009,Voucher,Click-and-Collect,3005,,90576
+1,22/03/2024 04:13,5008,Mobile Wallet,Click-and-Collect,3002,,90517
+4,31/01/2024 08:36,5002,Mobile Wallet,In-Store,3001,,90999
+1,03/01/2024 04:00,5005,Cash,In-Store,3002,,90962
+5,14/01/2024 07:38,5009,Card,In-Store,,,90042
+1,27/02/2024 14:18,5008,Mobile Wallet,In-Store,3002,,90532
+3,25/03/2024 04:43,5008,Cash,In-Store,3002,,90954
+1,22/01/2024 05:47,5006,Cash,In-Store,3005,,90345
+1,18/03/2024 23:38,5004,Mobile Wallet,In-Store,3005,,90836
+1,15/02/2024 06:12,5002,Cash,Click-and-Collect,,,90598
+5,12/02/2024 03:58,5007,Cash,In-Store,3005,,90592
+2,11/01/2024 09:44,5010,Cash,Click-and-Collect,3002,,90645
+1,13/01/2024 18:20,5007,Voucher,Click-and-Collect,3003,,90587
+3,09/02/2024 14:01,5006,Voucher,Click-and-Collect,3004,,90429
+4,11/03/2024 05:03,5003,Voucher,Click-and-Collect,,,90794
+3,10/03/2024 08:55,5006,Card,Click-and-Collect,,,90532
+5,02/03/2024 01:19,5005,Mobile Wallet,Click-and-Collect,3003,,90386
+1,23/01/2024 09:17,5007,Card,In-Store,3004,,90363
+4,16/01/2024 07:05,5006,Cash,Click-and-Collect,,,90286
+4,24/01/2024 22:43,5005,Cash,Click-and-Collect,,,90722
+5,13/02/2024 01:36,5002,Mobile Wallet,In-Store,3004,,90957
+5,17/02/2024 21:04,5004,Card,In-Store,3004,,90839
+4,21/01/2024 22:17,5002,Voucher,In-Store,,,90355
+3,06/03/2024 11:50,5003,Mobile Wallet,In-Store,,,90207
+2,02/02/2024 05:06,5006,Card,Click-and-Collect,3005,,90112
+3,27/02/2024 10:17,5006,Cash,Click-and-Collect,3001,,90054
+3,22/02/2024 14:01,5010,Cash,In-Store,3005,,90698
+1,11/01/2024 16:21,5007,Voucher,Click-and-Collect,3003,,90669
+2,28/02/2024 18:04,5010,Cash,Click-and-Collect,3001,,90329
+1,22/02/2024 16:11,5004,Voucher,Click-and-Collect,,,90238
+2,03/01/2024 15:42,5008,Card,Click-and-Collect,3003,,90904
+5,21/02/2024 01:27,5006,Voucher,In-Store,,,90807
+2,14/03/2024 02:35,5004,Mobile Wallet,In-Store,3001,,90010
+5,30/01/2024 05:14,5002,Card,Click-and-Collect,3005,,90466
+1,25/02/2024 06:20,5002,Card,In-Store,,,90480
+2,08/03/2024 00:40,5007,Mobile Wallet,In-Store,,,90749
+3,06/01/2024 11:06,5009,Mobile Wallet,In-Store,3003,,90810
+1,03/02/2024 19:21,5007,Cash,Click-and-Collect,3003,,90528
+4,06/01/2024 17:16,5006,Cash,In-Store,3004,,90144
+5,29/03/2024 09:50,5009,Voucher,In-Store,,,90393
+1,26/03/2024 17:50,5007,Card,Click-and-Collect,3001,,90597
+4,21/01/2024 02:56,5009,Cash,In-Store,3005,,90064
+3,10/02/2024 10:45,5003,Mobile Wallet,Click-and-Collect,3005,,90703
+2,01/03/2024 05:36,5010,Mobile Wallet,In-Store,3001,,90630
+4,19/03/2024 19:26,5002,Cash,Click-and-Collect,3002,,90466
+3,03/01/2024 12:08,5009,Mobile Wallet,Click-and-Collect,3004,,90822
+5,17/01/2024 22:43,5001,Cash,In-Store,,,90458
+2,06/03/2024 17:48,5001,Cash,In-Store,3004,,90849
+5,12/01/2024 20:25,5006,Cash,In-Store,3002,,90336
+5,20/03/2024 23:21,5005,Card,In-Store,3004,,90501
+4,29/03/2024 07:16,5002,Mobile Wallet,In-Store,3003,,90526
+2,25/01/2024 04:00,5004,Voucher,Click-and-Collect,,,90741
+5,20/01/2024 09:34,5002,Card,Click-and-Collect,,,90593
+5,11/03/2024 18:03,5007,Card,In-Store,3005,,90062
+5,13/03/2024 03:15,5009,Card,Click-and-Collect,3003,,90294
+2,21/03/2024 17:31,5004,Cash,In-Store,3003,,90913
+4,13/03/2024 02:35,5010,Mobile Wallet,Click-and-Collect,3002,,90083
+5,11/01/2024 22:33,5006,Voucher,In-Store,3004,,90183
+3,22/03/2024 10:28,5006,Cash,In-Store,3002,,90775
+5,13/03/2024 07:16,5005,Voucher,In-Store,,,90389
+1,18/02/2024 04:02,5002,Voucher,In-Store,3003,,90283
+4,19/02/2024 12:42,5008,Card,Click-and-Collect,3001,,90785
+1,10/02/2024 22:19,5004,Card,Click-and-Collect,3001,,90609
+3,21/02/2024 02:03,5002,Cash,In-Store,3003,,90759
+5,06/03/2024 01:56,5008,Cash,Click-and-Collect,3004,,90144
+2,13/01/2024 03:15,5006,Cash,Click-and-Collect,3005,,90613
+5,23/02/2024 10:21,5003,Card,In-Store,3002,,90227
+2,19/01/2024 14:10,5003,Card,In-Store,3001,,90570
+2,10/02/2024 17:34,5009,Card,Click-and-Collect,3004,,90327
+4,26/02/2024 01:37,5004,Voucher,In-Store,3001,,90189
+1,03/01/2024 17:19,5006,Mobile Wallet,Click-and-Collect,3003,,90879
+2,15/01/2024 11:13,5007,Card,Click-and-Collect,3004,,90423
+5,26/03/2024 16:11,5003,Voucher,Click-and-Collect,,,90249
+3,10/03/2024 09:59,5010,Card,In-Store,3004,,90868
+3,04/02/2024 10:36,5005,Cash,Click-and-Collect,,,90275
+1,20/03/2024 02:55,5004,Mobile Wallet,Click-and-Collect,3005,,90742
+5,30/01/2024 13:26,5008,Card,In-Store,3001,,90980
+1,21/02/2024 21:15,5002,Voucher,Click-and-Collect,3002,,90765
+2,22/02/2024 17:47,5009,Card,In-Store,,,90938
+3,24/03/2024 00:03,5001,Mobile Wallet,In-Store,,,90547
+2,09/03/2024 00:27,5010,Mobile Wallet,Click-and-Collect,3001,,90904
+4,02/03/2024 06:17,5008,Voucher,In-Store,3002,,90937
+2,28/03/2024 07:02,5007,Card,In-Store,3005,,90885
+1,02/02/2024 01:50,5009,Voucher,Click-and-Collect,,,90157
+5,12/01/2024 03:09,5005,Voucher,In-Store,3003,,90564
+4,13/02/2024 01:05,5009,Card,In-Store,3005,,90472
+4,28/03/2024 03:48,5007,Voucher,Click-and-Collect,,,90939
+4,09/03/2024 17:09,5006,Voucher,In-Store,3004,,90783
+2,17/03/2024 00:08,5001,Card,In-Store,,,90725
+1,19/01/2024 05:28,5007,Voucher,Click-and-Collect,,,90062
+3,19/03/2024 10:08,5005,Voucher,Click-and-Collect,3001,,90545
+2,24/02/2024 22:49,5003,Cash,In-Store,,,90294
+1,20/02/2024 23:50,5001,Cash,Click-and-Collect,,,90941
+3,29/02/2024 12:03,5002,Card,In-Store,,,90274
+1,11/02/2024 04:11,5009,Voucher,Click-and-Collect,3005,,90579
+5,16/02/2024 16:01,5002,Card,Click-and-Collect,3004,,90096
+4,27/03/2024 19:23,5001,Mobile Wallet,In-Store,3005,,90653
+4,07/01/2024 08:21,5003,Card,Click-and-Collect,,,90580
+2,10/01/2024 10:22,5008,Mobile Wallet,Click-and-Collect,3001,,90217
+4,28/01/2024 16:10,5005,Voucher,In-Store,3001,,90921
+5,02/03/2024 21:56,5003,Card,In-Store,3004,,90985
+1,03/02/2024 00:19,5005,Voucher,In-Store,3004,,90307
+4,26/03/2024 23:58,5002,Card,Click-and-Collect,,,90340
+4,11/01/2024 03:05,5004,Voucher,In-Store,3003,,90764
+5,20/03/2024 06:59,5003,Cash,In-Store,,,90859
+5,02/01/2024 23:01,5004,Card,Click-and-Collect,3001,,90031
+2,11/01/2024 12:29,5005,Cash,In-Store,3005,,90234
+3,19/02/2024 09:02,5009,Mobile Wallet,In-Store,3003,,90791
+5,25/03/2024 03:25,5009,Mobile Wallet,In-Store,3004,,90275
+4,26/01/2024 13:39,5001,Voucher,Click-and-Collect,3002,,90325
+1,03/03/2024 00:15,5010,Mobile Wallet,Click-and-Collect,,,90369
+1,04/03/2024 15:38,5002,Card,Click-and-Collect,,,90442
+1,05/03/2024 23:38,5003,Voucher,In-Store,3001,,90568
+1,22/03/2024 00:56,5001,Voucher,In-Store,3005,,90424
+1,25/01/2024 08:33,5008,Card,Click-and-Collect,,,90534
+4,15/03/2024 16:47,5007,Card,Click-and-Collect,3004,,90275
+1,05/03/2024 10:37,5007,Mobile Wallet,In-Store,,,90432
+2,30/01/2024 12:47,5006,Mobile Wallet,Click-and-Collect,3003,,90967
+3,05/02/2024 18:30,5003,Card,In-Store,3001,,90110
+2,07/02/2024 13:46,5010,Card,In-Store,,,90862
+4,03/01/2024 04:57,5003,Voucher,In-Store,,,90343
+2,11/01/2024 09:22,5001,Card,Click-and-Collect,3001,,90322
+2,22/01/2024 03:01,5005,Voucher,Click-and-Collect,,,90991
+4,29/03/2024 10:00,5009,Cash,Click-and-Collect,,,90374
+4,07/02/2024 06:26,5008,Voucher,In-Store,3003,,90028
+2,05/02/2024 08:37,5001,Mobile Wallet,Click-and-Collect,3002,,90817
+3,22/02/2024 22:31,5005,Card,In-Store,3004,,90143
+2,11/01/2024 16:17,5002,Mobile Wallet,Click-and-Collect,3004,,90809
+4,23/01/2024 13:18,5005,Card,Click-and-Collect,3004,,90411
+5,07/02/2024 18:05,5002,Voucher,In-Store,3004,,90609
+1,17/01/2024 04:14,5004,Cash,Click-and-Collect,,,90171
+5,24/02/2024 03:09,5008,Card,In-Store,,,90989
+3,20/02/2024 03:07,5008,Card,Click-and-Collect,,,90228
+2,10/03/2024 07:11,5005,Voucher,Click-and-Collect,3003,,90791
+5,12/01/2024 11:48,5001,Voucher,Click-and-Collect,,,90108
+3,14/03/2024 00:09,5005,Voucher,Click-and-Collect,3001,,90852
+1,30/03/2024 18:06,5004,Card,In-Store,3005,,90804
+2,21/03/2024 23:51,5006,Voucher,Click-and-Collect,3003,,90740
+1,19/02/2024 12:42,5006,Mobile Wallet,Click-and-Collect,3003,,90830
+1,12/03/2024 15:32,5006,Voucher,Click-and-Collect,,,90694
+3,21/03/2024 14:10,5008,Card,In-Store,3005,,90179
+2,20/03/2024 22:32,5003,Card,Click-and-Collect,3005,,90238
+2,01/02/2024 04:24,5003,Card,Click-and-Collect,,,90406
+1,29/01/2024 19:01,5004,Cash,In-Store,,,90005
+2,27/01/2024 14:03,5004,Card,In-Store,3003,,90105
+2,30/03/2024 22:38,5007,Card,Click-and-Collect,3003,,90117
+4,22/03/2024 19:20,5002,Voucher,Click-and-Collect,3001,,90398
+5,04/03/2024 11:45,5008,Card,Click-and-Collect,3004,,90866
+3,10/03/2024 04:47,5005,Mobile Wallet,In-Store,,,90605
+1,29/01/2024 05:28,5003,Voucher,In-Store,,,90120
+2,02/02/2024 04:47,5006,Voucher,Click-and-Collect,,,90611
+5,16/01/2024 16:08,5005,Voucher,In-Store,,,90711
+1,27/01/2024 15:24,5005,Mobile Wallet,In-Store,3003,,90144
+1,29/01/2024 03:21,5005,Voucher,In-Store,,,90975
+5,11/03/2024 10:24,5002,Cash,In-Store,3003,,90518
+1,03/03/2024 19:19,5002,Voucher,In-Store,,,90728
+1,16/01/2024 05:51,5001,Voucher,In-Store,3003,,90032
+1,01/02/2024 02:29,5007,Voucher,In-Store,,,90551
+1,29/02/2024 11:21,5007,Mobile Wallet,Click-and-Collect,3005,,90524
+4,24/01/2024 06:13,5004,Voucher,Click-and-Collect,3001,,90843
+1,19/02/2024 06:18,5009,Card,Click-and-Collect,3001,,90224
+5,02/01/2024 11:19,5009,Cash,In-Store,3005,,90896
+5,22/02/2024 05:06,5009,Mobile Wallet,Click-and-Collect,3001,,90887
+5,21/02/2024 08:09,5005,Voucher,Click-and-Collect,3001,,90648
+4,16/02/2024 01:09,5005,Cash,Click-and-Collect,3002,,90825
+1,20/02/2024 20:47,5008,Voucher,Click-and-Collect,3001,,90721
+5,18/01/2024 04:55,5002,Cash,Click-and-Collect,3001,,90986
+3,04/01/2024 04:40,5006,Mobile Wallet,Click-and-Collect,3005,,90719
+5,21/01/2024 00:47,5005,Cash,Click-and-Collect,,,90780
+1,02/03/2024 18:17,5004,Cash,Click-and-Collect,,,90385
+1,07/03/2024 23:41,5010,Voucher,Click-and-Collect,3005,,90528
+2,22/01/2024 10:50,5005,Voucher,In-Store,,,90974
+3,05/01/2024 12:33,5010,Voucher,Click-and-Collect,3001,,90651
+5,29/03/2024 11:21,5007,Card,In-Store,,,90992
+1,09/02/2024 00:32,5004,Card,Click-and-Collect,3002,,90346
+4,19/01/2024 22:26,5001,Card,In-Store,3004,,90916
+1,29/01/2024 17:31,5009,Card,Click-and-Collect,3005,,90128
+3,19/01/2024 16:01,5008,Voucher,In-Store,3004,,90208
+3,22/03/2024 07:08,5010,Card,In-Store,3003,,90896
+2,09/02/2024 20:12,5003,Cash,In-Store,,,90085
+5,01/01/2024 09:39,5005,Cash,In-Store,3003,,90440
+1,27/01/2024 14:58,5008,Mobile Wallet,In-Store,3004,,90489
+1,20/02/2024 21:07,5008,Mobile Wallet,In-Store,3002,,90009
+4,16/03/2024 03:51,5001,Voucher,Click-and-Collect,3002,,90490
+2,11/01/2024 11:47,5002,Mobile Wallet,Click-and-Collect,3004,,90321
+5,28/02/2024 17:51,5004,Cash,In-Store,3005,,90071
+1,10/01/2024 14:01,5004,Cash,Click-and-Collect,,,90360
+5,20/03/2024 23:23,5002,Card,In-Store,3001,,90631
+4,16/01/2024 01:15,5009,Card,Click-and-Collect,3004,,90144
+4,27/03/2024 07:17,5002,Card,Click-and-Collect,,,90987
+5,22/02/2024 13:35,5003,Cash,Click-and-Collect,,,90661
+1,02/02/2024 05:07,5005,Mobile Wallet,Click-and-Collect,3002,,90869
+5,25/02/2024 19:20,5002,Voucher,Click-and-Collect,3002,,90303
+4,28/02/2024 07:53,5010,Card,In-Store,,,90396
+3,26/01/2024 08:30,5008,Voucher,Click-and-Collect,3004,,90911
+2,22/03/2024 07:51,5006,Cash,Click-and-Collect,3002,,90882
+3,16/01/2024 14:28,5004,Cash,In-Store,,,90978
+4,20/01/2024 15:27,5005,Card,Click-and-Collect,3004,,90269
+3,24/01/2024 16:19,5008,Cash,In-Store,,,90294
+2,12/03/2024 15:48,5005,Mobile Wallet,Click-and-Collect,,,90656
+2,14/01/2024 06:12,5008,Voucher,In-Store,3005,,90524
+5,28/02/2024 04:44,5006,Card,Click-and-Collect,,,90335
+5,26/03/2024 06:55,5010,Card,Click-and-Collect,3001,,90060
+2,27/01/2024 18:13,5008,Cash,In-Store,3003,,90627
+1,01/02/2024 01:34,5003,Mobile Wallet,In-Store,,,90013
+2,21/03/2024 12:55,5002,Mobile Wallet,Click-and-Collect,,,90976
+1,29/01/2024 19:19,5001,Card,Click-and-Collect,3003,,90751
+4,14/02/2024 20:47,5010,Voucher,In-Store,3002,,90827
+4,03/03/2024 19:55,5004,Voucher,Click-and-Collect,,,90643
+5,16/02/2024 04:16,5001,Voucher,Click-and-Collect,3005,,90512
+3,18/02/2024 05:49,5008,Voucher,In-Store,,,90916
+5,28/01/2024 15:52,5010,Voucher,In-Store,3003,,90880
+1,22/03/2024 18:38,5009,Mobile Wallet,Click-and-Collect,,,90393
+5,23/03/2024 14:04,5006,Voucher,In-Store,,,90823
+3,19/02/2024 20:05,5001,Voucher,In-Store,3005,,90938
+4,09/02/2024 22:45,5002,Voucher,In-Store,,,90382
+1,03/03/2024 06:05,5004,Voucher,Click-and-Collect,,,90071
+4,12/03/2024 22:32,5001,Cash,In-Store,3003,,90089
+2,09/03/2024 13:25,5010,Voucher,Click-and-Collect,,,90578
+4,10/02/2024 17:07,5007,Voucher,In-Store,3001,,90378
+5,27/01/2024 19:02,5009,Cash,In-Store,3004,,90779
+4,30/01/2024 20:19,5007,Mobile Wallet,Click-and-Collect,,,90239
+1,14/03/2024 03:13,5006,Voucher,In-Store,3001,,90002
+4,29/01/2024 09:17,5009,Voucher,Click-and-Collect,3001,,90211
+5,22/01/2024 03:58,5006,Card,Click-and-Collect,,,90729
+4,19/02/2024 14:11,5010,Mobile Wallet,In-Store,3005,,90423
+2,15/01/2024 09:01,5009,Card,In-Store,3005,,90098
+2,06/01/2024 19:34,5003,Card,Click-and-Collect,3005,,90607
+2,26/02/2024 04:55,5005,Cash,In-Store,3003,,90299
+4,19/03/2024 23:22,5007,Cash,In-Store,3003,,90326
+5,24/01/2024 13:47,5010,Mobile Wallet,In-Store,3001,,90799
+4,24/02/2024 12:44,5010,Mobile Wallet,Click-and-Collect,3002,,90478
+2,06/01/2024 16:14,5002,Card,In-Store,,,90463
+3,29/03/2024 22:47,5010,Cash,In-Store,3005,,90162
+2,08/01/2024 22:07,5003,Card,In-Store,,,90856
+1,22/03/2024 15:05,5002,Card,In-Store,,,90406
+2,24/03/2024 10:39,5009,Cash,Click-and-Collect,3001,,90032
+5,27/02/2024 13:51,5007,Mobile Wallet,Click-and-Collect,3003,,90474
+1,20/01/2024 09:51,5010,Cash,Click-and-Collect,3003,,90134
+3,08/02/2024 12:14,5010,Card,Click-and-Collect,,,90601
+2,10/01/2024 13:55,5004,Cash,In-Store,,,90925
+5,20/03/2024 12:35,5007,Cash,Click-and-Collect,,,90126
+2,18/03/2024 15:19,5007,Voucher,Click-and-Collect,,,90509
+2,04/03/2024 09:47,5003,Cash,In-Store,,,90220
+1,11/03/2024 02:28,5002,Mobile Wallet,In-Store,3001,,90036
+4,20/03/2024 07:45,5006,Cash,In-Store,,,90904
+4,04/03/2024 05:13,5009,Cash,In-Store,,,90141
+3,13/02/2024 05:53,5002,Card,Click-and-Collect,3005,,90814
+3,05/03/2024 16:19,5010,Cash,In-Store,3001,,90558
+3,28/01/2024 22:27,5005,Card,In-Store,3004,,90277
+4,03/02/2024 11:57,5010,Mobile Wallet,Click-and-Collect,3002,,90918
+5,09/03/2024 22:14,5009,Voucher,Click-and-Collect,,,90367
+1,18/02/2024 16:24,5004,Card,In-Store,3003,,90673
+1,30/03/2024 18:28,5002,Card,Click-and-Collect,,,90590
+4,25/02/2024 01:43,5001,Mobile Wallet,Click-and-Collect,,,90243
+5,14/03/2024 10:27,5002,Cash,Click-and-Collect,3004,,90029
+3,17/01/2024 20:37,5007,Voucher,Click-and-Collect,,,90972
+4,16/02/2024 04:55,5007,Voucher,Click-and-Collect,,,90039
+4,05/03/2024 21:42,5005,Mobile Wallet,Click-and-Collect,3005,,90540
+2,17/02/2024 02:28,5008,Cash,In-Store,3003,,90349
+4,20/01/2024 20:47,5004,Mobile Wallet,Click-and-Collect,3003,,90023
+4,18/03/2024 17:53,5002,Mobile Wallet,In-Store,,,90383
+5,26/03/2024 08:36,5005,Voucher,Click-and-Collect,,,90331
+3,04/01/2024 05:45,5010,Voucher,In-Store,3003,,90665
+3,26/03/2024 16:51,5004,Mobile Wallet,Click-and-Collect,,,90682
+3,27/03/2024 01:05,5006,Cash,In-Store,3002,,90182
+2,07/03/2024 04:41,5001,Card,In-Store,3001,,90034
+1,29/02/2024 21:01,5005,Voucher,In-Store,3002,,90107
+1,04/03/2024 19:50,5004,Mobile Wallet,In-Store,,,90356
+2,28/02/2024 04:58,5007,Card,In-Store,3002,,90458
+5,01/01/2024 01:36,5008,Mobile Wallet,Click-and-Collect,3002,,90263
+3,30/01/2024 16:16,5006,Mobile Wallet,Click-and-Collect,3003,,90449
+3,13/03/2024 15:23,5008,Card,In-Store,3005,,90903
+3,20/02/2024 22:05,5008,Card,In-Store,3001,,90808
+1,23/01/2024 21:07,5009,Voucher,In-Store,,,90302
+5,20/01/2024 18:22,5004,Cash,Click-and-Collect,,,90351
+2,10/01/2024 07:07,5010,Voucher,In-Store,,,90965
+4,19/02/2024 12:59,5007,Mobile Wallet,Click-and-Collect,,,90442
+1,25/02/2024 08:31,5009,Mobile Wallet,In-Store,3001,,90055
+1,06/03/2024 00:28,5004,Voucher,In-Store,3005,,90714
+2,09/02/2024 09:54,5001,Cash,In-Store,,,90099
+5,13/03/2024 16:27,5005,Voucher,Click-and-Collect,3005,,90056
+4,12/03/2024 19:37,5007,Card,In-Store,,,90492
+3,18/03/2024 04:05,5010,Voucher,In-Store,3004,,90084
+3,06/03/2024 09:19,5004,Card,In-Store,,,90501
+3,10/03/2024 07:57,5001,Cash,In-Store,3001,,90380
+2,08/03/2024 22:11,5004,Voucher,Click-and-Collect,3005,,90270
+3,28/03/2024 12:20,5007,Cash,Click-and-Collect,3001,,90064
+2,22/03/2024 07:13,5002,Cash,Click-and-Collect,3003,,90424
+1,17/02/2024 21:08,5007,Voucher,Click-and-Collect,3005,,90429
+2,18/03/2024 08:04,5009,Card,In-Store,3001,,90307
+2,03/02/2024 16:36,5006,Voucher,In-Store,,,90585
+4,08/01/2024 02:32,5005,Card,Click-and-Collect,3003,,90972
+3,17/02/2024 15:25,5003,Card,Click-and-Collect,,,90434
+1,10/03/2024 01:19,5002,Cash,Click-and-Collect,,,90265
+3,01/01/2024 00:46,5004,Mobile Wallet,Click-and-Collect,,,90334
+5,12/03/2024 13:17,5008,Cash,In-Store,,,90602
+2,24/01/2024 20:38,5008,Cash,Click-and-Collect,3001,,90581
+3,22/02/2024 05:56,5004,Cash,Click-and-Collect,3005,,90889
+1,12/03/2024 23:47,5006,Mobile Wallet,In-Store,,,90671
+1,07/03/2024 03:06,5003,Cash,Click-and-Collect,3001,,90148
+5,09/03/2024 08:09,5009,Mobile Wallet,In-Store,3005,,90051
+3,11/01/2024 03:05,5002,Voucher,Click-and-Collect,3004,,90346
+1,29/02/2024 11:47,5001,Mobile Wallet,In-Store,3002,,90996
+4,21/01/2024 17:51,5009,Voucher,In-Store,,,90276
+4,25/01/2024 10:33,5005,Card,In-Store,3002,,90453
+2,05/03/2024 02:02,5002,Mobile Wallet,Click-and-Collect,,,90528
+5,01/02/2024 07:24,5001,Card,Click-and-Collect,3004,,90800
+4,24/01/2024 14:32,5010,Card,In-Store,3001,,90256
+3,25/03/2024 12:52,5004,Cash,In-Store,3003,,90281
+4,03/01/2024 01:25,5005,Mobile Wallet,In-Store,3004,,90248
+4,01/02/2024 04:27,5009,Card,In-Store,,,90601
+3,01/01/2024 02:01,5009,Mobile Wallet,In-Store,3004,,90292
+3,23/03/2024 13:50,5004,Mobile Wallet,In-Store,3004,,90663
+4,05/01/2024 13:34,5001,Voucher,Click-and-Collect,,,90021
+4,11/01/2024 21:24,5007,Cash,In-Store,3002,,90616
+4,23/02/2024 22:36,5002,Card,In-Store,3005,,90434
+3,29/01/2024 20:34,5005,Card,Click-and-Collect,3002,,90224
+2,15/01/2024 06:33,5002,Card,Click-and-Collect,,,90105
+4,10/03/2024 18:43,5006,Card,Click-and-Collect,,,90701
+3,01/02/2024 13:30,5003,Card,In-Store,,,90883
+3,19/02/2024 05:06,5005,Mobile Wallet,Click-and-Collect,3004,,90154
+4,17/03/2024 03:24,5002,Card,Click-and-Collect,3001,,90698
+3,22/01/2024 06:12,5008,Card,In-Store,,,90929
+1,15/01/2024 05:25,5001,Cash,In-Store,3002,,90726
+3,05/03/2024 07:51,5001,Voucher,In-Store,,,90654
+2,21/01/2024 17:27,5002,Mobile Wallet,In-Store,3003,,90308
+1,26/01/2024 15:50,5008,Card,In-Store,3003,,90100
+1,30/03/2024 08:23,5002,Card,Click-and-Collect,3005,,90671
+3,10/03/2024 02:54,5004,Voucher,Click-and-Collect,3003,,90808
+3,14/01/2024 03:27,5006,Cash,In-Store,3004,,90872
+2,10/03/2024 10:58,5008,Cash,Click-and-Collect,3002,,90911
+1,31/01/2024 07:39,5005,Voucher,In-Store,,,90306
+2,23/01/2024 18:38,5004,Card,Click-and-Collect,,,90206
+2,13/03/2024 01:55,5010,Mobile Wallet,In-Store,,,90324
+2,27/03/2024 02:40,5006,Mobile Wallet,In-Store,3004,,90647
+3,10/03/2024 13:31,5007,Mobile Wallet,Click-and-Collect,3005,,90281
+4,14/01/2024 02:22,5006,Voucher,In-Store,3001,,90805
+3,07/01/2024 08:55,5005,Cash,Click-and-Collect,,,90414
+1,14/03/2024 09:13,5004,Voucher,In-Store,3001,,90205
+4,11/03/2024 22:12,5006,Mobile Wallet,Click-and-Collect,3002,,90196
+4,22/02/2024 17:01,5004,Voucher,In-Store,,,90711
+2,07/01/2024 13:02,5009,Cash,In-Store,3001,,90516
+4,28/03/2024 20:57,5005,Cash,Click-and-Collect,3005,,90972
+3,02/02/2024 15:26,5006,Mobile Wallet,Click-and-Collect,3003,,90910
+4,04/02/2024 10:38,5005,Voucher,Click-and-Collect,3004,,90769
+4,14/02/2024 11:18,5010,Card,Click-and-Collect,3005,,90234
+5,11/01/2024 17:13,5001,Card,In-Store,,,90517
+3,28/01/2024 07:35,5010,Voucher,In-Store,,,90898
+2,18/02/2024 23:34,5008,Card,In-Store,3003,,90050
+5,02/02/2024 03:29,5008,Cash,Click-and-Collect,3005,,90707
+4,18/01/2024 14:12,5007,Voucher,Click-and-Collect,3003,,90259
+2,11/03/2024 21:19,5005,Mobile Wallet,In-Store,,,90431
+2,14/02/2024 18:59,5003,Mobile Wallet,Click-and-Collect,,,90621
+5,02/03/2024 18:42,5004,Voucher,Click-and-Collect,3005,,90737
+5,17/03/2024 03:05,5009,Mobile Wallet,Click-and-Collect,3004,,90204
+5,27/03/2024 23:36,5004,Card,Click-and-Collect,3001,,90721
+1,27/01/2024 20:38,5009,Card,In-Store,3001,,90705
+1,19/01/2024 07:58,5003,Mobile Wallet,Click-and-Collect,3001,,90688
+5,05/02/2024 04:01,5008,Card,Click-and-Collect,3004,,90973
+4,17/01/2024 07:38,5008,Voucher,In-Store,,,90660
+5,30/03/2024 22:15,5009,Mobile Wallet,Click-and-Collect,3005,,90476
+1,24/01/2024 17:46,5006,Card,Click-and-Collect,3004,,90369
+1,08/03/2024 00:36,5006,Voucher,In-Store,3003,,90872
+2,06/01/2024 09:13,5002,Mobile Wallet,In-Store,3002,,90337
+4,01/01/2024 23:29,5005,Voucher,Click-and-Collect,3002,,90382
+1,17/03/2024 00:08,5002,Mobile Wallet,In-Store,3003,,90986
+3,07/01/2024 00:38,5004,Mobile Wallet,Click-and-Collect,,,90665
+3,10/03/2024 11:27,5003,Card,Click-and-Collect,,,90107
+4,09/03/2024 00:38,5008,Card,In-Store,3003,,90626
+2,11/01/2024 13:40,5008,Voucher,Click-and-Collect,3001,,90943
+3,05/03/2024 06:20,5007,Voucher,Click-and-Collect,3005,,90065
+3,30/03/2024 12:04,5009,Voucher,In-Store,3001,,90532
+2,23/01/2024 09:46,5003,Voucher,Click-and-Collect,3004,,90355
+3,23/02/2024 08:58,5008,Mobile Wallet,In-Store,3003,,90659
+5,22/01/2024 17:26,5006,Mobile Wallet,In-Store,3004,,90891
+5,01/03/2024 18:11,5006,Card,In-Store,3005,,90339
+5,01/03/2024 17:21,5003,Card,In-Store,3001,,90659
+1,04/03/2024 04:30,5009,Card,Click-and-Collect,,,90455
+3,07/02/2024 01:16,5010,Voucher,Click-and-Collect,3001,,90324
+4,16/03/2024 11:27,5006,Cash,In-Store,3005,,90414
+5,20/01/2024 09:02,5008,Mobile Wallet,Click-and-Collect,3003,,90811
+1,16/02/2024 12:09,5003,Mobile Wallet,In-Store,,,90974
+1,26/03/2024 02:06,5008,Voucher,In-Store,3003,,90340
+4,21/03/2024 16:50,5002,Mobile Wallet,In-Store,3005,,90117
+3,10/02/2024 15:20,5009,Card,Click-and-Collect,,,90561
+1,11/03/2024 18:29,5007,Voucher,Click-and-Collect,,,90505
+4,15/01/2024 02:55,5010,Mobile Wallet,In-Store,,,90124
+5,20/01/2024 17:15,5005,Cash,In-Store,3003,,90111
+4,26/01/2024 06:10,5001,Voucher,Click-and-Collect,3002,,90469
+5,06/01/2024 05:43,5004,Mobile Wallet,In-Store,,,90754
+5,07/01/2024 13:33,5006,Cash,Click-and-Collect,,,90800
+4,18/03/2024 09:40,5004,Mobile Wallet,Click-and-Collect,3005,,90107
+5,02/02/2024 14:58,5008,Cash,In-Store,3003,,90624
+1,28/03/2024 19:08,5002,Cash,In-Store,3001,,90464
+5,20/03/2024 01:25,5007,Card,Click-and-Collect,3004,,90882
+1,01/03/2024 20:07,5009,Card,In-Store,3002,,90944
+1,10/03/2024 03:13,5006,Voucher,Click-and-Collect,3005,,90556
+3,12/01/2024 23:54,5006,Card,Click-and-Collect,3001,,90492
+3,29/01/2024 00:37,5009,Card,In-Store,3004,,90828
+4,29/02/2024 01:07,5010,Voucher,Click-and-Collect,3002,,90687
+5,14/03/2024 13:41,5003,Cash,In-Store,,,90700
+5,15/03/2024 17:12,5010,Cash,In-Store,3001,,90772
+2,15/01/2024 01:05,5005,Card,Click-and-Collect,3004,,90631
+5,15/02/2024 07:53,5001,Mobile Wallet,In-Store,3005,,90524
+4,11/02/2024 21:49,5002,Cash,Click-and-Collect,,,90397
+1,02/01/2024 02:41,5004,Cash,Click-and-Collect,3003,,90762
+2,19/03/2024 22:51,5010,Voucher,In-Store,3005,,90934
+5,14/02/2024 11:20,5003,Card,In-Store,3005,,90302
+5,08/03/2024 05:28,5001,Voucher,Click-and-Collect,,,90986
+3,31/01/2024 22:28,5001,Mobile Wallet,In-Store,3003,,90570
+5,08/03/2024 01:22,5005,Cash,Click-and-Collect,3003,,90339
+3,28/01/2024 18:37,5002,Cash,In-Store,,,90053
+1,22/03/2024 13:46,5002,Voucher,Click-and-Collect,,,90803
+2,15/01/2024 03:54,5004,Mobile Wallet,Click-and-Collect,3003,,90070
+4,18/01/2024 23:24,5004,Cash,Click-and-Collect,,,90358
+1,21/01/2024 09:21,5006,Card,In-Store,3001,,90301
+5,01/02/2024 19:09,5003,Mobile Wallet,Click-and-Collect,,,90685
+2,23/01/2024 03:12,5010,Mobile Wallet,In-Store,3005,,90699
+4,08/01/2024 01:13,5008,Card,Click-and-Collect,3003,,90263
+5,05/02/2024 09:29,5002,Cash,Click-and-Collect,3004,,90823
+3,04/03/2024 15:59,5003,Cash,Click-and-Collect,,,90329
+1,24/02/2024 17:18,5004,Card,Click-and-Collect,,,90547
+1,14/01/2024 03:22,5004,Cash,In-Store,3001,,90856
+4,28/01/2024 05:11,5003,Mobile Wallet,In-Store,,,90765
+3,05/03/2024 11:32,5007,Voucher,In-Store,3003,,90090
+4,22/02/2024 01:23,5008,Card,Click-and-Collect,,,90073
+1,08/03/2024 15:19,5008,Voucher,Click-and-Collect,,,90462
+5,16/03/2024 22:13,5006,Voucher,In-Store,3005,,90690
+5,28/02/2024 19:26,5006,Cash,In-Store,,,90047
+1,09/02/2024 06:36,5007,Cash,Click-and-Collect,,,90806
+4,24/03/2024 11:48,5002,Voucher,In-Store,3004,,90391
+2,13/03/2024 18:15,5001,Mobile Wallet,Click-and-Collect,3003,,90765
+5,06/02/2024 22:24,5004,Cash,In-Store,3003,,90694
+5,13/01/2024 13:55,5002,Mobile Wallet,In-Store,,,90896
+4,29/02/2024 12:37,5003,Card,Click-and-Collect,3004,,90611
+1,20/02/2024 10:48,5006,Card,Click-and-Collect,3001,,90423
+4,18/03/2024 14:21,5009,Voucher,Click-and-Collect,3002,,90855
+1,18/03/2024 11:44,5008,Mobile Wallet,Click-and-Collect,,,90473
+4,08/03/2024 23:05,5002,Card,In-Store,3005,,90101
+1,02/01/2024 14:51,5006,Cash,Click-and-Collect,,,90688
+4,26/03/2024 00:13,5001,Mobile Wallet,In-Store,3005,,90326
+3,05/02/2024 05:51,5009,Card,In-Store,,,90157
+3,27/01/2024 23:49,5008,Mobile Wallet,Click-and-Collect,3005,,90005
+1,09/02/2024 13:39,5009,Voucher,Click-and-Collect,3005,,90861
+3,21/02/2024 23:11,5002,Mobile Wallet,In-Store,,,90474
+1,18/02/2024 04:31,5010,Cash,In-Store,3004,,90112
+2,27/01/2024 03:29,5004,Card,Click-and-Collect,,,90202
+5,08/02/2024 01:53,5005,Mobile Wallet,In-Store,,,90647
+2,23/03/2024 01:21,5003,Card,In-Store,,,90565
+5,31/01/2024 18:09,5001,Card,In-Store,3005,,90402
+1,30/03/2024 21:16,5001,Card,In-Store,3002,,90373
+3,01/02/2024 07:11,5004,Card,Click-and-Collect,,,90144
+1,14/03/2024 06:17,5006,Mobile Wallet,In-Store,3003,,90962
+4,14/01/2024 19:08,5003,Mobile Wallet,In-Store,3001,,90065
+1,15/03/2024 23:13,5010,Voucher,In-Store,,,90930
+1,02/02/2024 13:55,5006,Voucher,In-Store,3001,,90041
+3,09/03/2024 20:16,5001,Voucher,Click-and-Collect,,,90593
+2,25/03/2024 04:42,5006,Voucher,In-Store,,,90602
+1,27/02/2024 04:19,5002,Cash,Click-and-Collect,3002,,90529
+2,17/03/2024 16:19,5001,Card,In-Store,3004,,90812
+4,15/01/2024 08:29,5003,Mobile Wallet,In-Store,3002,,90170
+3,05/01/2024 14:11,5009,Mobile Wallet,In-Store,3003,,90154
+1,23/01/2024 13:39,5001,Card,In-Store,,,90425
+5,01/02/2024 06:01,5009,Mobile Wallet,In-Store,3001,,90491
+2,09/03/2024 22:26,5002,Voucher,Click-and-Collect,3001,,90250
+4,18/02/2024 05:52,5009,Cash,In-Store,,,90645
+5,02/02/2024 04:25,5005,Mobile Wallet,In-Store,,,90171
+2,23/02/2024 02:44,5004,Mobile Wallet,Click-and-Collect,3005,,90993
+4,24/01/2024 19:51,5002,Cash,Click-and-Collect,,,90222
+5,14/02/2024 00:56,5004,Cash,Click-and-Collect,3005,,90851
+4,02/01/2024 21:11,5006,Mobile Wallet,Click-and-Collect,3005,,90676
+3,24/03/2024 18:30,5009,Cash,Click-and-Collect,3001,,90611
+1,25/03/2024 15:48,5010,Card,In-Store,,,90112
+3,13/01/2024 10:01,5001,Card,Click-and-Collect,3002,,90621
+5,15/01/2024 01:01,5003,Voucher,Click-and-Collect,3003,,90516
+1,30/01/2024 03:08,5003,Card,In-Store,,,90553
+5,02/02/2024 16:20,5002,Voucher,In-Store,,,90431
+1,14/02/2024 10:47,5005,Cash,Click-and-Collect,3001,,90961
+1,13/02/2024 01:06,5006,Cash,In-Store,3005,,90604
+4,02/02/2024 21:07,5003,Mobile Wallet,Click-and-Collect,3003,,90785
+3,22/01/2024 05:54,5004,Mobile Wallet,In-Store,3002,,90194
+2,10/01/2024 21:05,5009,Mobile Wallet,Click-and-Collect,3002,,90008
+3,21/02/2024 08:13,5002,Mobile Wallet,In-Store,,,90371
+3,14/02/2024 14:07,5005,Cash,In-Store,3002,,90876
+4,24/03/2024 00:00,5009,Mobile Wallet,In-Store,,,90774
+3,24/01/2024 23:13,5008,Card,In-Store,3001,,90380
+5,05/03/2024 04:48,5002,Mobile Wallet,In-Store,,,90353
+4,29/03/2024 04:56,5005,Card,In-Store,3001,,90458
+4,21/01/2024 05:42,5002,Voucher,In-Store,,,90821
+2,14/03/2024 13:30,5005,Mobile Wallet,Click-and-Collect,3001,,90844
+1,16/03/2024 18:23,5006,Card,In-Store,,,90066
+2,09/02/2024 23:36,5003,Cash,Click-and-Collect,3004,,90954
+5,23/02/2024 18:41,5002,Mobile Wallet,In-Store,3003,,90656
+2,17/01/2024 19:23,5003,Mobile Wallet,Click-and-Collect,,,90035
+3,25/02/2024 04:59,5010,Card,In-Store,3004,,90245
+5,02/01/2024 09:20,5009,Voucher,In-Store,,,90799
+1,19/02/2024 10:42,5007,Mobile Wallet,In-Store,3005,,90206
+4,03/03/2024 03:41,5006,Mobile Wallet,In-Store,3004,,90563
+4,30/01/2024 11:49,5003,Cash,In-Store,3003,,90621
+5,03/01/2024 10:06,5004,Cash,In-Store,3001,,90005
+5,11/03/2024 08:14,5002,Voucher,Click-and-Collect,3001,,90075
+2,07/01/2024 18:56,5005,Cash,In-Store,3003,,90980
+2,04/01/2024 20:29,5003,Cash,Click-and-Collect,,,90496
+2,11/03/2024 09:36,5007,Voucher,In-Store,3002,,90919
+2,06/01/2024 00:06,5010,Cash,Click-and-Collect,3003,,90392
+1,24/02/2024 06:01,5009,Voucher,In-Store,3005,,90423
+5,21/03/2024 21:20,5010,Cash,Click-and-Collect,,,90255
+3,18/03/2024 04:31,5006,Cash,In-Store,,,90568
+1,07/02/2024 01:41,5010,Cash,Click-and-Collect,3001,,90916
+1,24/03/2024 22:50,5001,Card,Click-and-Collect,3002,,90755
+3,07/01/2024 15:21,5007,Voucher,Click-and-Collect,3004,,90235
+3,14/01/2024 15:27,5003,Cash,Click-and-Collect,,,90798
+1,12/03/2024 23:25,5003,Mobile Wallet,In-Store,3005,,90007
+1,24/01/2024 22:25,5006,Card,Click-and-Collect,,,90323
+2,09/03/2024 00:28,5006,Card,Click-and-Collect,3002,,90228
+1,15/01/2024 14:11,5010,Mobile Wallet,Click-and-Collect,3001,,90963
+4,06/01/2024 23:13,5006,Card,In-Store,3004,,90469
+1,07/03/2024 04:18,5005,Cash,Click-and-Collect,,,90706
+4,05/02/2024 21:22,5010,Voucher,Click-and-Collect,,,90104
+4,16/01/2024 06:30,5010,Card,Click-and-Collect,,,90562
+2,28/02/2024 15:09,5009,Card,Click-and-Collect,3005,,90189
+3,30/03/2024 12:37,5007,Voucher,Click-and-Collect,3001,,90875
+4,30/01/2024 22:05,5009,Voucher,In-Store,3003,,90703
+1,25/03/2024 02:52,5004,Voucher,In-Store,3004,,90443
+1,21/03/2024 05:33,5007,Mobile Wallet,In-Store,3001,,90826
+2,19/03/2024 00:55,5004,Card,Click-and-Collect,,,90547
+4,17/03/2024 04:25,5007,Mobile Wallet,In-Store,,,90576
+3,22/03/2024 04:54,5007,Voucher,Click-and-Collect,3004,,90221
+1,06/01/2024 06:31,5002,Mobile Wallet,In-Store,,,90763
+2,04/03/2024 13:22,5005,Mobile Wallet,In-Store,,,90021
+3,01/01/2024 10:45,5007,Card,Click-and-Collect,,,90590
+2,27/03/2024 01:51,5009,Mobile Wallet,Click-and-Collect,,,90333
+2,30/03/2024 04:35,5010,Mobile Wallet,Click-and-Collect,3005,,90391
+4,23/01/2024 06:48,5004,Cash,Click-and-Collect,3004,,90656
+1,15/01/2024 23:54,5005,Voucher,In-Store,3001,,90082
+1,01/01/2024 14:17,5006,Voucher,In-Store,3003,,90728
+5,17/02/2024 09:40,5006,Mobile Wallet,In-Store,3002,,90766
+4,15/02/2024 03:58,5007,Voucher,In-Store,,,90129
+1,22/02/2024 05:11,5007,Mobile Wallet,In-Store,3002,,90171
+4,22/01/2024 19:38,5001,Card,Click-and-Collect,,,90056
+4,06/01/2024 07:37,5006,Mobile Wallet,In-Store,,,90269
+2,23/03/2024 04:00,5009,Cash,Click-and-Collect,3002,,90235
+1,17/03/2024 12:23,5010,Cash,In-Store,3005,,90540
+3,01/03/2024 19:21,5001,Cash,In-Store,3002,,90885
+1,31/01/2024 16:02,5009,Cash,Click-and-Collect,3001,,90456
+4,13/01/2024 01:21,5005,Voucher,Click-and-Collect,,,90446
+4,26/01/2024 17:10,5008,Mobile Wallet,In-Store,3004,,90233
+2,27/01/2024 11:28,5010,Card,In-Store,3004,,90267
+4,19/01/2024 23:57,5001,Card,In-Store,,,90294
+4,06/02/2024 11:43,5009,Voucher,Click-and-Collect,3002,,90307
+5,19/01/2024 15:21,5002,Card,Click-and-Collect,,,90562
+3,07/01/2024 04:15,5003,Mobile Wallet,In-Store,3003,,90256
+3,26/03/2024 02:46,5009,Cash,Click-and-Collect,3005,,90082
+2,10/02/2024 01:18,5007,Mobile Wallet,In-Store,3005,,90665
+2,21/03/2024 09:01,5008,Mobile Wallet,In-Store,,,90140
+1,15/01/2024 12:14,5007,Card,In-Store,3005,,90718
+1,30/03/2024 16:28,5003,Cash,Click-and-Collect,3001,,90051
+5,18/01/2024 19:30,5002,Voucher,In-Store,3002,,90276
+1,13/03/2024 13:05,5002,Voucher,In-Store,,,90155
+1,28/02/2024 11:21,5003,Mobile Wallet,Click-and-Collect,,,90805
+2,10/03/2024 22:03,5009,Mobile Wallet,Click-and-Collect,,,90339
+4,22/01/2024 00:32,5008,Voucher,In-Store,3001,,90557
+2,04/03/2024 19:36,5006,Cash,In-Store,3001,,90849
+2,25/02/2024 17:55,5003,Mobile Wallet,In-Store,3002,,90790
+5,23/02/2024 13:56,5003,Mobile Wallet,In-Store,3004,,90472
+5,28/02/2024 17:11,5003,Cash,In-Store,,,90399
+1,26/03/2024 12:22,5007,Card,Click-and-Collect,,,90763
+3,20/03/2024 09:02,5004,Cash,In-Store,3002,,90370
+4,29/02/2024 05:57,5006,Cash,Click-and-Collect,3004,,90242
+5,15/03/2024 05:11,5001,Voucher,Click-and-Collect,3001,,90599
+3,08/03/2024 07:29,5004,Card,In-Store,3002,,90596
+5,14/03/2024 06:48,5004,Mobile Wallet,In-Store,,,90790
+1,12/01/2024 20:49,5010,Cash,In-Store,,,90347
+1,10/02/2024 14:00,5002,Mobile Wallet,In-Store,3001,,90811
+3,13/03/2024 12:44,5001,Mobile Wallet,In-Store,3001,,90808
+3,03/02/2024 10:02,5005,Cash,Click-and-Collect,3004,,90022
+3,29/02/2024 22:48,5003,Cash,In-Store,3005,,90921
+2,12/02/2024 11:55,5008,Voucher,In-Store,3004,,90714
+4,05/03/2024 08:29,5010,Mobile Wallet,In-Store,3003,,90750
+2,23/01/2024 13:20,5001,Cash,In-Store,3005,,90544
+4,13/01/2024 21:51,5005,Mobile Wallet,Click-and-Collect,3001,,90376
+1,29/02/2024 11:22,5005,Voucher,Click-and-Collect,3004,,90905
+5,12/03/2024 07:20,5005,Mobile Wallet,Click-and-Collect,3003,,90739
+3,29/03/2024 13:03,5001,Voucher,In-Store,3002,,90158
+5,09/01/2024 18:04,5002,Cash,In-Store,3003,,90099
+2,03/01/2024 05:21,5002,Mobile Wallet,In-Store,3004,,90895
+3,15/03/2024 03:12,5008,Cash,Click-and-Collect,3002,,90033
+5,25/03/2024 06:27,5003,Card,Click-and-Collect,,,90376
+1,18/02/2024 09:13,5005,Cash,In-Store,,,90951
+5,25/02/2024 01:47,5009,Voucher,Click-and-Collect,3003,,90572
+2,16/03/2024 16:49,5005,Cash,Click-and-Collect,3005,,90273
+4,24/03/2024 14:19,5008,Card,Click-and-Collect,,,90968
+5,10/01/2024 17:00,5010,Card,In-Store,3005,,90395
+5,04/03/2024 22:36,5010,Cash,In-Store,,,90641
+5,04/03/2024 19:06,5005,Voucher,In-Store,3004,,90785
+1,21/02/2024 09:18,5005,Cash,In-Store,3002,,90171
+1,12/03/2024 03:23,5007,Mobile Wallet,Click-and-Collect,3001,,90547
+1,08/01/2024 20:09,5009,Mobile Wallet,Click-and-Collect,3005,,90333
+3,13/02/2024 06:34,5009,Card,Click-and-Collect,3005,,90624
+3,21/01/2024 20:40,5007,Card,Click-and-Collect,3001,,90985
+5,08/03/2024 07:34,5003,Cash,Click-and-Collect,3001,,90292
+3,12/02/2024 20:44,5010,Card,Click-and-Collect,,,90308
+5,06/02/2024 06:07,5005,Mobile Wallet,In-Store,3001,,90942
+1,25/03/2024 03:15,5010,Mobile Wallet,In-Store,,,90160
+3,11/02/2024 19:31,5006,Mobile Wallet,Click-and-Collect,3002,,90263
+4,20/03/2024 19:49,5008,Mobile Wallet,Click-and-Collect,3004,,90940
+3,17/03/2024 02:40,5004,Mobile Wallet,In-Store,,,90500
+5,26/02/2024 08:20,5003,Mobile Wallet,In-Store,3001,,90749
+3,12/02/2024 16:38,5001,Mobile Wallet,Click-and-Collect,,,90357
+3,24/03/2024 01:28,5009,Card,Click-and-Collect,3004,,90766
+5,24/02/2024 15:42,5005,Cash,In-Store,3003,,90313
+3,22/01/2024 06:57,5004,Voucher,In-Store,3002,,90515
+3,19/01/2024 20:50,5006,Cash,Click-and-Collect,,,90771
+1,22/02/2024 02:43,5007,Cash,Click-and-Collect,,,90152
+3,21/01/2024 07:37,5001,Cash,In-Store,,,90409
+1,20/03/2024 17:23,5008,Cash,Click-and-Collect,3004,,90781
+2,24/02/2024 02:26,5004,Mobile Wallet,In-Store,,,90668
+3,18/03/2024 16:59,5003,Mobile Wallet,Click-and-Collect,,,90074
+1,12/02/2024 07:46,5010,Mobile Wallet,In-Store,,,90688
+1,27/03/2024 10:39,5010,Mobile Wallet,In-Store,,,90353
+4,27/01/2024 20:37,5007,Card,Click-and-Collect,3001,,90632
+3,08/01/2024 22:11,5006,Cash,In-Store,,,90947
+4,19/02/2024 19:43,5002,Cash,Click-and-Collect,3001,,90776
+1,28/02/2024 00:40,5010,Cash,In-Store,3004,,90972
+3,15/02/2024 15:58,5010,Voucher,In-Store,,,90352
+3,01/01/2024 06:19,5003,Card,Click-and-Collect,3004,,90340
+4,29/02/2024 05:01,5004,Voucher,Click-and-Collect,3003,,90495
+2,30/03/2024 20:50,5003,Cash,In-Store,,,90597
+3,06/03/2024 12:19,5008,Mobile Wallet,Click-and-Collect,,,90206
+2,03/01/2024 11:03,5008,Card,Click-and-Collect,3005,,90398
+5,15/03/2024 11:30,5003,Mobile Wallet,Click-and-Collect,,,90020
+4,06/02/2024 06:24,5008,Mobile Wallet,In-Store,,,90727
+1,17/01/2024 12:13,5010,Voucher,Click-and-Collect,,,90204
+4,18/03/2024 12:59,5003,Card,Click-and-Collect,,,90254
+4,11/01/2024 13:17,5006,Mobile Wallet,In-Store,3003,,90019
+3,19/02/2024 21:42,5005,Card,In-Store,3001,,90514
+2,12/01/2024 13:54,5006,Mobile Wallet,Click-and-Collect,3002,,90967
+2,13/03/2024 09:22,5006,Cash,In-Store,3002,,90673
+2,22/02/2024 12:39,5001,Card,In-Store,3003,,90247
+3,01/01/2024 01:15,5007,Cash,Click-and-Collect,3005,,90338
+5,22/02/2024 08:43,5002,Card,Click-and-Collect,,,90555
+1,31/01/2024 04:18,5002,Voucher,Click-and-Collect,3004,,90932
+2,31/01/2024 15:03,5004,Voucher,In-Store,3003,,90940
+3,03/02/2024 22:15,5004,Mobile Wallet,Click-and-Collect,3001,,90326
+1,03/01/2024 22:05,5008,Card,Click-and-Collect,3002,,90985
+4,28/02/2024 17:00,5001,Voucher,In-Store,3002,,90798
+1,25/02/2024 00:20,5004,Voucher,Click-and-Collect,,,90632
+1,20/02/2024 22:01,5002,Cash,In-Store,,,90368
+1,26/01/2024 15:28,5007,Voucher,Click-and-Collect,3004,,90189
+5,17/01/2024 07:34,5009,Voucher,In-Store,,,90198
+5,06/03/2024 04:47,5008,Card,In-Store,3004,,90974
