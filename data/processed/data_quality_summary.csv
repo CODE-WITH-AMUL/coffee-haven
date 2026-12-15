@@ -1,0 +1,8 @@
+dataset,raw_rows,cleaned_rows,dropped_or_quarantined_rows,missing_values_raw,missing_values_cleaned,duplicate_keys_resolved,notes
+pos_header,1000,638,362,1367,178,362,Removed unnamed empty column(s); quarantined 362 duplicate pos_receipt_id rows to guarantee strict 1-to-many join with POS lines.
+pos_line,2000,1628,372,0,0,0,Preserved distinct products with colliding line_number via synthetic pos_line_id; separated 372 orphan line items lacking a matching receipt header.
+pos_products,1000,1000,0,644,0,0,Dropped spurious 'pos_receipt_id' column; standardized blank 'size' values to 'Standard'.
+online_orders,2000,2000,0,1255,1255,0,Parsed timestamps & numeric amounts; blank store_id on Delivery/unspecified Pickup handled explicitly.
+online_customers,2000,2000,0,770,770,0,Normalized emails; retained 770 non-loyalty guests with null loyalty_member_id.
+loyalty_members,2000,2000,0,0,0,0,Parsed DD/MM/YYYY dates; flagged 359 records with age_at_enrolment < 13.
+loyalty_points,2000,2000,0,0,0,0,Standardized timestamps and integer points; retained all Earn/Redeem/Adjust activity rows.
